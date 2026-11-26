@@ -1,0 +1,38 @@
+{
+  "name": "vvz-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the WU Wien course catalogue (vvz.wu.ac.at)",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "vvz-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:live": "VVZ_LIVE=1 vitest run test/live.test.ts",
+    "smoke": "npm run build && node scripts/smoke.mjs",
+    "prepare": "npm run build"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "cheerio": "^1.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

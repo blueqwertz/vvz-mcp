@@ -1,0 +1,242 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "">
+
+<html lang="de">
+<head>
+<title>Elektronisches Vorlesungsverzeichnis</title>
+
+<META name="author" content="bykroencke" />
+<META name="publisher" content="bykroencke" />
+<META name="copyright" content="bykroencky" />
+<META name="description" content="wuwien" />
+<META name="keywords" content="wuwien" />
+<META http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<link rel="stylesheet" href="/css/layout.css" type="text/css" />
+
+<script LANGUAGE="JavaScript" src="/js/rollover.js" type="text/javascript">
+</script>
+
+<script language="javascript" type ="text/javascript">
+  function setnewtext(o,t) {
+    var obj=document.getElementById(o);
+    if (obj) {
+      obj.innerHTML=t;
+    }
+  }
+</script>
+
+<style type="text/css">
+<!--
+.tab  { border:1px solid black;margin:0px }
+.thd  { font-weight:bold;background-color:#283579;color:white;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.thdb { font-weight:bold;background-color:#283579;color:white;border-bottom:1px solid black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.tdg  { background-color:#E0E0E0;color:black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.tdw  { background-color:#FFFFFF;color:black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.grey { color:#E0E0E0;background-color:transparent }
+.text { font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+a     { background-color:transparent;text-decoration:none }
+
+-->
+</style>
+
+</head>
+<body background="" style="background-repeat:no-repeat" >
+
+  <div id="header"><a href="http://www.wu.ac.at/"><img src="/img/header2022-05.png" width="730" height="140" alt="wu-wien" border="0" />
+  <!-- a href="http://www.wu.ac.at/"><img align="right" src="/img/Akkreditierungslogos-2021-02.png" width="401" height="65" alt="wu-wien" border="0" / --></a></div>
+  <div id="hauptnavcontainer">
+                <div id="hauptnavigation" style="width:470px">
+                <!-- <a
+href="http://www.wu.ac.at/" onMouseOver="hauptnav1.src='/img/nav_home2.gif';"
+onMouseOut="hauptnav1.src='/img/nav_home1.gif';"><img
+name="hauptnav1" src="/img/nav_home1.gif" border="0" width="69" height="20" alt="Home WU" /></a><a
+href="http://www.wu.ac.at/portal/" onMouseOver="hauptnav2.src='/img/nav_wu2.gif';"
+onMouseOut="hauptnav2.src='/img/nav_wu1w.gif';"><img
+name="hauptnav2" src="/img/nav_wu1w.gif" border="0" width="50" height="20" alt="WU" /></a><a
+href="http://www.wu.ac.at/lehre/" onMouseOver="hauptnav3.src='/img/nav_lehre2.gif';"
+onMouseOut="hauptnav3.src='/img/nav_lehre1.gif';"><img
+name="hauptnav3" src="/img/nav_lehre1.gif" border="0" width="68" height="19" alt="Lehre" /></a><a
+href="http://www.wu.ac.at/forschung/" onMouseOver="hauptnav4.src='/img/nav_forschung2.gif';"
+onMouseOut="hauptnav4.src='/img/nav_forschung1.gif';"><img
+name="hauptnav4" src="/img/nav_forschung1.gif" border="0" width="98" height="19" alt="Forschung" /></a><a
+href="http://www.wu.ac.at/service/" onMouseOver="hauptnav5.src='/img/nav_informationfuer2.gif';"
+onMouseOut="hauptnav5.src='/img/nav_informationfuer1.gif';"><img
+name="hauptnav5" src="/img/nav_informationfuer1.gif" border="0" width="140" height="20" alt="Information für..." /></a>
+                --> </div>
+               
+
+
+  		<div id="icons"><span class="loginzeile"></span><a href="/cgi-bin/vvz.pl?N=72199;LV=1;C=P;S=26W;LANG=EN"><img src="/img/lang_en.gif" title="English" alt="English" border="0" /></a><a
+href="/cgi-bin/vvz.pl?C=P&N=72199&S=26W&LANG=DE;PR=1" onMouseOver="icon4.src='/img/icon4_blau.gif';setnewtext('cdiv','Seite drucken');"
+onMouseOut="icon4.src='/img/icon4.gif';setnewtext('cdiv','');" target="_new"><img
+name="icon4" src="/img/icon4.gif" border="0" width="23" height="13" alt="Seite drucken" /></a></div>
+  		</div>
+  		<br clear="all" />
+
+  
+        <div id="contentcontainer">
+
+
+<div id="menu">
+
+<form class="form" action="/cgi-bin/vvz.pl" method="get">
+<select name="S" size="0" class="quicklink" onchange="form.submit()">
+<option value="">Semester wechseln&nbsp;&nbsp;</option>
+<option value="26W" selected="selected">WiSe 2026/27</option>
+<option value="26S">SoSe 2026</option>
+<option value="25W">WiSe 2025/26</option>
+<option value="25S">SoSe 2025</option>
+<option value="24W">WiSe 2024/25</option>
+<option value="24S">SoSe 2024</option>
+<option value="23W">WiSe 2023/24</option>
+<option value="23S">SoSe 2023</option>
+<option value="22W">WiSe 2022/23</option>
+<option value="22S">SoSe 2022</option>
+<option value="21W">WiSe 2021/22</option>
+<option value="21S">SoSe 2021</option>
+<option value="20W">WiSe 2020/21</option>
+<option value="20S">SoSe 2020</option>
+<option value="19W">WiSe 2019/20</option>
+<option value="19S">SoSe 2019</option>
+<option value="18W">WiSe 2018/19</option>
+<option value="18S">SoSe 2018</option>
+<option value="17W">WiSe 2017/18</option>
+<option value="17S">SoSe 2017</option>
+<option value="16W">WiSe 2016/17</option>
+<option value="16S">SoSe 2016</option>
+<option value="15W">WiSe 2015/16</option>
+<option value="15S">SoSe 2015</option>
+<option value="14W">WiSe 2014/15</option>
+<option value="14S">SoSe 2014</option>
+<option value="13W">WiSe 2013/14</option>
+<option value="13S">SoSe 2013</option>
+<option value="12W">WiSe 2012/13</option>
+<option value="12S">SoSe 2012</option>
+<option value="11W">WiSe 2011/12</option>
+<option value="11S">SoSe 2011</option>
+<option value="10W">WiSe 2010/11</option>
+<option value="10S">SoSe 2010</option>
+<option value="09W">WiSe 2009/10</option>
+<option value="09S">SoSe 2009</option>
+<option value="08W">WiSe 2008/09</option>
+<option value="08S">SoSe 2008</option>
+<option value="07W">WiSe 2007/08</option>
+<option value="07S">SoSe 2007</option>
+<option value="06W">WiSe 2006/07</option>
+<option value="06S">SoSe 2006</option>
+<option value="05W">WiSe 2005/06</option>
+<option value="05S">SoSe 2005</option>
+<option value="04W">WiSe 2004/05</option>
+<option value="04S">SoSe 2004</option>
+
+</select>
+<input type="hidden" name="LANG" value="DE" />
+<input type="hidden" name="U" value="H" />
+</form>
+  <ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94016;S=26W;LANG=DE;U=H">Studienvorbereitende Lehrveranstaltungen</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94074;S=26W;LANG=DE;U=H">Bachelorstudien</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94042;S=26W;LANG=DE;U=H">Masterstudien</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94013;S=26W;LANG=DE;U=H">Doktoratsstudium/PhD</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94054;S=26W;LANG=DE;U=H">Intern. Programme / Courses in English</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94057;S=26W;LANG=DE;U=H">Studienbeschleunigungs-<br />programm</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=M;LV=3;L2=S;L3=S;S=26W;LANG=DE;U=H">Service</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;S=26W;LANG=DE;U=H">eVVZ Start</a></li>
+</ul><p class="nav"></p>
+</div>
+
+
+
+
+
+
+
+
+
+<div id="content">
+
+  <div id="content_durchgehend">
+
+<span class="pfad">Pfad: <a href="/cgi-bin/vvz.pl?S=26W;LANG=DE;U=H">VVZ WiSe 2026/27</a>
+<p class="pfad"><a href="http://bach.wu.ac.at/d/mvvz/semester/26W/">Mobilversion</a></p>
+</span>
+<p class="fuenfpixel">&nbsp;</p>
+<span style="font-family:Arial,Helvetica,sans-serif;font-size:10pt">  <b>Luna Rigby</b>, MSc (WU)<br /><br /></span>
+<table class="tab" cellspacing="0" cellpadding="3" style="width:100%">
+<tr>
+<td class="thdb" style="width:40pt">Nr.</td>
+<td class="thdb" colspan="2" style="width:50pt">LV-Typ(en)</td>
+<td class="thdb">LV-Leiter/in, LV-Titel</td>
+</tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0120</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0120;LV=1;S=26W;LANG=DE"><b>RIGBY L.:</b>
+Statistik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1272</b></td>
+<td class="tdw" style="vertical-align:top"></td>
+<td class="tdw" style="vertical-align:top">RE&nbsp;&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1272;LV=1;S=26W;LANG=DE"><b>RIGBY L.:</b>
+Walk-in-Tutorial Mathematik<br />
+</a></td></tr>
+</table>
+
+<!--
+  <h1>Suche im VVZ</h1>
+  <ul class="pfeilblaulink">
+    <li class="pfeilblaulink"><a href="#">1. Liste</a></li>
+  </ul>
+  <p class="fuenfpixel">
+  <ul class="pfeilblaulink">
+    <li class="pfeilblaulink"><a href="#">2. Liste (immer nur ein Element pro Liste!)</a></li>
+  </ul>
+  <p class="fuenfpixel">
+
+  <h2>&Uuml;berschrift 2</h2>
+  <font class="text">
+  text kommt immer in class="text"
+  </font>
+  <font class="text_hervorhebung">
+  Das ist eine Hervorhebung im Text.
+  </font>
+  <font class="text">
+  text, text, text
+  </font>
+
+  <p class="zwanzigpixel"></p>
+
+  <img src="http://html.wu.ac.at/bilder/Strangepork_s.jpg" border="0" alt="foto">
+-->
+  <hr class="impressum" /><font class="pfad">&#169; Wirtschaftsuniversit&#228;t Wien &#124; <a href="mailto:vvz@wu.ac.at">Kontakt</a></font>
+
+  </div>
+
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

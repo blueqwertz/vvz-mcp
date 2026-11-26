@@ -1,0 +1,1788 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "">
+
+<html lang="de">
+<head>
+<title>Elektronisches Vorlesungsverzeichnis</title>
+
+<META name="author" content="bykroencke" />
+<META name="publisher" content="bykroencke" />
+<META name="copyright" content="bykroencky" />
+<META name="description" content="wuwien" />
+<META name="keywords" content="wuwien" />
+<META http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<link rel="stylesheet" href="/css/layout.css" type="text/css" />
+
+<script LANGUAGE="JavaScript" src="/js/rollover.js" type="text/javascript">
+</script>
+
+<script language="javascript" type ="text/javascript">
+  function setnewtext(o,t) {
+    var obj=document.getElementById(o);
+    if (obj) {
+      obj.innerHTML=t;
+    }
+  }
+</script>
+
+<style type="text/css">
+<!--
+.tab  { border:1px solid black;margin:0px }
+.thd  { font-weight:bold;background-color:#283579;color:white;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.thdb { font-weight:bold;background-color:#283579;color:white;border-bottom:1px solid black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.tdg  { background-color:#E0E0E0;color:black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.tdw  { background-color:#FFFFFF;color:black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.grey { color:#E0E0E0;background-color:transparent }
+.text { font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+a     { background-color:transparent;text-decoration:none }
+
+-->
+</style>
+
+</head>
+<body background="" style="background-repeat:no-repeat" >
+
+  <div id="header"><a href="http://www.wu.ac.at/"><img src="/img/header2022-05.png" width="730" height="140" alt="wu-wien" border="0" />
+  <!-- a href="http://www.wu.ac.at/"><img align="right" src="/img/Akkreditierungslogos-2021-02.png" width="401" height="65" alt="wu-wien" border="0" / --></a></div>
+  <div id="hauptnavcontainer">
+                <div id="hauptnavigation" style="width:470px">
+                <!-- <a
+href="http://www.wu.ac.at/" onMouseOver="hauptnav1.src='/img/nav_home2.gif';"
+onMouseOut="hauptnav1.src='/img/nav_home1.gif';"><img
+name="hauptnav1" src="/img/nav_home1.gif" border="0" width="69" height="20" alt="Home WU" /></a><a
+href="http://www.wu.ac.at/portal/" onMouseOver="hauptnav2.src='/img/nav_wu2.gif';"
+onMouseOut="hauptnav2.src='/img/nav_wu1w.gif';"><img
+name="hauptnav2" src="/img/nav_wu1w.gif" border="0" width="50" height="20" alt="WU" /></a><a
+href="http://www.wu.ac.at/lehre/" onMouseOver="hauptnav3.src='/img/nav_lehre2.gif';"
+onMouseOut="hauptnav3.src='/img/nav_lehre1.gif';"><img
+name="hauptnav3" src="/img/nav_lehre1.gif" border="0" width="68" height="19" alt="Lehre" /></a><a
+href="http://www.wu.ac.at/forschung/" onMouseOver="hauptnav4.src='/img/nav_forschung2.gif';"
+onMouseOut="hauptnav4.src='/img/nav_forschung1.gif';"><img
+name="hauptnav4" src="/img/nav_forschung1.gif" border="0" width="98" height="19" alt="Forschung" /></a><a
+href="http://www.wu.ac.at/service/" onMouseOver="hauptnav5.src='/img/nav_informationfuer2.gif';"
+onMouseOut="hauptnav5.src='/img/nav_informationfuer1.gif';"><img
+name="hauptnav5" src="/img/nav_informationfuer1.gif" border="0" width="140" height="20" alt="Information für..." /></a>
+                --> </div>
+               
+
+
+  		<div id="icons"><span class="loginzeile"></span><a href="/cgi-bin/vvz.pl?LV=1;S=26W;JOIN=AND;C=S;T=a*;LANG=EN"><img src="/img/lang_en.gif" title="English" alt="English" border="0" /></a><a
+href="/cgi-bin/vvz.pl?C=S&S=26W&LANG=DE&JOIN=AND&T=a*;PR=1" onMouseOver="icon4.src='/img/icon4_blau.gif';setnewtext('cdiv','Seite drucken');"
+onMouseOut="icon4.src='/img/icon4.gif';setnewtext('cdiv','');" target="_new"><img
+name="icon4" src="/img/icon4.gif" border="0" width="23" height="13" alt="Seite drucken" /></a></div>
+  		</div>
+  		<br clear="all" />
+
+  
+        <div id="contentcontainer">
+
+
+<div id="menu">
+
+<form class="form" action="/cgi-bin/vvz.pl" method="get">
+<select name="S" size="0" class="quicklink" onchange="form.submit()">
+<option value="">Semester wechseln&nbsp;&nbsp;</option>
+<option value="26W" selected="selected">WiSe 2026/27</option>
+<option value="26S">SoSe 2026</option>
+<option value="25W">WiSe 2025/26</option>
+<option value="25S">SoSe 2025</option>
+<option value="24W">WiSe 2024/25</option>
+<option value="24S">SoSe 2024</option>
+<option value="23W">WiSe 2023/24</option>
+<option value="23S">SoSe 2023</option>
+<option value="22W">WiSe 2022/23</option>
+<option value="22S">SoSe 2022</option>
+<option value="21W">WiSe 2021/22</option>
+<option value="21S">SoSe 2021</option>
+<option value="20W">WiSe 2020/21</option>
+<option value="20S">SoSe 2020</option>
+<option value="19W">WiSe 2019/20</option>
+<option value="19S">SoSe 2019</option>
+<option value="18W">WiSe 2018/19</option>
+<option value="18S">SoSe 2018</option>
+<option value="17W">WiSe 2017/18</option>
+<option value="17S">SoSe 2017</option>
+<option value="16W">WiSe 2016/17</option>
+<option value="16S">SoSe 2016</option>
+<option value="15W">WiSe 2015/16</option>
+<option value="15S">SoSe 2015</option>
+<option value="14W">WiSe 2014/15</option>
+<option value="14S">SoSe 2014</option>
+<option value="13W">WiSe 2013/14</option>
+<option value="13S">SoSe 2013</option>
+<option value="12W">WiSe 2012/13</option>
+<option value="12S">SoSe 2012</option>
+<option value="11W">WiSe 2011/12</option>
+<option value="11S">SoSe 2011</option>
+<option value="10W">WiSe 2010/11</option>
+<option value="10S">SoSe 2010</option>
+<option value="09W">WiSe 2009/10</option>
+<option value="09S">SoSe 2009</option>
+<option value="08W">WiSe 2008/09</option>
+<option value="08S">SoSe 2008</option>
+<option value="07W">WiSe 2007/08</option>
+<option value="07S">SoSe 2007</option>
+<option value="06W">WiSe 2006/07</option>
+<option value="06S">SoSe 2006</option>
+<option value="05W">WiSe 2005/06</option>
+<option value="05S">SoSe 2005</option>
+<option value="04W">WiSe 2004/05</option>
+<option value="04S">SoSe 2004</option>
+
+</select>
+<input type="hidden" name="LANG" value="DE" />
+<input type="hidden" name="U" value="H" />
+</form>
+  <ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94016;S=26W;LANG=DE;U=H">Studienvorbereitende Lehrveranstaltungen</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94074;S=26W;LANG=DE;U=H">Bachelorstudien</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94042;S=26W;LANG=DE;U=H">Masterstudien</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94013;S=26W;LANG=DE;U=H">Doktoratsstudium/PhD</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94054;S=26W;LANG=DE;U=H">Intern. Programme / Courses in English</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94057;S=26W;LANG=DE;U=H">Studienbeschleunigungs-<br />programm</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=M;LV=3;L2=S;L3=S;S=26W;LANG=DE;U=H">Service</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;S=26W;LANG=DE;U=H">eVVZ Start</a></li>
+</ul><p class="nav"></p>
+</div>
+
+
+
+
+
+
+
+
+
+<div id="content">
+
+  <div id="content_durchgehend">
+
+<span style="font-family:Arial,Helvetica,sans-serif;font-size:10pt"><b>Suchkriterien:</b> LV-Titel = "a*"
+<br /><b>Suchergebnis auf 250 Lehrveranstaltungen gekürzt!</b></span>
+<table class="tab" cellspacing="0" cellpadding="3" style="width:100%">
+<tr>
+<td class="thdb" style="width:40pt">Nr.</td>
+<td class="thdb" colspan="2" style="width:50pt">LV-Typ(en)</td>
+<td class="thdb">LV-Leiter/in, LV-Titel</td>
+</tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0003</b></td>
+<td class="tdg" style="vertical-align:top">LVP</td>
+<td class="tdg" style="vertical-align:top">LVP&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0003;LV=1;S=26W;LANG=DE"><b>RUDLOFF B.:</b>
+Mathematik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0016</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0016;LV=1;S=26W;LANG=DE"><b>TAUDES A. &#183; GISMONDI R.:</b>
+Produktionsmanagement (Research Seminar)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0024</b></td>
+<td class="tdg" style="vertical-align:top">FS&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0024;LV=1;S=26W;LANG=DE"><b>FÜRST E.:</b>
+Kurs V, Seminar A - Nachhaltige Verkehrswirtschaft und Logistik<br />
+SBWL Kurs V - Transportwirtschaft und Logistik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0061</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0061;LV=1;S=26W;LANG=DE"><b>BRÜCK F.:</b>
+Cross-Cultural Competence: Australia, Canada, New Zealand<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0067</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0067;LV=1;S=26W;LANG=DE"><b>SZCZEPANSKI J.:</b>
+Simulated Tax Treaty Negotiations with Brazil<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0069</b></td>
+<td class="tdw" style="vertical-align:top">VUE&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0069;LV=1;S=26W;LANG=DE"><b>SCHRAMM H.:</b>
+Kurs III/IV - Internationales Transport- und Logistikmanagement<br />
+SBWL Kurs III - Transportwirtschaft und Logistik<br />
+SBWL Kurs IV - Transportwirtschaft und Logistik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0112</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0112;LV=1;S=26W;LANG=DE"><b>HLAVINOVA J. &#183; COLAK M.:</b>
+Quantitative Methods I<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0119</b></td>
+<td class="tdw" style="vertical-align:top">LVP</td>
+<td class="tdw" style="vertical-align:top">LVP&nbsp;&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0119;LV=1;S=26W;LANG=DE"><b>REINER G. &#183; FIALA MA. &#183; EDER SU.:</b>
+Beschaffung, Logistik, Produktion<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0122</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0122;LV=1;S=26W;LANG=DE"><b>PEKAREK-KOSTKA K.:</b>
+Statistik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0178</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0178;LV=1;S=26W;LANG=DE"><b>VRANES E.:</b>
+Legal Theory<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0204</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0204;LV=1;S=26W;LANG=DE"><b>POSCH M.:</b>
+SBWL Kurs III - Business Training<br />
+SBWL Kurs III - Wirtschaftstraining & Bildungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0211</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0211;LV=1;S=26W;LANG=DE"><b>KREMSLEHNER D.:</b>
+S10 Orientierungskurs Finanzwirtschaft<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0248</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0248;LV=1;S=26W;LANG=DE"><b>KAGAN A.:</b>
+Value Based Engineering I<br />
+SBWL Kurs III - Business Information Systems<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0281</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0281;LV=1;S=26W;LANG=DE"><b>TAUSS A. &#183; KESSLER SA.:</b>
+Sozialstruktur und sozialer Wandel<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0282</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0282;LV=1;S=26W;LANG=DE"><b>MÜRMANN A.:</b>
+Course V - Insurance Economics<br />
+SBWL Kurs V - Finance: Markets, Institutions and Instruments<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0301</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0301;LV=1;S=26W;LANG=DE"><b>KOPPEL A.:</b>
+Global Media Marketing<br />
+SBWL Kurs III - International Marketing Management<br />
+SBWL Kurs IV - International Marketing Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0306</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0306;LV=1;S=26W;LANG=DE"><b>MASSATTI R.:</b>
+Future Trends in International Business<br />
+SBWL Kurs III - International Marketing Management<br />
+SBWL Kurs IV - International Marketing Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0317</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0317;LV=1;S=26W;LANG=DE"><b>BERGER U.:</b>
+Spiel- und Kontrakttheorie<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0319</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0319;LV=1;S=26W;LANG=DE"><b>ZIHR M.:</b>
+Accounting & Management Control III<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0352</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0352;LV=1;S=26W;LANG=DE"><b>HELLERSTEIN W.:</b>
+U.S. Subnational Tax Law<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0355</b></td>
+<td class="tdg" style="vertical-align:top">AG</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0355;LV=1;S=26W;LANG=DE"><b>SZUDOCZKY R.:</b>
+EUCOTAX<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0379</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0379;LV=1;S=26W;LANG=DE"><b>TRAIMER M.:</b>
+Öffentliches IT-Recht<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0382</b></td>
+<td class="tdg" style="vertical-align:top">VUE&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0382;LV=1;S=26W;LANG=DE"><b>EINBOCK M. &#183; CORIC I.:</b>
+Kurs III/IV - Supply Chain Management im Handel<br />
+SBWL Kurs III - Transportwirtschaft und Logistik<br />
+SBWL Kurs IV - Transportwirtschaft und Logistik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0388</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0388;LV=1;S=26W;LANG=DE"><b>HERBST C. &#183; HÖDL S.:</b>
+International Mergers & Acquisitions<br />
+SBWL Kurs V - International Business<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0396</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0396;LV=1;S=26W;LANG=DE"><b>KIMSEY M.:</b>
+Specialization in Business Administration Course II - Fundamentals in Change Management<br />
+SBWL Kurs II - Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0397</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0397;LV=1;S=26W;LANG=DE"><b>LANGER H.:</b>
+Stress- und Selbstmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0400</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0400;LV=1;S=26W;LANG=DE"><b>WURZER M.:</b>
+Advanced Data Analysis with R<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0413</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0413;LV=1;S=26W;LANG=DE"><b>KOLLER MO. &#183; BIEG T.:</b>
+Research Methods in Marketing<br />
+SBWL Kurs III - Marketing and Consumer Research<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0422</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0422;LV=1;S=26W;LANG=DE"><b>HOLLAUS B.:</b>
+Umweltrecht<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0435</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0435;LV=1;S=26W;LANG=DE"><b>BACH A.:</b>
+Course II - Strategic Business Analytics and Investment Decisions<br />
+SBWL Kurs II - Unternehmensführung und Controlling<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0441</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0441;LV=1;S=26W;LANG=DE"><b>CULOT G.:</b>
+Sustainable and Humanitarian Supply Chains 2 (SH 2)<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0446</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0446;LV=1;S=26W;LANG=DE"><b>PETUTSCHNIG M. &#183; FRABERGER F.:</b>
+S3BWS1 Spezialfragen Steuerbilanzpolitik und Rechtsformwahl<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0447</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0447;LV=1;S=26W;LANG=DE"><b>BRIGHTWELL M.:</b>
+S3BWS2 Investition, Finanzierung und Steuern<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0456</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0456;LV=1;S=26W;LANG=DE"><b>BRAND MA. &#183; GAMBICORTI A.:</b>
+Marketing Research Methods A<br />
+SBWL Kurs III - Marketing<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0465</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0465;LV=1;S=26W;LANG=DE"><b>MAIER H.:</b>
+Makroökonomik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0491</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0491;LV=1;S=26W;LANG=DE"><b>SUTTER F.:</b>
+Abgabenverfahrensrecht<br />
+Juristisches Wahlfach<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0515</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0515;LV=1;S=26W;LANG=DE"><b>MOSER MAR.:</b>
+Grundzüge der IKT & AI (Gruppe C)<br />
+SBWL Kurs I (Grundkurs) - Business Information Systems<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0521</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0521;LV=1;S=26W;LANG=DE"><b>DOLECEK A.:</b>
+Brand Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0530</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0530;LV=1;S=26W;LANG=DE"><b>RUST A.:</b>
+Steuerpolitik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0553</b></td>
+<td class="tdw" style="vertical-align:top">AG</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0553;LV=1;S=26W;LANG=DE"><b>BENDL R.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0558</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0558;LV=1;S=26W;LANG=DE"><b>PROCK A.:</b>
+Applications of Semantic AI in Knowledge Management<br />
+SBWL Kurs III - Knowledge Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0579</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0579;LV=1;S=26W;LANG=DE"><b>KÖNIG M.:</b>
+Understanding Business/Business Planning<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0584</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0584;LV=1;S=26W;LANG=DE"><b>ESSLETZBICHLER J. &#183; SCHOLZ-WÄCKERLE M.:</b>
+Growth, Well-Being and Development B<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0594</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0594;LV=1;S=26W;LANG=DE"><b>EKSI-ALTAY Z. &#183; MEIMANJAN N.:</b>
+Quantitative Methods I<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0627</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0627;LV=1;S=26W;LANG=DE"><b>MÜHLBACHER J.:</b>
+Strategisches Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0635</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0635;LV=1;S=26W;LANG=DE"><b>MÜLLER-CAMEN M. &#183; REICHEL A.:</b>
+Masterarbeit Coaching<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0637</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0637;LV=1;S=26W;LANG=DE"><b>KOCH T. &#183; LEIXNERING S. &#183; MEYER R. &#183; POLZER T.:</b>
+Masterarbeit Coaching<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0640</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0640;LV=1;S=26W;LANG=DE"><b>HORNIK K. &#183; SÜSSENBACH L. &#183; KAZIANKA H. &#183; FUCHS F.:</b>
+Industry Lab IV<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0651</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0651;LV=1;S=26W;LANG=DE"><b>HIRSCHLER K. &#183; PETUTSCHNIG M.:</b>
+Master Thesis Seminar<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0653</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0653;LV=1;S=26W;LANG=DE"><b>RUMLER-PRELOZNIK R.:</b>
+Interview Training - Do's, Don'ts und Must's<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0658</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0658;LV=1;S=26W;LANG=DE"><b>ZWICKL K. &#183; FOREMAN T.:</b>
+Climate Policy<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0660</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0660;LV=1;S=26W;LANG=DE"><b>WURTH-KONCZER K.:</b>
+Begleitveranstaltung zu den Schulpraktischen Studien<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0684</b></td>
+<td class="tdg" style="vertical-align:top"></td>
+<td class="tdg" style="vertical-align:top">ET&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0684;LV=1;S=26W;LANG=DE"><b>WAKOLBINGER T.:</b>
+Access to Specialization: Supply Networks and Services<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0708</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0708;LV=1;S=26W;LANG=DE"><b>KIRRANE S.:</b>
+Data Processing 2: Scalable Data Processing, Legal & Ethical Foundations of Data Science<br />
+SBWL Kurs III - Data Science<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0710</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0710;LV=1;S=26W;LANG=DE"><b>LIENBACHER S. &#183; PROKSCH D.:</b>
+Integrierte Fallstudien zum österreichischen und europäischen Verfassungs- und allgemeinen Verwaltungsrecht<br />
+Integrierte Fallstudien zum Verfassungsrecht und Allgemeinen Verwaltungsrecht<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0711</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0711;LV=1;S=26W;LANG=DE"><b>HUBER TO.:</b>
+Integrierte Fallstudien zum österreichischen und europäischen Verfassungs- und allgemeinen Verwaltungsrecht<br />
+Integrierte Fallstudien zum Verfassungsrecht und Allgemeinen Verwaltungsrecht<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0719</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0719;LV=1;S=26W;LANG=DE"><b>HOMAR P. &#183; FÜHRER DA.:</b>
+Wettbewerbs-, Kartell- und Immaterialgüterrecht<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0727</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0727;LV=1;S=26W;LANG=DE"><b>MUSLIMOVA D.:</b>
+Specialization in Business Administration Course IV - Strategic Management and Organizational Design<br />
+SBWL Kurs IV - Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0728</b></td>
+<td class="tdg" style="vertical-align:top"></td>
+<td class="tdg" style="vertical-align:top">MPV&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0728;LV=1;S=26W;LANG=DE"><b>ASCHAUER E.:</b>
+SBWL Kurs V - Jahresabschlussprüfung<br />
+SBWL Kurs V - Rechnungslegung und Steuerlehre<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0731</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0731;LV=1;S=26W;LANG=DE"><b>SCHNEIDER U.:</b>
+Globalisation and Social Policy II<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0745</b></td>
+<td class="tdg" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0745;LV=1;S=26W;LANG=DE"><b>KRAL F. &#183; LAMPL ST.:</b>
+Humanitarian Logistics<br />
+SBWL Kurs IV - Supply Networks and Services<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0752</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0752;LV=1;S=26W;LANG=DE"><b>GEHART C.:</b>
+Bildungswissenschaft III<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0759</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0759;LV=1;S=26W;LANG=DE"><b>SKALA FR.:</b>
+Research Proposal<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0761</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0761;LV=1;S=26W;LANG=DE"><b>GEISSLER G. &#183; DUNKL B.:</b>
+Betriebswirtschaftliche Vernetzung II<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0768</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0768;LV=1;S=26W;LANG=DE"><b>HUMMEL K.:</b>
+S3SD1 The Practice of Sustainability Disclosure<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0772</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0772;LV=1;S=26W;LANG=DE"><b>MEYER M. &#183; WILLEMS J.:</b>
+Public Governance: Konzepte und Theorien der Steuerung öffentlicher und Nonprofit Organisationen<br />
+SBWL Kurs I (Grundkurs) - Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0778</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0778;LV=1;S=26W;LANG=DE"><b>ÖSTERREICHER C.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0783</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0783;LV=1;S=26W;LANG=DE"><b>HIRSCHLER K. &#183; BRAUN F.:</b>
+S3WP1 Wirtschaftsprüfung<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0785</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0785;LV=1;S=26W;LANG=DE"><b>BRUNNINGER L.:</b>
+Mikroökonomik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0787</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0787;LV=1;S=26W;LANG=DE"><b>HUBER MICH.:</b>
+Integrierte Fallstudien zum österreichischen und europäischen Verfassungs- und allgemeinen Verwaltungsrecht<br />
+Integrierte Fallstudien zum Verfassungsrecht und Allgemeinen Verwaltungsrecht<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0794</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0794;LV=1;S=26W;LANG=DE"><b>AUER-MAYER S. &#183; SCHWAB J.:</b>
+Arbeitsrecht - System und Fallbeispiele<br />
+Arbeitsrecht<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0795</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0795;LV=1;S=26W;LANG=DE"><b>SCHIMA G.:</b>
+European Labor and Social Security Law<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0805</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0805;LV=1;S=26W;LANG=DE"><b>BILGER M. &#183; WEBER D.:</b>
+Applied Socioeconomic Theories and Methods<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0812</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0812;LV=1;S=26W;LANG=DE"><b>KRISTLER I.:</b>
+Integrierte Fallstudien zum Verwaltungsverfahren und Rechtsschutz<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0823</b></td>
+<td class="tdg" style="vertical-align:top">VUE&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0823;LV=1;S=26W;LANG=DE"><b>KUMMER S. &#183; LEYDOLF R. &#183; RAPP R.:</b>
+Kurs III/IV - Innovationen in Verkehr und Logistik<br />
+SBWL Kurs III - Transportwirtschaft und Logistik<br />
+SBWL Kurs IV - Transportwirtschaft und Logistik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0825</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0825;LV=1;S=26W;LANG=DE"><b>PLÜMPER T.:</b>
+Socioeconomics Research Seminar<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0834</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0834;LV=1;S=26W;LANG=DE"><b>MICHELITSCH-RIEDL G.:</b>
+Kurs I - Berufseinstieg und Berufsalltag von Wirtschaftspädagog*innen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0842</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0842;LV=1;S=26W;LANG=DE"><b>KOLLER MO. &#183; REGBER M.:</b>
+Marketing Insights<br />
+SBWL Kurs IV - Marketing<br />
+SBWL Kurs IV - International Marketing Management<br />
+SBWL Kurs IV - Digital Marketing<br />
+SBWL Kurs V - Handel und Marketing<br />
+SBWL Kurs V - Marketing and Consumer Research<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0846</b></td>
+<td class="tdg" style="vertical-align:top"></td>
+<td class="tdg" style="vertical-align:top">RE&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0846;LV=1;S=26W;LANG=DE"><b>TSCHACHLER E.:</b>
+Repetitorium aus Öffentlichem Recht<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0874</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0874;LV=1;S=26W;LANG=DE"><b>AUBRUNNER F.:</b>
+Wirtschaftsprivatrecht II<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0877</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0877;LV=1;S=26W;LANG=DE"><b>HENNRICH P.:</b>
+Standards wissenschaftlichen Arbeitens und Zitierens<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0883</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0883;LV=1;S=26W;LANG=DE"><b>DANGL M.:</b>
+Standards rechtswissenschaftlichen Arbeitens und Zitierens<br />
+Grundlagen rechtswissenschaftlichen Arbeitens<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0884</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0884;LV=1;S=26W;LANG=DE"><b>MILD A.:</b>
+Business Models und Data Analytics<br />
+SBWL Kurs IV - Produktionsmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0924</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0924;LV=1;S=26W;LANG=DE"><b>SCHÄFER G. &#183; SCHUBERT A.:</b>
+Field Course: Money, Credit, and Finance<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0950</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0950;LV=1;S=26W;LANG=DE"><b>BARTH T.:</b>
+Gesellschafts- und Kapitalmarktrecht<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0961</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0961;LV=1;S=26W;LANG=DE"><b>BOGNER S.:</b>
+S3CF1 Investitionen, Realoptionen, Fusionen und Übernahmen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0971</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0971;LV=1;S=26W;LANG=DE"><b>MORITZ JO. &#183; SACHERER R.:</b>
+Wahlfach - Grundzüge des Arbeitsrechts<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0985</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0985;LV=1;S=26W;LANG=DE"><b>ESSLETZBICHLER J. &#183; SCHOLZ-WÄCKERLE M.:</b>
+Growth, Well-Being and Development C<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0989</b></td>
+<td class="tdg" style="vertical-align:top"></td>
+<td class="tdg" style="vertical-align:top">ET&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0989;LV=1;S=26W;LANG=DE"><b>FRERICHS S.:</b>
+Access to Specialization: Economy and Society<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0994</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0994;LV=1;S=26W;LANG=DE"><b>ERTL MA.:</b>
+Foundations in Macroeconomics<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1015</b></td>
+<td class="tdg" style="vertical-align:top"></td>
+<td class="tdg" style="vertical-align:top">RE&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1015;LV=1;S=26W;LANG=DE"><b>GUDELJEVIC M.:</b>
+WU Impact Community: Kollaborative Projekte mit Nachhaltigkeitsfaktor (Gruppe 2)<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1052</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1052;LV=1;S=26W;LANG=DE"><b>KIETAIBL C. &#183; DULLINGER T. &#183; HOFMANN NI.:</b>
+Arbeitsrecht - System und Fallbeispiele<br />
+Arbeitsrecht<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1058</b></td>
+<td class="tdg" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1058;LV=1;S=26W;LANG=DE"><b>NICOLUSSI T. &#183; MAZZUCATO M.:</b>
+E&I Course IV/V - Project: Consulting 2<br />
+SBWL Kurs IV - Entrepreneurship & Innovation<br />
+SBWL Kurs V - Entrepreneurship & Innovation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1067</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1067;LV=1;S=26W;LANG=DE"><b>DE SILVA H.:</b>
+Game Theory<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1070</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1070;LV=1;S=26W;LANG=DE"><b>MARKUS J.:</b>
+Designing Global Organizations<br />
+SBWL Kurs IV - International Business<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1088</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1088;LV=1;S=26W;LANG=DE"><b>SOBERNIG S.:</b>
+Algorithmisches Denken und Programmierung (Java)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1092</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1092;LV=1;S=26W;LANG=DE"><b>RASO AN.:</b>
+Kurs I - Computerunterstütztes Rechnungswesen für Schule und Praxis<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1096</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1096;LV=1;S=26W;LANG=DE"><b>BOT A.:</b>
+Social Skills for Preventing Discrimination and Fostering Diversity<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1113</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1113;LV=1;S=26W;LANG=DE"><b>FRANK AL. &#183; SELEM M.:</b>
+Integrierte Fallstudien zum Verwaltungsverfahren und Rechtsschutz<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1118</b></td>
+<td class="tdw" style="vertical-align:top"></td>
+<td class="tdw" style="vertical-align:top">RE&nbsp;&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1118;LV=1;S=26W;LANG=DE"><b>HEIL A. &#183; HARING L.:</b>
+Prüfungskurs für Einführung in die Rechtswissenschaften<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1161</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1161;LV=1;S=26W;LANG=DE"><b>PICHLER S. &#183; CARVALHO GARCIA VIALE R.:</b>
+Course IV - Risk Management<br />
+SBWL Kurs IV - Finance: Markets, Institutions and Instruments<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1168</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1168;LV=1;S=26W;LANG=DE"><b>STRASS S.:</b>
+Venture Capital & Start-ups<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1174</b></td>
+<td class="tdg" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1174;LV=1;S=26W;LANG=DE"><b>GRZADZIEL A.:</b>
+Social Media Strategy<br />
+SBWL Kurs III - Digital Marketing<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1179</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1179;LV=1;S=26W;LANG=DE"><b>HERLES M.:</b>
+IAW: Introduction Academic Writing & Basic Research Methods (Group B)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1198</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1198;LV=1;S=26W;LANG=DE"><b>JACSÓ J.:</b>
+Strafrecht I: Wirtschafts- und Finanzstrafrecht<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1206</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1206;LV=1;S=26W;LANG=DE"><b>BAIER R.:</b>
+Business Automation with Power Automate & AI Builder<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1207</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1207;LV=1;S=26W;LANG=DE"><b>HAMPEL G.:</b>
+Unternehmen in der Krise - Insolvenz und Sanierung<br />
+Juristisches Wahlfach<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1223</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1223;LV=1;S=26W;LANG=DE"><b>LUTZ S.:</b>
+S3INV2 Active Portfolio Management II<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1227</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1227;LV=1;S=26W;LANG=DE"><b>MRAK M.:</b>
+S3ATF1/2 Advanced Topics in International Finance<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1233</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1233;LV=1;S=26W;LANG=DE"><b>DOSTAL A.:</b>
+Vorbereitender Deutschkurs für Incoming Austauschstudierende (mäßig Fortgeschrittene)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1238</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1238;LV=1;S=26W;LANG=DE"><b>RAMMEL C.:</b>
+Service Learning I<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1270</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1270;LV=1;S=26W;LANG=DE"><b>FELLNER-RÖHLING G.:</b>
+Foundations of Microeconomics (MSc Economics)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1273</b></td>
+<td class="tdg" style="vertical-align:top"></td>
+<td class="tdg" style="vertical-align:top">RE&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1273;LV=1;S=26W;LANG=DE"><b>HEY NI.:</b>
+Walk-in-Tutorial Mathematik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1281</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1281;LV=1;S=26W;LANG=DE"><b>GRANADA E. &#183; GREINER BE.:</b>
+Game Theory I: Strategic Behavior<br />
+SBWL Kurs I (Grundkurs) - Decision Sciences: Game Theory, Psychology, and Data Analysis<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1304</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1304;LV=1;S=26W;LANG=DE"><b>REINER G. &#183; ARIKAN FICHTINGER E. &#183; SILBERMAYR L.:</b>
+Decision Models and Analysis - Operations Management (SC DMA)<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1309</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1309;LV=1;S=26W;LANG=DE"><b>PROSSER A.:</b>
+SCA 3: Big Data & AI (Group C)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1312</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1312;LV=1;S=26W;LANG=DE"><b>DORNER V. &#183; FELLNER-RÖHLING G. &#183; RUIZ MORENO J.:</b>
+Digital Markets and Strategies B<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1320</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1320;LV=1;S=26W;LANG=DE"><b>SCHUMACHER C.:</b>
+Advanced Topics in Strategy: Transforming your Business with AI<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1384</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1384;LV=1;S=26W;LANG=DE"><b>STAIN B.:</b>
+Vorbereitender Deutschkurs für Incoming Austauschstudierende (mäßig Fortgeschrittene)<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1396</b></td>
+<td class="tdw" style="vertical-align:top">LVP</td>
+<td class="tdw" style="vertical-align:top">LVP&nbsp;&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1396;LV=1;S=26W;LANG=DE"><b>HEY NI.:</b>
+Mathematik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1408</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1408;LV=1;S=26W;LANG=DE"><b>ENDERLE D.:</b>
+Makroökonomik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1421</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1421;LV=1;S=26W;LANG=DE"><b>RABITSCH K.:</b>
+Foundations of Macroeconomics (MSc Economics)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1454</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1454;LV=1;S=26W;LANG=DE"><b>BEER A. &#183; STROMMER P.:</b>
+Management and Communication<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1474</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1474;LV=1;S=26W;LANG=DE"><b>DIMITROVA M.:</b>
+Global Careers<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1484</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1484;LV=1;S=26W;LANG=DE"><b>ZAKERI B. &#183; SURANA K.:</b>
+Industry Lab C<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1487</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1487;LV=1;S=26W;LANG=DE"><b>CARROLL B.:</b>
+How Investing Works<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1492</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1492;LV=1;S=26W;LANG=DE"><b>HERMANN A.:</b>
+Ethik und Diversität<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1500</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1500;LV=1;S=26W;LANG=DE"><b>RYCHLY-RESETAR N.:</b>
+Standards wissenschaftlichen Arbeitens und Zitierens<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1506</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1506;LV=1;S=26W;LANG=DE"><b>JANKOWITSCH R. &#183; HALLING P.:</b>
+Course II - Financial Management and Valuation<br />
+SBWL Kurs II - Finance: Markets, Institutions and Instruments<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1508</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1508;LV=1;S=26W;LANG=DE"><b>PERNER S.:</b>
+Privatrecht einschließlich zivilgerichtliches Verfahren<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1522</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1522;LV=1;S=26W;LANG=DE"><b>GRISOLD T.:</b>
+Grundlagen der Wirtschaftsinformatik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1527</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1527;LV=1;S=26W;LANG=DE"><b>VAZQUEZ M.:</b>
+Foundation of Information Systems<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1533</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1533;LV=1;S=26W;LANG=DE"><b>SCHILLER AL.:</b>
+Grundlagen der Wirtschaftsinformatik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1540</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1540;LV=1;S=26W;LANG=DE"><b>BORST D.:</b>
+Grundlagen der Wirtschaftsinformatik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1542</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1542;LV=1;S=26W;LANG=DE"><b>NEUMAYER N.:</b>
+Grundlagen der Wirtschaftsinformatik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1553</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1553;LV=1;S=26W;LANG=DE"><b>FUHRMANN K.:</b>
+Jahresabschluss und Unternehmensberichte<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1580</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1580;LV=1;S=26W;LANG=DE"><b>STADLER T.:</b>
+Fremdsprachliche Wirtschaftskommunikation I - Russisch<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1584</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1584;LV=1;S=26W;LANG=DE"><b>BUNTE J. &#183; JUST PA.:</b>
+Zukunftsfähiges Wirtschaften: Vertiefung und Anwendung<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1603</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1603;LV=1;S=26W;LANG=DE"><b>KOMORI M.:</b>
+Communicating in International Contexts<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1605</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1605;LV=1;S=26W;LANG=DE"><b>LANGER H. &#183; HOLZER E.:</b>
+Soziale Kompetenz im Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1609</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1609;LV=1;S=26W;LANG=DE"><b>KUNTNER M.:</b>
+Jahresabschluss und Unternehmensberichte<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1614</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1614;LV=1;S=26W;LANG=DE"><b>BAUM K.:</b>
+Grundlagen der Wirtschaftsinformatik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1626</b></td>
+<td class="tdg" style="vertical-align:top"></td>
+<td class="tdg" style="vertical-align:top">RE&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1626;LV=1;S=26W;LANG=DE"><b>BÖHM BE.:</b>
+Repetitorium aus Betriebswirtschaft und digitale Ökonomie (BWDI)<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1633</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1633;LV=1;S=26W;LANG=DE"><b>SCHAUER E.:</b>
+Statistik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1652</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1652;LV=1;S=26W;LANG=DE"><b>STREMBECK M.:</b>
+Research Methods in Computational Social Science and Information Systems<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1667</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1667;LV=1;S=26W;LANG=DE"><b>EISENHUT G.:</b>
+Unternehmensrechnung und Unternehmensplanung<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1679</b></td>
+<td class="tdg" style="vertical-align:top">VUE&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1679;LV=1;S=26W;LANG=DE"><b>HALLING P. &#183; YU T.:</b>
+Course I - Principles of Capital Markets<br />
+SBWL Kurs I (Grundkurs) - Finance: Markets, Institutions and Instruments<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1683</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1683;LV=1;S=26W;LANG=DE"><b>BRACCIOLI F.:</b>
+Political Economy (Applied Track)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1699</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1699;LV=1;S=26W;LANG=DE"><b>SPORN B. &#183; MÖSLINGER-GEHMAYR M.:</b>
+Strategic Leadership<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1702</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1702;LV=1;S=26W;LANG=DE"><b>ESSLETZBICHLER J. &#183; PEER S.:</b>
+Forschungswerkstatt Wirtschaft - Umwelt - Politik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1705</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1705;LV=1;S=26W;LANG=DE"><b>MAUTNER GE.:</b>
+Kleine Gespräche - Große Wirkung! - Small Talk für Kontakte und Karriere<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1712</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1712;LV=1;S=26W;LANG=DE"><b>MÜHLEBACH M. &#183; MOGER A.:</b>
+Statistical and Machine Learning<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1724</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1724;LV=1;S=26W;LANG=DE"><b>FILIPEK MA.:</b>
+Methods of Empirical Social Research<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1734</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1734;LV=1;S=26W;LANG=DE"><b>BELLAK C.:</b>
+Mikroökonomik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1737</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1737;LV=1;S=26W;LANG=DE"><b>BELLAK C.:</b>
+Mikroökonomik für Wirtschaftsrecht<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1748</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1748;LV=1;S=26W;LANG=DE"><b>WALLNER MI.:</b>
+Makroökonomik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1753</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1753;LV=1;S=26W;LANG=DE"><b>ARENAS ARROYO E.:</b>
+Field Course: Labor and Organizational Economics<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1798</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1798;LV=1;S=26W;LANG=DE"><b>DRAGONE R.:</b>
+Research Seminar: Sustainable and Humanitarian Logistics<br />
+SBWL Kurs V - Supply Networks and Services<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1800</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1800;LV=1;S=26W;LANG=DE"><b>WABITSCH E.:</b>
+Grundlagen des Europarechts<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1805</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1805;LV=1;S=26W;LANG=DE"><b>THOMSON-WOHLGEMUTH G.:</b>
+Vorbereitender Deutschkurs für Incoming Austauschstudierende (Anfänger)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1807</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1807;LV=1;S=26W;LANG=DE"><b>BAUER ST.:</b>
+Information Systems Project Governance und Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1810</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1810;LV=1;S=26W;LANG=DE"><b>NEUMANNOVA A.:</b>
+Information Systems Project Governance and Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1819</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1819;LV=1;S=26W;LANG=DE"><b>JERGITSCH F.:</b>
+The Biggest Risk of All: A Legal Course on Failed Investments<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1834</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1834;LV=1;S=26W;LANG=DE"><b>BERNSTEINER R. &#183; PLODER C. &#183; KOHLEGGER-ASCHER M. &#183; SCHLÖGL S.:</b>
+Grundlagen der Wirtschaftsinformatik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1853</b></td>
+<td class="tdg" style="vertical-align:top"></td>
+<td class="tdg" style="vertical-align:top">ET&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1853;LV=1;S=26W;LANG=DE"><b>FELLNER-RÖHLING G. &#183; WEISS C.:</b>
+Einstieg für Komplementärfach: Spannungsfelder der Ökonomie<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1859</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1859;LV=1;S=26W;LANG=DE"><b>NOVAK AN.:</b>
+Finanzwirtschaft<br />
+Finanzierung<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1879</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1879;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; EGGENHOFER-REHART P.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1880</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1880;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; STOCKLASSER A.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1895</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1895;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; AMANDYKOVA A.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1908</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1908;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; RUDENKO R.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1912</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1912;LV=1;S=26W;LANG=DE"><b>LANDSMANN L. &#183; KOPF S.:</b>
+Communicative Competence in Business Contexts<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1920</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1920;LV=1;S=26W;LANG=DE"><b>HUGUENIN C.:</b>
+Fremdsprachliche Wirtschaftskommunikation I - Französisch<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1921</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1921;LV=1;S=26W;LANG=DE"><b>GARCIA ESTEBAN A.:</b>
+Fremdsprachliche Wirtschaftskommunikation I - Spanisch<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1925</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1925;LV=1;S=26W;LANG=DE"><b>GRÜNHAUS C. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1929</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1929;LV=1;S=26W;LANG=DE"><b>KNOPS N. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1946</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1946;LV=1;S=26W;LANG=DE"><b>HACKL H. &#183; WURZER H.:</b>
+Kurs I - Wirtschaftsinformatik unter didaktischem Aspekt<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1962</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1962;LV=1;S=26W;LANG=DE"><b>ZIHR G.:</b>
+Unternehmensrechnung und Unternehmensplanung<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1981</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1981;LV=1;S=26W;LANG=DE"><b>ATTAR-NIGGEMANN N.:</b>
+Elective - Sustainable Incentive Systems<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1996</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1996;LV=1;S=26W;LANG=DE"><b>MOHR A. &#183; MARITSCHNIK M.:</b>
+ExInt I: Export and Internationalization of SMEs (Group 2)<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1999</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1999;LV=1;S=26W;LANG=DE"><b>TROIANI N. &#183; ZAPKAU F.:</b>
+ExInt I: International SME-Management: Theory and Application (Group 2)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2014</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2014;LV=1;S=26W;LANG=DE"><b>FEURSTEIN MI. &#183; EGGENHOFER-REHART P. &#183; GÜNTÜRKÜN B. &#183; KUMMER S.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2021</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2021;LV=1;S=26W;LANG=DE"><b>FRANK H.:</b>
+ExInt III: Wahlfach - Internationalisierung von Familienunternehmen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2034</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2034;LV=1;S=26W;LANG=DE"><b>FILZMOSER B.:</b>
+Communicating in International Contexts<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2040</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2040;LV=1;S=26W;LANG=DE"><b>HEINZE M. &#183; KUSMENKO I.:</b>
+Econometrics II<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2041</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2041;LV=1;S=26W;LANG=DE"><b>HEINZE M. &#183; KUSMENKO I.:</b>
+Econometrics II<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2049</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2049;LV=1;S=26W;LANG=DE"><b>KAHR E.:</b>
+Computer Networks and Security<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2050</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2050;LV=1;S=26W;LANG=DE"><b>STARINGER C. &#183; LANG M. &#183; RUST A. &#183; SZUDOCZKY R.:</b>
+Praktikum Steuerrecht<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2057</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2057;LV=1;S=26W;LANG=DE"><b>BAIER R.:</b>
+Kooperativ Verhandeln<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2062</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2062;LV=1;S=26W;LANG=DE"><b>SEELIGER J.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2066</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2066;LV=1;S=26W;LANG=DE"><b>SCHATZL B.:</b>
+Fremdsprachliche Wirtschaftskommunikation II - Spanisch<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2076</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2076;LV=1;S=26W;LANG=DE"><b>ZEHETGRUBER M.:</b>
+Fremdsprachliche Wirtschaftskommunikation II - Französisch<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2078</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2078;LV=1;S=26W;LANG=DE"><b>CRETIN J.:</b>
+Fremdsprachliche Wirtschaftskommunikation II - Französisch<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2082</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2082;LV=1;S=26W;LANG=DE"><b>TREITL S.:</b>
+Methods and Tools in Supply Chain and Operations Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2087</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2087;LV=1;S=26W;LANG=DE"><b>ESCOBAR-RUMLER M.:</b>
+Grundlagen des Europarechts<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2097</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2097;LV=1;S=26W;LANG=DE"><b>STARINGER C.:</b>
+Business Tax Law<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2099</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2099;LV=1;S=26W;LANG=DE"><b>LAMPE MA.:</b>
+Kurs I - Wirtschaftsgeschichte: Einführung in die Wirtschaftsgeschichte<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2104</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2104;LV=1;S=26W;LANG=DE"><b>LANGER H. &#183; VIDMAR L.:</b>
+Soziale Kompetenz im Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2109</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2109;LV=1;S=26W;LANG=DE"><b>HUMAN S.:</b>
+Research Methods of Information Systems<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2114</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2114;LV=1;S=26W;LANG=DE"><b>VOGLER A.:</b>
+Standards wissenschaftlichen Arbeitens und Zitierens<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2125</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2125;LV=1;S=26W;LANG=DE"><b>MARTINUZZI R. &#183; SPÖRK A. &#183; IVANOVA S.:</b>
+Course III - Sustainability in Practice: Designing Effective and Sustainable Change Processes<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2156</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2156;LV=1;S=26W;LANG=DE"><b>STIASSNY A.:</b>
+Mikroökonomik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2161</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2161;LV=1;S=26W;LANG=DE"><b>MARGARYAN S.:</b>
+Public Sector Economics<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2173</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2173;LV=1;S=26W;LANG=DE"><b>WURM EL.:</b>
+Mikroökonomik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2186</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2186;LV=1;S=26W;LANG=DE"><b>BAUMGARTL V. &#183; CRIVOI A.:</b>
+Advanced Issues of European Business Law<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2194</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2194;LV=1;S=26W;LANG=DE"><b>FEICHTER C.:</b>
+Doktoratskurs: Corporate Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2198</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2198;LV=1;S=26W;LANG=DE"><b>TSCHMUCK P.:</b>
+Wirtschaftspolitik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2204</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2204;LV=1;S=26W;LANG=DE"><b>POSCH H. &#183; BOSCHERT F.:</b>
+Leadership: Sense and Purpose in Leading People<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2206</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2206;LV=1;S=26W;LANG=DE"><b>ZELLMANN J.:</b>
+Mikroökonomik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2216</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2216;LV=1;S=26W;LANG=DE"><b>ZUBA R.:</b>
+International Marketing - Get the Real Life Experience<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2223</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2223;LV=1;S=26W;LANG=DE"><b>CHAPPLE W.:</b>
+E2: CSR, Sustainability and International Competitiveness<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2233</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2233;LV=1;S=26W;LANG=DE"><b>TORREJON VALENZUELA A.:</b>
+Statistics<br />
+Statistik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2236</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2236;LV=1;S=26W;LANG=DE"><b>FROSCHAUER-DEICHSEL M. &#183; AKTAS N.:</b>
+Jahresabschluss und Unternehmensberichte<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2237</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2237;LV=1;S=26W;LANG=DE"><b>KAINZ W.:</b>
+Jahresabschluss und Unternehmensberichte<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2238</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2238;LV=1;S=26W;LANG=DE"><b>KRITZINGER M.:</b>
+Makroökonomik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2239</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2239;LV=1;S=26W;LANG=DE"><b>KRITZINGER M.:</b>
+Makroökonomik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2255</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2255;LV=1;S=26W;LANG=DE"><b>FIEDLER SU.:</b>
+Business Psychology I<br />
+SBWL Kurs II - Decision Sciences: Game Theory, Psychology, and Data Analysis<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2264</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2264;LV=1;S=26W;LANG=DE"><b>KARIEM H. &#183; ZEROBIN M.:</b>
+Datengrundlagen und Methoden der empirischen Wirtschaftsforschung<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2269</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2269;LV=1;S=26W;LANG=DE"><b>LIMAJ E.:</b>
+Foundations of Information Systems<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2274</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2274;LV=1;S=26W;LANG=DE"><b>KARETNIKOV N.:</b>
+Foundations of Information Systems<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2288</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2288;LV=1;S=26W;LANG=DE"><b>MATZ L.:</b>
+Statistik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2290</b></td>
+<td class="tdg" style="vertical-align:top"></td>
+<td class="tdg" style="vertical-align:top">ET&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2290;LV=1;S=26W;LANG=DE"><b>BUNTE J.:</b>
+Access to Specialization: Politics and Money<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2292</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2292;LV=1;S=26W;LANG=DE"><b>STAHL G.:</b>
+Current Trends in Global Sustainability<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2294</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2294;LV=1;S=26W;LANG=DE"><b>MISKA C. &#183; CHAPPLE W.:</b>
+Tackling Global Sustainability Challenges<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2295</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2295;LV=1;S=26W;LANG=DE"><b>VANDOR P.:</b>
+Sustainability Transformation Lab<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2306</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2306;LV=1;S=26W;LANG=DE"><b>POLT R.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2324</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2324;LV=1;S=26W;LANG=DE"><b>YESHCHENKO A. &#183; KERN H. &#183; RINCON YANEZ D.:</b>
+Fundamentals and Methods of Data and Knowledge Engineering<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2339</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2339;LV=1;S=26W;LANG=DE"><b>LAMPE MA.:</b>
+Kurs III - Wirtschaftliche Entwicklung<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2340</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2340;LV=1;S=26W;LANG=DE"><b>HIRN A.:</b>
+Kurs I - Theoretische Perspektiven<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2361</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2361;LV=1;S=26W;LANG=DE"><b>ZEILINGER R.:</b>
+English Business Negotiations (Master Program)<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2372</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2372;LV=1;S=26W;LANG=DE"><b>CRETIN J.:</b>
+Fremdsprachliche Wirtschaftskommunikation II - Französisch<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2380</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2380;LV=1;S=26W;LANG=DE"><b>MAKAR G.:</b>
+Marketing Analytics<br />
+SBWL Kurs II - Digital Marketing<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2382</b></td>
+<td class="tdw" style="vertical-align:top">AG</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2382;LV=1;S=26W;LANG=DE"><b>RANDL O. &#183; ZECHNER J. &#183; SIMION G.:</b>
+Portfolio Management Program<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2386</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2386;LV=1;S=26W;LANG=DE"><b>D'ARCY A. &#183; TERZIC A. &#183; ATTAR-NIGGEMANN N. &#183; KRISHNA R.:</b>
+Business in Global Markets I - Strategy and Structure<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2398</b></td>
+<td class="tdw" style="vertical-align:top">AG</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2398;LV=1;S=26W;LANG=DE"><b>HALLA M.:</b>
+Master's Thesis Conference<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2403</b></td>
+<td class="tdg" style="vertical-align:top">LVP</td>
+<td class="tdg" style="vertical-align:top">LVP&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2403;LV=1;S=26W;LANG=DE"><b>GABL M.:</b>
+Mathematik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2406</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2406;LV=1;S=26W;LANG=DE"><b>LJUBIC I.:</b>
+Combinatorial Optimization<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2407</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2407;LV=1;S=26W;LANG=DE"><b>MÜHLEBACH M.:</b>
+From FFT to Deep Learning: Twelve Algorithms that Shaped Modern Computing (1950-2026)<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2417</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2417;LV=1;S=26W;LANG=DE"><b>MÜLLER AL.:</b>
+Coaching und Beratung<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2422</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2422;LV=1;S=26W;LANG=DE"><b>LUDWIG P.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2463</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2463;LV=1;S=26W;LANG=DE"><b>SCHILLER AL.:</b>
+Data Management B<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2485</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2485;LV=1;S=26W;LANG=DE"><b>REYNARD N.:</b>
+Selected Topics in Legal Business Communication<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2499</b></td>
+<td class="tdw" style="vertical-align:top">VUE&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2499;LV=1;S=26W;LANG=DE"><b>PICHLER S. &#183; SPONGA E.:</b>
+Course IV - Risk Management<br />
+SBWL Kurs IV - Finance: Markets, Institutions and Instruments<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2525</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2525;LV=1;S=26W;LANG=DE"><b>MARTINUZZI R. &#183; IVANOVA S.:</b>
+E1: Sustainable Development, Systems and Critical Thinking<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2528</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2528;LV=1;S=26W;LANG=DE"><b>KNAPPERT L.:</b>
+Einführung in das Diversitätsmanagement<br />
+SBWL Kurs I (Grundkurs) - Diversitätsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2541</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2541;LV=1;S=26W;LANG=DE"><b>CHAPPLE W. &#183; MISKA C.:</b>
+Core Course 1: The Fundamentals of Responsibility and Sustainability in Global Business (Group 3)<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2552</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2552;LV=1;S=26W;LANG=DE"><b>ZEDNIK A.:</b>
+Negotiation - Theory and Practice<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2559</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2559;LV=1;S=26W;LANG=DE"><b>SPERBER S.:</b>
+Creating Innovations through Networks (Social Network Analysis)<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2573</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2573;LV=1;S=26W;LANG=DE"><b>ÜNVER E.:</b>
+Jahresabschluss und Unternehmensberichte<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2589</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2589;LV=1;S=26W;LANG=DE"><b>REZAI A.:</b>
+Climate Change and the Macroeconomy<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2598</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2598;LV=1;S=26W;LANG=DE"><b>WANG Z.:</b>
+Macroeconomics<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2602</b></td>
+<td class="tdg" style="vertical-align:top">LVP</td>
+<td class="tdg" style="vertical-align:top">LVP&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2602;LV=1;S=26W;LANG=DE"><b>STEINDL C.:</b>
+Grundzüge des Sozialrechts<br />
+</a></td></tr>
+</table>
+
+<!--
+  <h1>Suche im VVZ</h1>
+  <ul class="pfeilblaulink">
+    <li class="pfeilblaulink"><a href="#">1. Liste</a></li>
+  </ul>
+  <p class="fuenfpixel">
+  <ul class="pfeilblaulink">
+    <li class="pfeilblaulink"><a href="#">2. Liste (immer nur ein Element pro Liste!)</a></li>
+  </ul>
+  <p class="fuenfpixel">
+
+  <h2>&Uuml;berschrift 2</h2>
+  <font class="text">
+  text kommt immer in class="text"
+  </font>
+  <font class="text_hervorhebung">
+  Das ist eine Hervorhebung im Text.
+  </font>
+  <font class="text">
+  text, text, text
+  </font>
+
+  <p class="zwanzigpixel"></p>
+
+  <img src="http://html.wu.ac.at/bilder/Strangepork_s.jpg" border="0" alt="foto">
+-->
+  <hr class="impressum" /><font class="pfad">&#169; Wirtschaftsuniversit&#228;t Wien &#124; <a href="mailto:vvz@wu.ac.at">Kontakt</a></font>
+
+  </div>
+
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

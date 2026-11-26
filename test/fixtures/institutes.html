@@ -1,0 +1,924 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "">
+
+<html lang="de">
+<head>
+<title>Elektronisches Vorlesungsverzeichnis</title>
+
+<META name="author" content="bykroencke" />
+<META name="publisher" content="bykroencke" />
+<META name="copyright" content="bykroencky" />
+<META name="description" content="wuwien" />
+<META name="keywords" content="wuwien" />
+<META http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<link rel="stylesheet" href="/css/layout.css" type="text/css" />
+
+<script LANGUAGE="JavaScript" src="/js/rollover.js" type="text/javascript">
+</script>
+
+<script language="javascript" type ="text/javascript">
+  function setnewtext(o,t) {
+    var obj=document.getElementById(o);
+    if (obj) {
+      obj.innerHTML=t;
+    }
+  }
+</script>
+
+<style type="text/css">
+<!--
+.tab  { border:1px solid black;margin:0px }
+.thd  { font-weight:bold;background-color:#283579;color:white;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.thdb { font-weight:bold;background-color:#283579;color:white;border-bottom:1px solid black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.tdg  { background-color:#E0E0E0;color:black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.tdw  { background-color:#FFFFFF;color:black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.grey { color:#E0E0E0;background-color:transparent }
+.text { font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+a     { background-color:transparent;text-decoration:none }
+
+-->
+</style>
+
+</head>
+<body background="" style="background-repeat:no-repeat" >
+
+  <div id="header"><a href="http://www.wu.ac.at/"><img src="/img/header2022-05.png" width="730" height="140" alt="wu-wien" border="0" />
+  <!-- a href="http://www.wu.ac.at/"><img align="right" src="/img/Akkreditierungslogos-2021-02.png" width="401" height="65" alt="wu-wien" border="0" / --></a></div>
+  <div id="hauptnavcontainer">
+                <div id="hauptnavigation" style="width:470px">
+                <!-- <a
+href="http://www.wu.ac.at/" onMouseOver="hauptnav1.src='/img/nav_home2.gif';"
+onMouseOut="hauptnav1.src='/img/nav_home1.gif';"><img
+name="hauptnav1" src="/img/nav_home1.gif" border="0" width="69" height="20" alt="Home WU" /></a><a
+href="http://www.wu.ac.at/portal/" onMouseOver="hauptnav2.src='/img/nav_wu2.gif';"
+onMouseOut="hauptnav2.src='/img/nav_wu1w.gif';"><img
+name="hauptnav2" src="/img/nav_wu1w.gif" border="0" width="50" height="20" alt="WU" /></a><a
+href="http://www.wu.ac.at/lehre/" onMouseOver="hauptnav3.src='/img/nav_lehre2.gif';"
+onMouseOut="hauptnav3.src='/img/nav_lehre1.gif';"><img
+name="hauptnav3" src="/img/nav_lehre1.gif" border="0" width="68" height="19" alt="Lehre" /></a><a
+href="http://www.wu.ac.at/forschung/" onMouseOver="hauptnav4.src='/img/nav_forschung2.gif';"
+onMouseOut="hauptnav4.src='/img/nav_forschung1.gif';"><img
+name="hauptnav4" src="/img/nav_forschung1.gif" border="0" width="98" height="19" alt="Forschung" /></a><a
+href="http://www.wu.ac.at/service/" onMouseOver="hauptnav5.src='/img/nav_informationfuer2.gif';"
+onMouseOut="hauptnav5.src='/img/nav_informationfuer1.gif';"><img
+name="hauptnav5" src="/img/nav_informationfuer1.gif" border="0" width="140" height="20" alt="Information für..." /></a>
+                --> </div>
+               
+
+
+  		<div id="icons"><span class="loginzeile"></span><a href="/cgi-bin/vvz.pl?C=V;L4=A;LV=1;S=26W;LANG=EN"><img src="/img/lang_en.gif" title="English" alt="English" border="0" /></a><a
+href="/cgi-bin/vvz.pl?C=V&S=26W&LANG=DE&L4=A;PR=1" onMouseOver="icon4.src='/img/icon4_blau.gif';setnewtext('cdiv','Seite drucken');"
+onMouseOut="icon4.src='/img/icon4.gif';setnewtext('cdiv','');" target="_new"><img
+name="icon4" src="/img/icon4.gif" border="0" width="23" height="13" alt="Seite drucken" /></a></div>
+  		</div>
+  		<br clear="all" />
+
+  
+        <div id="contentcontainer">
+
+
+<div id="menu">
+
+<form class="form" action="/cgi-bin/vvz.pl" method="get">
+<select name="S" size="0" class="quicklink" onchange="form.submit()">
+<option value="">Semester wechseln&nbsp;&nbsp;</option>
+<option value="26W" selected="selected">WiSe 2026/27</option>
+<option value="26S">SoSe 2026</option>
+<option value="25W">WiSe 2025/26</option>
+<option value="25S">SoSe 2025</option>
+<option value="24W">WiSe 2024/25</option>
+<option value="24S">SoSe 2024</option>
+<option value="23W">WiSe 2023/24</option>
+<option value="23S">SoSe 2023</option>
+<option value="22W">WiSe 2022/23</option>
+<option value="22S">SoSe 2022</option>
+<option value="21W">WiSe 2021/22</option>
+<option value="21S">SoSe 2021</option>
+<option value="20W">WiSe 2020/21</option>
+<option value="20S">SoSe 2020</option>
+<option value="19W">WiSe 2019/20</option>
+<option value="19S">SoSe 2019</option>
+<option value="18W">WiSe 2018/19</option>
+<option value="18S">SoSe 2018</option>
+<option value="17W">WiSe 2017/18</option>
+<option value="17S">SoSe 2017</option>
+<option value="16W">WiSe 2016/17</option>
+<option value="16S">SoSe 2016</option>
+<option value="15W">WiSe 2015/16</option>
+<option value="15S">SoSe 2015</option>
+<option value="14W">WiSe 2014/15</option>
+<option value="14S">SoSe 2014</option>
+<option value="13W">WiSe 2013/14</option>
+<option value="13S">SoSe 2013</option>
+<option value="12W">WiSe 2012/13</option>
+<option value="12S">SoSe 2012</option>
+<option value="11W">WiSe 2011/12</option>
+<option value="11S">SoSe 2011</option>
+<option value="10W">WiSe 2010/11</option>
+<option value="10S">SoSe 2010</option>
+<option value="09W">WiSe 2009/10</option>
+<option value="09S">SoSe 2009</option>
+<option value="08W">WiSe 2008/09</option>
+<option value="08S">SoSe 2008</option>
+<option value="07W">WiSe 2007/08</option>
+<option value="07S">SoSe 2007</option>
+<option value="06W">WiSe 2006/07</option>
+<option value="06S">SoSe 2006</option>
+<option value="05W">WiSe 2005/06</option>
+<option value="05S">SoSe 2005</option>
+<option value="04W">WiSe 2004/05</option>
+<option value="04S">SoSe 2004</option>
+
+</select>
+<input type="hidden" name="LANG" value="DE" />
+<input type="hidden" name="U" value="H" />
+</form>
+  <ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94016;S=26W;LANG=DE;U=H">Studienvorbereitende Lehrveranstaltungen</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94074;S=26W;LANG=DE;U=H">Bachelorstudien</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94042;S=26W;LANG=DE;U=H">Masterstudien</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94013;S=26W;LANG=DE;U=H">Doktoratsstudium/PhD</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94054;S=26W;LANG=DE;U=H">Intern. Programme / Courses in English</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94057;S=26W;LANG=DE;U=H">Studienbeschleunigungs-<br />programm</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=M;LV=3;L2=S;L3=S;S=26W;LANG=DE;U=H">Service</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;S=26W;LANG=DE;U=H">eVVZ Start</a></li>
+</ul><p class="nav"></p>
+</div>
+
+
+
+
+
+
+
+
+
+<div id="content">
+
+  <div id="content_durchgehend">
+
+<span class="pfad">Pfad: <a href="/cgi-bin/vvz.pl?S=26W;LANG=DE;U=H">VVZ WiSe 2026/27</a>
+<p class="pfad"><a href="http://bach.wu.ac.at/d/mvvz/semester/26W/">Mobilversion</a></p>
+</span>
+<p class="fuenfpixel">&nbsp;</p>
+<table class="tab" cellspacing="0" cellpadding="3" style="width:100%">
+<tr><td class="thdb">Institutsliste</td>
+<td class="thdb">Leiter/in</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3797;LV=1;L4=A;S=26W;LANG=DE">Department für Management</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Meyer R.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4080;LV=1;L4=A;S=26W;LANG=DE">Institut für Ethics in Management</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Kornberger M.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4094;LV=1;L4=A;S=26W;LANG=DE">Institut für Familienunternehmen</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Prügl R.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3714;LV=1;L4=A;S=26W;LANG=DE">Institut für Gender und Diversität in Organisationen</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Knappert L.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3848;LV=1;L4=A;S=26W;LANG=DE">Institut für Leadership und Strategic Change</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Kanitz R.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3789;LV=1;L4=A;S=26W;LANG=DE">Institut für Nonprofit Management und Governance</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Meyer M.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3995;LV=1;L4=A;S=26W;LANG=DE">Institut für Organization Studies</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Meyer R.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3847;LV=1;L4=A;S=26W;LANG=DE">Institut für Personalmanagement</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Müller-Camen M.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3994;LV=1;L4=A;S=26W;LANG=DE">Institut für Public Management und Governance</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Willems J.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3846;LV=1;L4=A;S=26W;LANG=DE">Institut für Wirtschaftspädagogik</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Fuhrmann B.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3921;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Bildungswissenschaft</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Nairz E.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3318;LV=1;L4=A;S=26W;LANG=DE">Interdisziplinäres Institut für verhaltenswissenschaftlich orientiertes Management</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Bindl U.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3798;LV=1;L4=A;S=26W;LANG=DE">Department für Marketing</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Schreier M.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4102;LV=1;L4=A;S=26W;LANG=DE">Institut für AI in Marketing Analytics</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">El Kihal S.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4008;LV=1;L4=A;S=26W;LANG=DE">Institut für Interactive Marketing and Social Media</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Abou Nabout N.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3811;LV=1;L4=A;S=26W;LANG=DE">Institut für Internationales Marketing Management</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Lüdicke M.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3252;LV=1;L4=A;S=26W;LANG=DE">Institut für Marketing und Customer Analytics</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Reutterer T.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3813;LV=1;L4=A;S=26W;LANG=DE">Institut für Marketing und KonsumentInnenforschung</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Koller Mo.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3342;LV=1;L4=A;S=26W;LANG=DE">Institut für Marketing-Management</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Schreier M.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3812;LV=1;L4=A;S=26W;LANG=DE">Institut für Retailing & Data Science</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Wlömert N.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4064;LV=1;L4=A;S=26W;LANG=DE">Institute for Digital Marketing and Behavioral Science</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Schamp C.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3794;LV=1;L4=A;S=26W;LANG=DE">Department für Öffentliches Recht und Steuerrecht</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Fuchs C.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3969;LV=1;L4=A;S=26W;LANG=DE">Institut für Europarecht und Internationales Recht</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Vranes E.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4052;LV=1;L4=A;S=26W;LANG=DE">AE Pabel</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Pabel K.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3939;LV=1;L4=A;S=26W;LANG=DE">Europarecht und Internationales Recht</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Grabenwarter C.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3935;LV=1;L4=A;S=26W;LANG=DE">Institut für Europarecht und Internationales Recht</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Vranes E.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3272;LV=1;L4=A;S=26W;LANG=DE">Institut für Öffentliches Wirtschaftsrecht, insbesondere Energierecht</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3255;LV=1;L4=A;S=26W;LANG=DE">Institut für Österreichisches und Europäisches Öffentliches Recht</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Kröll T.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4091;LV=1;L4=A;S=26W;LANG=DE">Österreichisches und Europäisches Öffentliches Recht</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Fuchs C.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3312;LV=1;L4=A;S=26W;LANG=DE">Österreichisches und Europäisches Öffentliches Recht</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Holoubek M.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4090;LV=1;L4=A;S=26W;LANG=DE">Österreichisches und Europäisches Öffentliches Recht</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Kröll T.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3317;LV=1;L4=A;S=26W;LANG=DE">Österreichisches und Europäisches Öffentliches Recht</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Lukan M.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4138;LV=1;L4=A;S=26W;LANG=DE">Österreichisches und Europäisches Öffentliches Recht</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Pavlidis L.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3963;LV=1;L4=A;S=26W;LANG=DE">Österreichisches und Europäisches Öffentliches Recht</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Urbantschitsch W.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3893;LV=1;L4=A;S=26W;LANG=DE">Institut für Österreichisches und Europäisches Wirtschaftsstrafrecht</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Kert R.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3248;LV=1;L4=A;S=26W;LANG=DE">Institut für Österreichisches und Internationales Steuerrecht</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Lang M.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4060;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Europäisches Steuerrecht</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Kofler G.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3853;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Internationales Steuerrecht</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Schuch J.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4020;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Steuerpolitik</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Rust A.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4061;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Umsatzsteuerrecht</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Spies Ka.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3403;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Unternehmenssteuerrecht</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Staringer C.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4055;LV=1;L4=A;S=26W;LANG=DE">Internationalisierung des Rechts</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Polzin M.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3793;LV=1;L4=A;S=26W;LANG=DE">Department für Privatrecht</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Perner S.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4050;LV=1;L4=A;S=26W;LANG=DE">Institut für Österreichisches und Europäisches Arbeitsrecht und Sozialrecht</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Auer-Mayer S.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4051;LV=1;L4=A;S=26W;LANG=DE">AE Auer-Mayer</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Auer-Mayer S.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3262;LV=1;L4=A;S=26W;LANG=DE">AE Kietaibl</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Kietaibl C.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4037;LV=1;L4=A;S=26W;LANG=DE">Institut für Unternehmensrecht</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Kalss S.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3711;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Informations- und Immaterialgüterrecht</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Homar P.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4063;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Kartellrecht</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Eckert G.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4062;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Kartellrecht und Digitalisierung</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Robertson V.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3433;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Unternehmensrecht I</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Kalss S.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3243;LV=1;L4=A;S=26W;LANG=DE">Institut für Zivil- und Zivilverfahrensrecht</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Spitzer Ma.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3325;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Zivil- und Zivilverfahrensrecht I</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Bydlinski P.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4035;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Zivil- und Zivilverfahrensrecht II</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Kodek G.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4034;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Zivil- und Zivilverfahrensrecht III (Finanzmarktrecht)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Perner S.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3985;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Zivil- und Zivilverfahrensrecht IV</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Spitzer Ma.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3321;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Zivil- und Zivilverfahrensrecht V (Zivil-, Unternehmens- und Insolvenzrecht)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Mock S.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4053;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Zivil- und Zivilverfahrensrecht VI</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Wilfinger A.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3802;LV=1;L4=A;S=26W;LANG=DE">Department für Sozioökonomie</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Plümper T.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4018;LV=1;L4=A;S=26W;LANG=DE">Institut für Gesellschaftswandel und Nachhaltigkeit</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Blühdorn I.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4079;LV=1;L4=A;S=26W;LANG=DE">Institut für Internationale Politische Ökonomie</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Bunte J.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3821;LV=1;L4=A;S=26W;LANG=DE">Institut für Nachhaltigkeitsmanagement</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Martinuzzi R.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4043;LV=1;L4=A;S=26W;LANG=DE">Institut für Recht und Governance</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Madner V.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3442;LV=1;L4=A;S=26W;LANG=DE">Institut für Sozialpolitik</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Schneider U.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4024;LV=1;L4=A;S=26W;LANG=DE">Health Economics and Policy</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Bilger M.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3451;LV=1;L4=A;S=26W;LANG=DE">Institut für Soziologie und Empirische Sozialforschung</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Frerichs S.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3438;LV=1;L4=A;S=26W;LANG=DE">Institut für Wirtschafts- und Sozialgeschichte</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Lampe Ma.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3756;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Unternehmensgeschichte</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Resch A.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4002;LV=1;L4=A;S=26W;LANG=DE">Institute for Ecological Economics</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Stagl S.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4041;LV=1;L4=A;S=26W;LANG=DE">Institute for Political Economy of Public Policy</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Rezai A.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4103;LV=1;L4=A;S=26W;LANG=DE">Institute for Spatial and Social-Ecological Transformations</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Novy A.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3832;LV=1;L4=A;S=26W;LANG=DE">AE Essletzbichler</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Essletzbichler J.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3241;LV=1;L4=A;S=26W;LANG=DE">AE Novy</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Novy A.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3801;LV=1;L4=A;S=26W;LANG=DE">Department für Volkswirtschaft</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Crespo Cuaresma J.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3407;LV=1;L4=A;S=26W;LANG=DE">AE Badinger</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3828;LV=1;L4=A;S=26W;LANG=DE">AE Berger</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3825;LV=1;L4=A;S=26W;LANG=DE">AE Crespo Cuaresma</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4075;LV=1;L4=A;S=26W;LANG=DE">AE Felbermayr</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4071;LV=1;L4=A;S=26W;LANG=DE">AE Fellner-Röhling</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3829;LV=1;L4=A;S=26W;LANG=DE">AE Gugler</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4089;LV=1;L4=A;S=26W;LANG=DE">AE Halla</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3831;LV=1;L4=A;S=26W;LANG=DE">AE Kartal</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4074;LV=1;L4=A;S=26W;LANG=DE">AE Oberhofer</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3830;LV=1;L4=A;S=26W;LANG=DE">AE Pfarrhofer</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4072;LV=1;L4=A;S=26W;LANG=DE">AE PhD Economics</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Gugler K.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4070;LV=1;L4=A;S=26W;LANG=DE">AE Prettner</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4077;LV=1;L4=A;S=26W;LANG=DE">AE Rabitsch</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3338;LV=1;L4=A;S=26W;LANG=DE">AE Sausgruber</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3826;LV=1;L4=A;S=26W;LANG=DE">AE Schmidpeter</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4076;LV=1;L4=A;S=26W;LANG=DE">AE Szücs</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3827;LV=1;L4=A;S=26W;LANG=DE">AE Weiss</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap"></td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3800;LV=1;L4=A;S=26W;LANG=DE">Department für Welthandel</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Fisch J.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3246;LV=1;L4=A;S=26W;LANG=DE">Institut für Transportwirtschaft und Logistik</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Kummer S.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3335;LV=1;L4=A;S=26W;LANG=DE">Transportwirtschaft und Logistik (Kummer)</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Kummer S.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3784;LV=1;L4=A;S=26W;LANG=DE">Transportwirtschaft und Logistik (Wakolbinger)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Wakolbinger T.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3953;LV=1;L4=A;S=26W;LANG=DE">Institute for International Business</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Zapkau F.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3936;LV=1;L4=A;S=26W;LANG=DE">International Business (Fisch)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Fisch J.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4022;LV=1;L4=A;S=26W;LANG=DE">International Business (Mohr)</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Mohr A.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4000;LV=1;L4=A;S=26W;LANG=DE">International Business (Nell)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Nell P.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3782;LV=1;L4=A;S=26W;LANG=DE">International Business (Puck)</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Puck J.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3282;LV=1;L4=A;S=26W;LANG=DE">International Business (Zapkau)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Zapkau F.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4087;LV=1;L4=A;S=26W;LANG=DE">Institute for Responsibility and Sustainability in Global Business</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Stahl G.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4066;LV=1;L4=A;S=26W;LANG=DE">Responsibility and Sustainability in Global Business (Chapple)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Chapple W.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3948;LV=1;L4=A;S=26W;LANG=DE">Responsibility and Sustainability in Global Business (Dikova)</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Dikova D.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3937;LV=1;L4=A;S=26W;LANG=DE">Responsibility and Sustainability in Global Business (Stahl)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Stahl G.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3805;LV=1;L4=A;S=26W;LANG=DE">Department für Wirtschaftsinformatik und Operations Management</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Reiner G.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4115;LV=1;L4=A;S=26W;LANG=DE">Institut für Information Management and Control</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Bernroider E.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3956;LV=1;L4=A;S=26W;LANG=DE">Institut für Information Management and Control (AE Bernroider)</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Bernroider E.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4081;LV=1;L4=A;S=26W;LANG=DE">Institut für Information Management and Control (AE Grisold)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Grisold T.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3817;LV=1;L4=A;S=26W;LANG=DE">Institut für Produktionsmanagement</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Mild A.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3289;LV=1;L4=A;S=26W;LANG=DE">Institut für Produktionsmanagement (Reiner)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Reiner G.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4135;LV=1;L4=A;S=26W;LANG=DE">Institut für Produktionsmanagement (Schmidt)</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Schmidt Christ.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3421;LV=1;L4=A;S=26W;LANG=DE">Institut für Produktionsmanagement (Taudes)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Taudes A.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4082;LV=1;L4=A;S=26W;LANG=DE">Institut für Produktionsmanagement (Wilhelm)</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Wilhelm M.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3818;LV=1;L4=A;S=26W;LANG=DE">Institut für Wirtschaftsinformatik und Gesellschaft</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Spiekermann-Hoff S.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3819;LV=1;L4=A;S=26W;LANG=DE">Institute for Complex Networks</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Sobernig S.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4100;LV=1;L4=A;S=26W;LANG=DE">Institute for Data, Energy, and Sustainability</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Surana K.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3452;LV=1;L4=A;S=26W;LANG=DE">Institute for Data, Process and Knowledge Management</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Sabou R.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4047;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Wissensmanagement</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Kaiser A.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3288;LV=1;L4=A;S=26W;LANG=DE">AE Polleres</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Polleres A.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3276;LV=1;L4=A;S=26W;LANG=DE">AE Sabou</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Sabou R.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4137;LV=1;L4=A;S=26W;LANG=DE">Institute for Digital Ecosystems</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Dorner V.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4059;LV=1;L4=A;S=26W;LANG=DE">Institute for Digital Ecosystems (Dorner)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Dorner V.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4136;LV=1;L4=A;S=26W;LANG=DE">Institute for Digital Ecosystems (Schiller)</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Schiller Al.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3803;LV=1;L4=A;S=26W;LANG=DE">Department für Wirtschaftskommunikation</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Mautner Ge.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3257;LV=1;L4=A;S=26W;LANG=DE">Institut für Interkulturelle Kommunikation</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Thielemann N.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3251;LV=1;L4=A;S=26W;LANG=DE">Institut für Sprache und Diskurs in der Wirtschaft</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Beer A.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3316;LV=1;L4=A;S=26W;LANG=DE">Sprache und Diskurs in der Wirtschaft (Mautner)</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Mautner Ge.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4057;LV=1;L4=A;S=26W;LANG=DE">Institut für Strategische Organisationskommunikation</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Weder F.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4111;LV=1;L4=A;S=26W;LANG=DE">Department of Business Analytics and Decision Sciences</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Dorner V.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4133;LV=1;L4=A;S=26W;LANG=DE">Office DP BADS</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Errath S.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3799;LV=1;L4=A;S=26W;LANG=DE">Department of Finance, Accounting and Statistics</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Hornik K.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3436;LV=1;L4=A;S=26W;LANG=DE">Institute for Accounting and Auditing</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Aschauer E.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4065;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Accounting & Reporting</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Hummel K.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3489;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Betriebswirtschaftliche Steuerlehre</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Eberhartinger E.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3996;LV=1;L4=A;S=26W;LANG=DE">Abteilung für International Accounting</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Novotny-Farkas Z.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4019;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Rechnungswesen, Steuern und Jahresabschlussprüfung</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Hirschler K.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3710;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Unternehmensrechnung und Controlling</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Riegler C.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3488;LV=1;L4=A;S=26W;LANG=DE">Abteilung für Unternehmensrechnung und Revision</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Aschauer E.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3938;LV=1;L4=A;S=26W;LANG=DE">Institute for Finance, Banking and Insurance</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Pichler S.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3909;LV=1;L4=A;S=26W;LANG=DE">Institute for Financial Research</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Mürmann A.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3804;LV=1;L4=A;S=26W;LANG=DE">Institute for Statistics and Mathematics</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Frey R.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3795;LV=1;L4=A;S=26W;LANG=DE">Department of Strategy and Innovation</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Grabner Is.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3783;LV=1;L4=A;S=26W;LANG=DE">Institut für Corporate Governance</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">D'Arcy A.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3816;LV=1;L4=A;S=26W;LANG=DE">Institut für Entrepreneurship und Innovation</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Franke N.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4015;LV=1;L4=A;S=26W;LANG=DE">Institut für Hochschulmanagement</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Sporn B.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4029;LV=1;L4=A;S=26W;LANG=DE">Institut für Organization Design</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Klarner P.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3987;LV=1;L4=A;S=26W;LANG=DE">Institut für Strategie, Technologie und Organisation</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Lettl C.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3332;LV=1;L4=A;S=26W;LANG=DE">Institut für Strategisches Management</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Hoffmann W.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3742;LV=1;L4=A;S=26W;LANG=DE">Project Management Group</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Huemann M.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3334;LV=1;L4=A;S=26W;LANG=DE">Institut für Unternehmensführung</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Janschek O.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4088;LV=1;L4=A;S=26W;LANG=DE">Institut für Unternehmensführung (Feichter)</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Feichter C.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4036;LV=1;L4=A;S=26W;LANG=DE">Institut für Unternehmensführung (Grabner)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Grabner Is.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:4em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4048;LV=1;L4=A;S=26W;LANG=DE">Institut für Unternehmensführung (Speckbacher)</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Speckbacher G.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4067;LV=1;L4=A;S=26W;LANG=DE">Institute for Cognition & Behavior</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Fiedler Su.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:2em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4026;LV=1;L4=A;S=26W;LANG=DE">Institute for Markets and Strategy</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Greiner Be.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3869;LV=1;L4=A;S=26W;LANG=DE">Forschungsinstitut für Altersökonomie</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Schneider U.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4012;LV=1;L4=A;S=26W;LANG=DE">Forschungsinstitut für Economics of Inequality</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Heitzmann K.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4114;LV=1;L4=A;S=26W;LANG=DE">Forschungsinstitut für Migrations- und Fluchtforschung und -management</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Kohlenberger J.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3892;LV=1;L4=A;S=26W;LANG=DE">Forschungsinstitut für Raum- und Immobilienwirtschaft</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Peer S.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3952;LV=1;L4=A;S=26W;LANG=DE">Forschungsinstitut für Strategische Kapitalmarktforschung</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Zechner J.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3949;LV=1;L4=A;S=26W;LANG=DE">Forschungsinstitut für Urban Management and Governance</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Madner V.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3955;LV=1;L4=A;S=26W;LANG=DE">Forschungsinstitut für Urban Management and Governance (Madner)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Madner V.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3954;LV=1;L4=A;S=26W;LANG=DE">Forschungsinstitut für Urban Management and Governance (Meyer)</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Meyer R.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3360;LV=1;L4=A;S=26W;LANG=DE">International Office (Bes. Universitätseinrichtung gem. § 83 UOG)</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Puck J.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3894;LV=1;L4=A;S=26W;LANG=DE">Kompetenzzentrum für Emerging Markets and CEE</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Miska C.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3945;LV=1;L4=A;S=26W;LANG=DE">Kompetenzzentrum für Empirische Forschungsmethoden</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Rusch T.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3809;LV=1;L4=A;S=26W;LANG=DE">Kompetenzzentrum für Nonprofit-Organisationen und Social Entrepreneurship</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Meyer M.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3993;LV=1;L4=A;S=26W;LANG=DE">Kompetenzzentrum für Sustainability Transformation and Responsibility</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Stagl S.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3671;LV=1;L4=A;S=26W;LANG=DE">Rektor/in</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Sausgruber R.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4107;LV=1;L4=A;S=26W;LANG=DE">Social Entrepreneurship und Soziale Innovation</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Vandor P.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=3357;LV=1;L4=A;S=26W;LANG=DE">Sprachlernzentrum</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Conti N.</td>
+</tr>
+<tr>
+<td class="tdg" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4046;LV=1;L4=A;S=26W;LANG=DE">VR für Forschung und Third Mission</a></b></td>
+<td class="tdg" style="vertical-align:top;white-space:nowrap">Kamleitner B.</td>
+</tr>
+<tr>
+<td class="tdw" style="padding-left:0em"><b><a href="/cgi-bin/vvz.pl?C=N;N=4013;LV=1;L4=A;S=26W;LANG=DE">WU Entrepreneurship Center</a></b></td>
+<td class="tdw" style="vertical-align:top;white-space:nowrap">Franke N.</td>
+</tr>
+</table>
+
+
+<!--
+  <h1>Suche im VVZ</h1>
+  <ul class="pfeilblaulink">
+    <li class="pfeilblaulink"><a href="#">1. Liste</a></li>
+  </ul>
+  <p class="fuenfpixel">
+  <ul class="pfeilblaulink">
+    <li class="pfeilblaulink"><a href="#">2. Liste (immer nur ein Element pro Liste!)</a></li>
+  </ul>
+  <p class="fuenfpixel">
+
+  <h2>&Uuml;berschrift 2</h2>
+  <font class="text">
+  text kommt immer in class="text"
+  </font>
+  <font class="text_hervorhebung">
+  Das ist eine Hervorhebung im Text.
+  </font>
+  <font class="text">
+  text, text, text
+  </font>
+
+  <p class="zwanzigpixel"></p>
+
+  <img src="http://html.wu.ac.at/bilder/Strangepork_s.jpg" border="0" alt="foto">
+-->
+  <hr class="impressum" /><font class="pfad">&#169; Wirtschaftsuniversit&#228;t Wien &#124; <a href="mailto:vvz@wu.ac.at">Kontakt</a></font>
+
+  </div>
+
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

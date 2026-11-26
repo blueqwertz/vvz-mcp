@@ -1,0 +1,2462 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "">
+
+<html lang="de">
+<head>
+<title>Elektronisches Vorlesungsverzeichnis</title>
+
+<META name="author" content="bykroencke" />
+<META name="publisher" content="bykroencke" />
+<META name="copyright" content="bykroencky" />
+<META name="description" content="wuwien" />
+<META name="keywords" content="wuwien" />
+<META http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<link rel="stylesheet" href="/css/layout.css" type="text/css" />
+
+<script LANGUAGE="JavaScript" src="/js/rollover.js" type="text/javascript">
+</script>
+
+<script language="javascript" type ="text/javascript">
+  function setnewtext(o,t) {
+    var obj=document.getElementById(o);
+    if (obj) {
+      obj.innerHTML=t;
+    }
+  }
+</script>
+
+<style type="text/css">
+<!--
+.tab  { border:1px solid black;margin:0px }
+.thd  { font-weight:bold;background-color:#283579;color:white;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.thdb { font-weight:bold;background-color:#283579;color:white;border-bottom:1px solid black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.tdg  { background-color:#E0E0E0;color:black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.tdw  { background-color:#FFFFFF;color:black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.grey { color:#E0E0E0;background-color:transparent }
+.text { font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+a     { background-color:transparent;text-decoration:none }
+
+-->
+</style>
+
+</head>
+<body background="" style="background-repeat:no-repeat" >
+
+  <div id="header"><a href="http://www.wu.ac.at/"><img src="/img/header2022-05.png" width="730" height="140" alt="wu-wien" border="0" />
+  <!-- a href="http://www.wu.ac.at/"><img align="right" src="/img/Akkreditierungslogos-2021-02.png" width="401" height="65" alt="wu-wien" border="0" / --></a></div>
+  <div id="hauptnavcontainer">
+                <div id="hauptnavigation" style="width:470px">
+                <!-- <a
+href="http://www.wu.ac.at/" onMouseOver="hauptnav1.src='/img/nav_home2.gif';"
+onMouseOut="hauptnav1.src='/img/nav_home1.gif';"><img
+name="hauptnav1" src="/img/nav_home1.gif" border="0" width="69" height="20" alt="Home WU" /></a><a
+href="http://www.wu.ac.at/portal/" onMouseOver="hauptnav2.src='/img/nav_wu2.gif';"
+onMouseOut="hauptnav2.src='/img/nav_wu1w.gif';"><img
+name="hauptnav2" src="/img/nav_wu1w.gif" border="0" width="50" height="20" alt="WU" /></a><a
+href="http://www.wu.ac.at/lehre/" onMouseOver="hauptnav3.src='/img/nav_lehre2.gif';"
+onMouseOut="hauptnav3.src='/img/nav_lehre1.gif';"><img
+name="hauptnav3" src="/img/nav_lehre1.gif" border="0" width="68" height="19" alt="Lehre" /></a><a
+href="http://www.wu.ac.at/forschung/" onMouseOver="hauptnav4.src='/img/nav_forschung2.gif';"
+onMouseOut="hauptnav4.src='/img/nav_forschung1.gif';"><img
+name="hauptnav4" src="/img/nav_forschung1.gif" border="0" width="98" height="19" alt="Forschung" /></a><a
+href="http://www.wu.ac.at/service/" onMouseOver="hauptnav5.src='/img/nav_informationfuer2.gif';"
+onMouseOut="hauptnav5.src='/img/nav_informationfuer1.gif';"><img
+name="hauptnav5" src="/img/nav_informationfuer1.gif" border="0" width="140" height="20" alt="Information für..." /></a>
+                --> </div>
+               
+
+
+  		<div id="icons"><span class="loginzeile"></span><a href="/cgi-bin/vvz.pl?N=3797;LV=1;C=N;S=26W;LANG=EN"><img src="/img/lang_en.gif" title="English" alt="English" border="0" /></a><a
+href="/cgi-bin/vvz.pl?C=N&N=3797&S=26W&LANG=DE;PR=1" onMouseOver="icon4.src='/img/icon4_blau.gif';setnewtext('cdiv','Seite drucken');"
+onMouseOut="icon4.src='/img/icon4.gif';setnewtext('cdiv','');" target="_new"><img
+name="icon4" src="/img/icon4.gif" border="0" width="23" height="13" alt="Seite drucken" /></a></div>
+  		</div>
+  		<br clear="all" />
+
+  
+        <div id="contentcontainer">
+
+
+<div id="menu">
+
+<form class="form" action="/cgi-bin/vvz.pl" method="get">
+<select name="S" size="0" class="quicklink" onchange="form.submit()">
+<option value="">Semester wechseln&nbsp;&nbsp;</option>
+<option value="26W" selected="selected">WiSe 2026/27</option>
+<option value="26S">SoSe 2026</option>
+<option value="25W">WiSe 2025/26</option>
+<option value="25S">SoSe 2025</option>
+<option value="24W">WiSe 2024/25</option>
+<option value="24S">SoSe 2024</option>
+<option value="23W">WiSe 2023/24</option>
+<option value="23S">SoSe 2023</option>
+<option value="22W">WiSe 2022/23</option>
+<option value="22S">SoSe 2022</option>
+<option value="21W">WiSe 2021/22</option>
+<option value="21S">SoSe 2021</option>
+<option value="20W">WiSe 2020/21</option>
+<option value="20S">SoSe 2020</option>
+<option value="19W">WiSe 2019/20</option>
+<option value="19S">SoSe 2019</option>
+<option value="18W">WiSe 2018/19</option>
+<option value="18S">SoSe 2018</option>
+<option value="17W">WiSe 2017/18</option>
+<option value="17S">SoSe 2017</option>
+<option value="16W">WiSe 2016/17</option>
+<option value="16S">SoSe 2016</option>
+<option value="15W">WiSe 2015/16</option>
+<option value="15S">SoSe 2015</option>
+<option value="14W">WiSe 2014/15</option>
+<option value="14S">SoSe 2014</option>
+<option value="13W">WiSe 2013/14</option>
+<option value="13S">SoSe 2013</option>
+<option value="12W">WiSe 2012/13</option>
+<option value="12S">SoSe 2012</option>
+<option value="11W">WiSe 2011/12</option>
+<option value="11S">SoSe 2011</option>
+<option value="10W">WiSe 2010/11</option>
+<option value="10S">SoSe 2010</option>
+<option value="09W">WiSe 2009/10</option>
+<option value="09S">SoSe 2009</option>
+<option value="08W">WiSe 2008/09</option>
+<option value="08S">SoSe 2008</option>
+<option value="07W">WiSe 2007/08</option>
+<option value="07S">SoSe 2007</option>
+<option value="06W">WiSe 2006/07</option>
+<option value="06S">SoSe 2006</option>
+<option value="05W">WiSe 2005/06</option>
+<option value="05S">SoSe 2005</option>
+<option value="04W">WiSe 2004/05</option>
+<option value="04S">SoSe 2004</option>
+
+</select>
+<input type="hidden" name="LANG" value="DE" />
+<input type="hidden" name="U" value="H" />
+</form>
+  <ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94016;S=26W;LANG=DE;U=H">Studienvorbereitende Lehrveranstaltungen</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94074;S=26W;LANG=DE;U=H">Bachelorstudien</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94042;S=26W;LANG=DE;U=H">Masterstudien</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94013;S=26W;LANG=DE;U=H">Doktoratsstudium/PhD</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94054;S=26W;LANG=DE;U=H">Intern. Programme / Courses in English</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94057;S=26W;LANG=DE;U=H">Studienbeschleunigungs-<br />programm</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=M;LV=3;L2=S;L3=S;S=26W;LANG=DE;U=H">Service</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;S=26W;LANG=DE;U=H">eVVZ Start</a></li>
+</ul><p class="nav"></p>
+</div>
+
+
+
+
+
+
+
+
+
+<div id="content">
+
+  <div id="content_durchgehend">
+
+<span class="pfad">Pfad: <a href="/cgi-bin/vvz.pl?S=26W;LANG=DE;U=H">VVZ WiSe 2026/27</a>
+<p class="pfad"><a href="http://bach.wu.ac.at/d/mvvz/semester/26W/">Mobilversion</a></p>
+</span>
+<p class="fuenfpixel">&nbsp;</p>
+<span style="font-family:Arial,Helvetica,sans-serif;font-size:10pt"><b>Department für Management</b>
+<hr size="1" noshade="noshade" /></span>
+<table class="tab" cellspacing="0" cellpadding="3" style="width:100%">
+<tr>
+<td class="thdb" style="width:40pt">Nr.</td>
+<td class="thdb" colspan="2" style="width:50pt">LV-Typ(en)</td>
+<td class="thdb">LV-Leiter/in, LV-Titel</td>
+</tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0025</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0025;LV=1;S=26W;LANG=DE"><b>MÜLLER-CAMEN M.:</b>
+Konzepte und Gestaltungsinstrumente des Personalmanagements<br />
+SBWL Kurs I (Grundkurs) - Personalmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0034</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0034;LV=1;S=26W;LANG=DE"><b>KNAPPERT L.:</b>
+Einführung in das Diversitätsmanagement<br />
+SBWL Kurs I (Grundkurs) - Diversitätsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0046</b></td>
+<td class="tdg" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0046;LV=1;S=26W;LANG=DE"><b>STEINER SA.:</b>
+Organisation und Umwelt<br />
+SBWL Kurs III - Verhaltenswissenschaftlich orientiertes Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0047</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0047;LV=1;S=26W;LANG=DE"><b>HIRTENFELDER C.:</b>
+Specialization in Business Administration Course III - Change Management Methods and Tools<br />
+SBWL Kurs III - Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0048</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0048;LV=1;S=26W;LANG=DE"><b>SCHMIDT AN.:</b>
+SBWL Kurs IV - Strategisches Management und Organizational Design<br />
+SBWL Kurs IV - Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0071</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0071;LV=1;S=26W;LANG=DE"><b>HERMANN A.:</b>
+Diversität in Teams<br />
+SBWL Kurs III - Diversitätsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0085</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0085;LV=1;S=26W;LANG=DE"><b>LANGER H.:</b>
+Krisen- und Stimmungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0086</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0086;LV=1;S=26W;LANG=DE"><b>DECKER C.:</b>
+Voice, Movement and Body Language<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0087</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0087;LV=1;S=26W;LANG=DE"><b>PRAGER-MÜLLNER E.:</b>
+Facilitating Meetings<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0094</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0094;LV=1;S=26W;LANG=DE"><b>BENDL R.:</b>
+Strategisches Diversitätsmanagement<br />
+SBWL Kurs II - Diversitätsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0095</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0095;LV=1;S=26W;LANG=DE"><b>MEYER M. &#183; WILLEMS J.:</b>
+Public Governance: Konzepte und Theorien der Steuerung öffentlicher und Nonprofit Organisationen<br />
+SBWL Kurs I (Grundkurs) - Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0096</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0096;LV=1;S=26W;LANG=DE"><b>MAIER F.:</b>
+Konzepte und Instrumente des Public und Nonprofit Managements<br />
+SBWL Kurs II - Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0097</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0097;LV=1;S=26W;LANG=DE"><b>DOHR-HASHEMI S. &#183; EGGER-PEITLER I. &#183; NEUMAYR M. &#183; TERZIEVA B.:</b>
+Projektseminar<br />
+SBWL Kurs III - Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0106</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0106;LV=1;S=26W;LANG=DE"><b>SPECKBACHER G. &#183; PRÜGL R.:</b>
+Business and Society<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0126</b></td>
+<td class="tdg" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0126;LV=1;S=26W;LANG=DE"><b>MILLNER R.:</b>
+Social Innovation<br />
+SBWL Kurs IV - Public und Nonprofit Management<br />
+SBWL Kurs V - Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0134</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0134;LV=1;S=26W;LANG=DE"><b>PALLESCHITZ R.:</b>
+Kooperativ Verhandeln<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0136</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0136;LV=1;S=26W;LANG=DE"><b>EGGENHOFER-REHART P.:</b>
+Problemlösen und Zusammenarbeit in Gruppen<br />
+SBWL Kurs I (Grundkurs) - Verhaltenswissenschaftlich orientiertes Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0141</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0141;LV=1;S=26W;LANG=DE"><b>FUHRMANN B. &#183; SCHOPF C.:</b>
+Wirtschaftspädagogik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0142</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0142;LV=1;S=26W;LANG=DE"><b>REICHEL A.:</b>
+Personal Management / Doctoral Thesis<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0148</b></td>
+<td class="tdw" style="vertical-align:top">VUE&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0148;LV=1;S=26W;LANG=DE"><b>FUHRMANN B. &#183; POSCH M.:</b>
+Kurs I - Business Training<br />
+SBWL Kurs I (Grundkurs) - Wirtschaftstraining & Bildungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0157</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0157;LV=1;S=26W;LANG=DE"><b>WÜRZL N.:</b>
+Stimme, Bewegung, Körpersprache<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0159</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0159;LV=1;S=26W;LANG=DE"><b>SEBOTH R.:</b>
+Stimme, Bewegung, Körpersprache<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0163</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0163;LV=1;S=26W;LANG=DE"><b>FUHRMANN B.:</b>
+Wirtschaftsdidaktik I<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0167</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0167;LV=1;S=26W;LANG=DE"><b>AMBROSCH C. &#183; BESAU D. &#183; LOIBL T. &#183; SCHÖRKHUBER-DRYSDALE C.:</b>
+SBWL Kurs II - Business Training<br />
+SBWL Kurs II - Wirtschaftstraining & Bildungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0168</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0168;LV=1;S=26W;LANG=DE"><b>GRUBER CL. &#183; KUMMER H. &#183; RISS LI. &#183; STANGL R. &#183; WEIS K.:</b>
+SBWL Kurs II - Business Training<br />
+SBWL Kurs II - Wirtschaftstraining & Bildungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0169</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0169;LV=1;S=26W;LANG=DE"><b>POSCH M.:</b>
+SBWL Kurs III - Business Training<br />
+SBWL Kurs III - Wirtschaftstraining & Bildungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0170</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0170;LV=1;S=26W;LANG=DE"><b>DUNKL B. &#183; SKALA FR.:</b>
+SBWL Kurs IV - Business Training<br />
+SBWL Kurs IV - Wirtschaftstraining & Bildungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0171</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0171;LV=1;S=26W;LANG=DE"><b>WURTH-KONCZER K.:</b>
+SBWL Kurs V - Business Training (Schulische Praxiserkundung)<br />
+SBWL Kurs V - Wirtschaftstraining & Bildungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0172</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0172;LV=1;S=26W;LANG=DE"><b>MOSER U.:</b>
+Convincing and Clear Presentations<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0190</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0190;LV=1;S=26W;LANG=DE"><b>KIM-PRUNERA J.:</b>
+Diversity Implementation Project<br />
+SBWL Kurs V - Diversitätsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0193</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0193;LV=1;S=26W;LANG=DE"><b>BAIER R.:</b>
+Office 365 Apps especially Excel Skills and Power BI for Business Professionals<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0204</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0204;LV=1;S=26W;LANG=DE"><b>POSCH M.:</b>
+SBWL Kurs III - Business Training<br />
+SBWL Kurs III - Wirtschaftstraining & Bildungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0205</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0205;LV=1;S=26W;LANG=DE"><b>DUNKL B. &#183; SKALA FR.:</b>
+SBWL Kurs IV - Business Training<br />
+SBWL Kurs IV - Wirtschaftstraining & Bildungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0206</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0206;LV=1;S=26W;LANG=DE"><b>STEININGER RO. &#183; KLEISS O. &#183; MENGUSER JU. &#183; SCHINDL D. &#183; STEININGER C.:</b>
+SBWL Kurs V - Business Training (Schulische Praxiserkundung)<br />
+SBWL Kurs V - Wirtschaftstraining & Bildungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0216</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0216;LV=1;S=26W;LANG=DE"><b>LITOFCENKO J.:</b>
+Zivilgesellschaft im öffentlichen Raum<br />
+SBWL Kurs IV - Public und Nonprofit Management<br />
+SBWL Kurs V - Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0224</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0224;LV=1;S=26W;LANG=DE"><b>WURTH-KONCZER K.:</b>
+Begleitveranstaltung zu den Schulpraktischen Studien<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0225</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0225;LV=1;S=26W;LANG=DE"><b>SCHIFFINGER M.:</b>
+Standards wissenschaftlichen Arbeitens und Zitierens<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0254</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0254;LV=1;S=26W;LANG=DE"><b>FUHRMANN B. &#183; GEHART C. &#183; RIESS J. &#183; SCHOPF C.:</b>
+Einführung in die Wirtschaftspädagogik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0255</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0255;LV=1;S=26W;LANG=DE"><b>FUHRMANN B. &#183; GEHART C. &#183; RIESS J. &#183; SCHOPF C.:</b>
+Einführung in die Wirtschaftspädagogik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0256</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0256;LV=1;S=26W;LANG=DE"><b>FUHRMANN B. &#183; GEHART C. &#183; RIESS J. &#183; SCHOPF C.:</b>
+Einführung in die Wirtschaftspädagogik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0257</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0257;LV=1;S=26W;LANG=DE"><b>DOBROVITS I. &#183; AFLENZER B.:</b>
+Lehr-Lern-Designs in Aus- und Weiterbildung (einschließlich schulischer Orientierungsphase)<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0258</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0258;LV=1;S=26W;LANG=DE"><b>SCHOPF C. &#183; BUCHMAIER D.:</b>
+Lehr-Lern-Designs in Aus- und Weiterbildung (einschließlich schulischer Orientierungsphase)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0259</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0259;LV=1;S=26W;LANG=DE"><b>GEISSLER G. &#183; DUNKL B. &#183; TUSEK C.:</b>
+Lehr-Lern-Designs in Aus- und Weiterbildung (einschließlich schulischer Orientierungsphase)<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0260</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0260;LV=1;S=26W;LANG=DE"><b>RASO AN. &#183; KÖRNER S.:</b>
+Lehr-Lern-Designs in Aus- und Weiterbildung (einschließlich schulischer Orientierungsphase)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0289</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0289;LV=1;S=26W;LANG=DE"><b>SCHNEIDER BI.:</b>
+Überzeugend argumentieren und effektiv präsentieren<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0313</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0313;LV=1;S=26W;LANG=DE"><b>FUHRMANN B. &#183; GEHART C. &#183; LEHNER SO. &#183; LUKASSER L. &#183; NAIRZ E. &#183; RIESS J.:</b>
+Bildungswissenschaft I<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0314</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0314;LV=1;S=26W;LANG=DE"><b>FUHRMANN B. &#183; GEHART C. &#183; LEHNER SO. &#183; LUKASSER L. &#183; NAIRZ E. &#183; RIESS J. &#183; BOGNER SA.:</b>
+Grundlagen der Bildungswissenschaft und der Wirtschaftspädagogik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0316</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0316;LV=1;S=26W;LANG=DE"><b>MATTL C.:</b>
+praxis@ivm: Wirtschaftsmediation<br />
+SBWL Kurs IV - Verhaltenswissenschaftlich orientiertes Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0327</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0327;LV=1;S=26W;LANG=DE"><b>MEYER R. &#183; POLZER T.:</b>
+Financial and Management Accounting<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0332</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0332;LV=1;S=26W;LANG=DE"><b>LEIXNERING S. &#183; MEYER R.:</b>
+Organisationstheorien<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0333</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0333;LV=1;S=26W;LANG=DE"><b>MÜHLBACHER J.:</b>
+Einführung in das Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0334</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0334;LV=1;S=26W;LANG=DE"><b>KOCH T.:</b>
+Organization Theory<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0335</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0335;LV=1;S=26W;LANG=DE"><b>DOBUSCH LA.:</b>
+SBWL Kurs II - Theoretische Grundlagen des Change Managements<br />
+SBWL Kurs II - Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0336</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0336;LV=1;S=26W;LANG=DE"><b>KITZ C. &#183; BERNHUBER W.:</b>
+SBWL Kurs I - Teamworkmanagement "Organizational Behavior und Teamworkmanagement"<br />
+SBWL Kurs I (Grundkurs) - Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0337</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0337;LV=1;S=26W;LANG=DE"><b>BERNHUBER W. &#183; HERZOG MI.:</b>
+SBWL Kurs I - Teamworkmanagement "Organizational Behavior und Teamworkmanagement"<br />
+SBWL Kurs I (Grundkurs) - Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0338</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0338;LV=1;S=26W;LANG=DE"><b>KITZ C.:</b>
+SBWL Kurs III - Methoden und Instrumente des Change Managements<br />
+SBWL Kurs III - Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0340</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0340;LV=1;S=26W;LANG=DE"><b>SCHMIDT AN. &#183; KASPER H.:</b>
+SBWL Kurs V - Theorie, Wissenschaft, Praxis, Dialog<br />
+SBWL Kurs V - Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0341</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0341;LV=1;S=26W;LANG=DE"><b>KANITZ R.:</b>
+SBWL Kurs V - Theorie, Wissenschaft, Praxis, Dialog<br />
+SBWL Kurs V - Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0345</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0345;LV=1;S=26W;LANG=DE"><b>LANGER H.:</b>
+Stress- und Selbstmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0361</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0361;LV=1;S=26W;LANG=DE"><b>FUHRMANN B. &#183; GEHART C. &#183; RIESS J. &#183; SCHOPF C.:</b>
+Einführung in die Wirtschaftspädagogik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0365</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0365;LV=1;S=26W;LANG=DE"><b>STEININGER RO. &#183; WIERCIMAK M.:</b>
+Lehr-Lern-Designs in Aus- und Weiterbildung (einschließlich schulischer Orientierungsphase)<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0366</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0366;LV=1;S=26W;LANG=DE"><b>POSCH M. &#183; WEBER K.:</b>
+Lehr-Lern-Designs in Aus- und Weiterbildung (einschließlich schulischer Orientierungsphase)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0367</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0367;LV=1;S=26W;LANG=DE"><b>FUHRMANN B. &#183; GEHART C. &#183; LEHNER SO. &#183; LUKASSER L. &#183; NAIRZ E. &#183; RIESS J. &#183; BOGNER SA.:</b>
+Grundlagen der Bildungswissenschaft und der Wirtschaftspädagogik<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0390</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0390;LV=1;S=26W;LANG=DE"><b>DRS M. &#183; KOZAK W.:</b>
+Arbeitsrecht im Rahmen der SBWL Personalmanagement<br />
+SBWL Kurs IV - Personalmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0391</b></td>
+<td class="tdg" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0391;LV=1;S=26W;LANG=DE"><b>NEUBAUER S.:</b>
+Rekrutierung<br />
+SBWL Kurs II - Personalmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0392</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0392;LV=1;S=26W;LANG=DE"><b>DIEFENHARDT F.:</b>
+Organisation und Umwelt<br />
+SBWL Kurs III - Verhaltenswissenschaftlich orientiertes Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0395</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0395;LV=1;S=26W;LANG=DE"><b>BÜCHE A.:</b>
+Stress- und Selbstmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0396</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0396;LV=1;S=26W;LANG=DE"><b>KIMSEY M.:</b>
+Specialization in Business Administration Course II - Fundamentals in Change Management<br />
+SBWL Kurs II - Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0397</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0397;LV=1;S=26W;LANG=DE"><b>LANGER H.:</b>
+Stress- und Selbstmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0448</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0448;LV=1;S=26W;LANG=DE"><b>LANGER H.:</b>
+Krisen- und Stimmungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0449</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0449;LV=1;S=26W;LANG=DE"><b>WÜRZL N.:</b>
+Stimme als Karrierefaktor<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0451</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0451;LV=1;S=26W;LANG=DE"><b>HUEMANN M.:</b>
+Personalmanagement in Projekt-Orientierten Organisationen<br />
+SBWL Kurs IV - Personalmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0452</b></td>
+<td class="tdg" style="vertical-align:top">FS&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0452;LV=1;S=26W;LANG=DE"><b>SCHARWÄCHTER B.:</b>
+Developing an Idea into a Thesis Outline<br />
+SBWL Kurs V - Personalmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0453</b></td>
+<td class="tdw" style="vertical-align:top">FS&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0453;LV=1;S=26W;LANG=DE"><b>MATTHEWS B.:</b>
+Common-Good HRM - Introducing a New Paradigm<br />
+SBWL Kurs V - Personalmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0469</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0469;LV=1;S=26W;LANG=DE"><b>BENDL R.:</b>
+Ausgewählte Diversitätsdimensionen und Intersektionalität<br />
+SBWL Kurs IV - Diversitätsmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0470</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0470;LV=1;S=26W;LANG=DE"><b>BAIER R.:</b>
+Data Analytics and Storytelling with Excel, Power Query and Power BI<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0490</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0490;LV=1;S=26W;LANG=DE"><b>EBERHERR H.:</b>
+Organisationstheorien<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0497</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0497;LV=1;S=26W;LANG=DE"><b>PALLAI K.:</b>
+praxis@ivm: Ethische Entscheidungen, Management und Führung<br />
+SBWL Kurs IV - Verhaltenswissenschaftlich orientiertes Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0499</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0499;LV=1;S=26W;LANG=DE"><b>MENA W.:</b>
+Diversity in Teams<br />
+SBWL Kurs III - Diversitätsmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0506</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0506;LV=1;S=26W;LANG=DE"><b>BECH G.:</b>
+Überzeugend argumentieren und effektiv präsentieren<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0516</b></td>
+<td class="tdg" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0516;LV=1;S=26W;LANG=DE"><b>MÜLLER-CAMEN M.:</b>
+Konzepte und Gestaltungsinstrumente des Personalmanagements<br />
+SBWL Kurs I (Grundkurs) - Personalmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0547</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0547;LV=1;S=26W;LANG=DE"><b>MEYER R. &#183; POLZER T.:</b>
+Financial and Management Accounting<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0548</b></td>
+<td class="tdg" style="vertical-align:top">AG</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0548;LV=1;S=26W;LANG=DE"><b>EGGENHOFER-REHART P.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0549</b></td>
+<td class="tdw" style="vertical-align:top">AG</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0549;LV=1;S=26W;LANG=DE"><b>FURTMÜLLER G.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0552</b></td>
+<td class="tdg" style="vertical-align:top">AG</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0552;LV=1;S=26W;LANG=DE"><b>FURTMÜLLER G.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0553</b></td>
+<td class="tdw" style="vertical-align:top">AG</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0553;LV=1;S=26W;LANG=DE"><b>BENDL R.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0561</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0561;LV=1;S=26W;LANG=DE"><b>MATTHEWS B.:</b>
+Personalentwicklung in Krisenzeiten<br />
+SBWL Kurs III - Personalmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0564</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0564;LV=1;S=26W;LANG=DE"><b>LANGER H.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0572</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0572;LV=1;S=26W;LANG=DE"><b>LANGER H.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0580</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0580;LV=1;S=26W;LANG=DE"><b>DOHR-HASHEMI S. &#183; EGGER-PEITLER I. &#183; NEUMAYR M. &#183; TERZIEVA B.:</b>
+Projektseminar<br />
+SBWL Kurs III - Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0581</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0581;LV=1;S=26W;LANG=DE"><b>KNASSMÜLLER M.:</b>
+Public Management und spezifische Politikbereiche<br />
+SBWL Kurs IV - Public und Nonprofit Management<br />
+SBWL Kurs V - Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0613</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0613;LV=1;S=26W;LANG=DE"><b>GEISSLER G. &#183; SKALA FR.:</b>
+Betriebswirtschaftliche Vernetzung I<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0614</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0614;LV=1;S=26W;LANG=DE"><b>GEISSLER G. &#183; SKALA FR.:</b>
+Betriebswirtschaftslehre aus wirtschaftspädagogischer Perspektive<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0619</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0619;LV=1;S=26W;LANG=DE"><b>DUNKEL-GRIMUS A.:</b>
+Kommunikation und Konfliktmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0620</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0620;LV=1;S=26W;LANG=DE"><b>BREITENEDER M.:</b>
+Wirksam führen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0621</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0621;LV=1;S=26W;LANG=DE"><b>CSELLICH-RUSO R.:</b>
+Zusammenarbeiten und Kommunizieren in interkulturellen Teams<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0622</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0622;LV=1;S=26W;LANG=DE"><b>HACHICHO A.:</b>
+Kooperativ Verhandeln<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0626</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0626;LV=1;S=26W;LANG=DE"><b>BECH G.:</b>
+Convincing and Clear Presentations<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0627</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0627;LV=1;S=26W;LANG=DE"><b>MÜHLBACHER J.:</b>
+Strategisches Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0629</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0629;LV=1;S=26W;LANG=DE"><b>FURTMÜLLER G.:</b>
+Unternehmenssimulation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0630</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0630;LV=1;S=26W;LANG=DE"><b>FURTMÜLLER G.:</b>
+Unternehmenssimulation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0632</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0632;LV=1;S=26W;LANG=DE"><b>NEUMAYR M.:</b>
+Masterarbeit Coaching<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0633</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0633;LV=1;S=26W;LANG=DE"><b>DOBUSCH LA. &#183; EGGENHOFER-REHART P. &#183; FURTMÜLLER G. &#183; KITZ C.:</b>
+Masterarbeit Coaching<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0634</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0634;LV=1;S=26W;LANG=DE"><b>BENDL R. &#183; HERMANN A.:</b>
+Masterarbeit Coaching<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0635</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0635;LV=1;S=26W;LANG=DE"><b>MÜLLER-CAMEN M. &#183; REICHEL A.:</b>
+Masterarbeit Coaching<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0636</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0636;LV=1;S=26W;LANG=DE"><b>KNASSMÜLLER M. &#183; OZKES A. &#183; VIRKAR S. &#183; WILLEMS J.:</b>
+Masterarbeit Coaching<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0637</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0637;LV=1;S=26W;LANG=DE"><b>KOCH T. &#183; LEIXNERING S. &#183; MEYER R. &#183; POLZER T.:</b>
+Masterarbeit Coaching<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0639</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0639;LV=1;S=26W;LANG=DE"><b>KANITZ R.:</b>
+Organizational Change und Innovation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0643</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0643;LV=1;S=26W;LANG=DE"><b>MÜLLER-CAMEN M. &#183; NEUBAUER S.:</b>
+Future of Work<br />
+SBWL Kurs V - Personalmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0653</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0653;LV=1;S=26W;LANG=DE"><b>RUMLER-PRELOZNIK R.:</b>
+Interview Training - Do's, Don'ts und Must's<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0660</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0660;LV=1;S=26W;LANG=DE"><b>WURTH-KONCZER K.:</b>
+Begleitveranstaltung zu den Schulpraktischen Studien<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0668</b></td>
+<td class="tdw" style="vertical-align:top"></td>
+<td class="tdw" style="vertical-align:top">ET&nbsp;&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0668;LV=1;S=26W;LANG=DE"><b>SCHMIDT AN. &#183; KANITZ R.:</b>
+Einstieg für Spezialisierung: Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0670</b></td>
+<td class="tdg" style="vertical-align:top"></td>
+<td class="tdg" style="vertical-align:top">ET&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0670;LV=1;S=26W;LANG=DE"><b>FLAISMANOVA A. &#183; HERMANN A. &#183; KNAPPERT L. &#183; MENA W. &#183; ROMO PEREZ A.:</b>
+Einstieg für Spezialisierung: Diversitätsmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0679</b></td>
+<td class="tdw" style="vertical-align:top"></td>
+<td class="tdw" style="vertical-align:top">ET&nbsp;&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0679;LV=1;S=26W;LANG=DE"><b>MÜLLER-CAMEN M.:</b>
+Einstieg für Spezialisierung: Personalmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0681</b></td>
+<td class="tdg" style="vertical-align:top"></td>
+<td class="tdg" style="vertical-align:top">ET&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0681;LV=1;S=26W;LANG=DE"><b>WILLEMS J.:</b>
+Einstieg für Spezialisierung: Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0687</b></td>
+<td class="tdw" style="vertical-align:top"></td>
+<td class="tdw" style="vertical-align:top">ET&nbsp;&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0687;LV=1;S=26W;LANG=DE"><b>EGGENHOFER-REHART P.:</b>
+Einstieg für Spezialisierung: Verhaltenswissenschaftlich orientiertes Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0696</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0696;LV=1;S=26W;LANG=DE"><b>LANGER H. &#183; ÖSTERREICHER C.:</b>
+Soziale Kompetenz<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0698</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0698;LV=1;S=26W;LANG=DE"><b>SCHIFFINGER M.:</b>
+Standards wissenschaftlichen Arbeitens und Zitierens<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0716</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0716;LV=1;S=26W;LANG=DE"><b>CSELLICH-RUSO R.:</b>
+Collaborate and Communicate in Intercultural Teams<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0723</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0723;LV=1;S=26W;LANG=DE"><b>MEYER R. &#183; KORNBERGER M.:</b>
+Research Seminar - Organization Studies<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0727</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0727;LV=1;S=26W;LANG=DE"><b>MUSLIMOVA D.:</b>
+Specialization in Business Administration Course IV - Strategic Management and Organizational Design<br />
+SBWL Kurs IV - Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0733</b></td>
+<td class="tdw" style="vertical-align:top">AG</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0733;LV=1;S=26W;LANG=DE"><b>MEYER M. &#183; RAMEDER P.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0734</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0734;LV=1;S=26W;LANG=DE"><b>MEYER M.:</b>
+Organisationstheorien<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0735</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0735;LV=1;S=26W;LANG=DE"><b>KESSLER A.:</b>
+Strategisches Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0748</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0748;LV=1;S=26W;LANG=DE"><b>GROHS-MÜLLER S.:</b>
+Didaktik der Volkswirtschaftslehre<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0749</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0749;LV=1;S=26W;LANG=DE"><b>STEININGER RO.:</b>
+Didaktik der Volkswirtschaftslehre<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0750</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0750;LV=1;S=26W;LANG=DE"><b>GEISSLER G. &#183; DUNKL B.:</b>
+Betriebswirtschaftliche Vernetzung II<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0751</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0751;LV=1;S=26W;LANG=DE"><b>GEISSLER G. &#183; DUNKL B.:</b>
+Betriebswirtschaftliche Vernetzung II<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0752</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0752;LV=1;S=26W;LANG=DE"><b>GEHART C.:</b>
+Bildungswissenschaft III<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0753</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0753;LV=1;S=26W;LANG=DE"><b>GEHART C.:</b>
+Bildungswissenschaft III<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0754</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0754;LV=1;S=26W;LANG=DE"><b>DOBROVITS I. &#183; GEISSLER G. &#183; SKALA FR. &#183; SCHOPF C.:</b>
+Wirtschaftsdidaktik III<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0755</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0755;LV=1;S=26W;LANG=DE"><b>DOBROVITS I. &#183; GEISSLER G. &#183; SKALA FR. &#183; SCHOPF C.:</b>
+Wirtschaftsdidaktik III<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0756</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0756;LV=1;S=26W;LANG=DE"><b>DOBROVITS I. &#183; GEISSLER G. &#183; SKALA FR. &#183; SCHOPF C.:</b>
+Wirtschaftsdidaktik III<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0757</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0757;LV=1;S=26W;LANG=DE"><b>DOBROVITS I. &#183; GEISSLER G. &#183; SKALA FR. &#183; SCHOPF C.:</b>
+Wirtschaftsdidaktik III<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0759</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0759;LV=1;S=26W;LANG=DE"><b>SKALA FR.:</b>
+Research Proposal<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0760</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0760;LV=1;S=26W;LANG=DE"><b>SCHOPF C.:</b>
+Research Proposal<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0761</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0761;LV=1;S=26W;LANG=DE"><b>GEISSLER G. &#183; DUNKL B.:</b>
+Betriebswirtschaftliche Vernetzung II<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0762</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0762;LV=1;S=26W;LANG=DE"><b>GEISSLER G. &#183; DUNKL B.:</b>
+Betriebswirtschaftliche Vernetzung II<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0763</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0763;LV=1;S=26W;LANG=DE"><b>GEHART C.:</b>
+Bildungswissenschaft III<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0765</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0765;LV=1;S=26W;LANG=DE"><b>GEISSLER G. &#183; SKALA FR.:</b>
+Betriebswirtschaftslehre aus wirtschaftspädagogischer Perspektive<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0766</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0766;LV=1;S=26W;LANG=DE"><b>PETZ TR.:</b>
+SAP für die schulische Praxis<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0772</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0772;LV=1;S=26W;LANG=DE"><b>MEYER M. &#183; WILLEMS J.:</b>
+Public Governance: Konzepte und Theorien der Steuerung öffentlicher und Nonprofit Organisationen<br />
+SBWL Kurs I (Grundkurs) - Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0775</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0775;LV=1;S=26W;LANG=DE"><b>WIELAND W.:</b>
+Bildungswissenschaft III<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0776</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0776;LV=1;S=26W;LANG=DE"><b>GEHART C.:</b>
+Research Proposal<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0777</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0777;LV=1;S=26W;LANG=DE"><b>FORTMÜLLER R.:</b>
+Research Proposal<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0778</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0778;LV=1;S=26W;LANG=DE"><b>ÖSTERREICHER C.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0780</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0780;LV=1;S=26W;LANG=DE"><b>FURTMÜLLER G.:</b>
+Unternehmenssimulation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0790</b></td>
+<td class="tdw" style="vertical-align:top"></td>
+<td class="tdw" style="vertical-align:top">ET&nbsp;&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0790;LV=1;S=26W;LANG=DE"><b>MEYER R.:</b>
+Einstieg für Spezialisierung: Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0791</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0791;LV=1;S=26W;LANG=DE"><b>MEYER R. &#183; CZISCHEK E.:</b>
+SBWL Kurs I (Grundkurs) - Organisation und Governance<br />
+SBWL Kurs I (Grundkurs) - Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0792</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0792;LV=1;S=26W;LANG=DE"><b>KOCH T.:</b>
+SBWL Kurs II (Grundkurs II) - Organisationsanalyse und -gestaltung<br />
+SBWL Kurs II - Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0793</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0793;LV=1;S=26W;LANG=DE"><b>LEIXNERING S.:</b>
+SBWL Kurs III (Vertiefungskurs I) - Die "gute" Organisation<br />
+SBWL Kurs III - Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0814</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0814;LV=1;S=26W;LANG=DE"><b>DOHR-HASHEMI S. &#183; EGGER-PEITLER I. &#183; NEUMAYR M. &#183; TERZIEVA B.:</b>
+Projektseminar<br />
+SBWL Kurs III - Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0815</b></td>
+<td class="tdg" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0815;LV=1;S=26W;LANG=DE"><b>POLZER T. &#183; GRILL AN.:</b>
+SBWL Kurs IV (Vertiefungskurs II) - Verhalten in Organisationen<br />
+SBWL Kurs IV - Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0816</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0816;LV=1;S=26W;LANG=DE"><b>DRORI G.:</b>
+Specialization in Business Administration Course V<br />
+SBWL Kurs V - Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0817</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0817;LV=1;S=26W;LANG=DE"><b>LANGER H.:</b>
+Vertiefung - Kommunikation und Konfliktmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0818</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0818;LV=1;S=26W;LANG=DE"><b>LANGER H.:</b>
+Vertiefung - Kooperativ Verhandeln<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0819</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0819;LV=1;S=26W;LANG=DE"><b>LANGER H.:</b>
+Vertiefung - Kooperativ Verhandeln<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0833</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0833;LV=1;S=26W;LANG=DE"><b>NAIRZ E.:</b>
+Kurs II - Studium und Beruf. Reflexionen zur eigenen Laufbahn und (zukünftigen) Positionierung. Entwicklungs- und sozioanalytische Betrachtungen.<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0834</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0834;LV=1;S=26W;LANG=DE"><b>MICHELITSCH-RIEDL G.:</b>
+Kurs I - Berufseinstieg und Berufsalltag von Wirtschaftspädagog*innen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0896</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0896;LV=1;S=26W;LANG=DE"><b>BAIER R. &#183; ZIHR G.:</b>
+Decision Making and Behavior in Business<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0897</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0897;LV=1;S=26W;LANG=DE"><b>BAIER R. &#183; ZIHR G.:</b>
+Decision Making and Behavior in Business<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0911</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0911;LV=1;S=26W;LANG=DE"><b>VIRKAR S.:</b>
+The Public Governance of Artificial Intelligence<br />
+SBWL Kurs IV - Public und Nonprofit Management<br />
+SBWL Kurs V - Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0922</b></td>
+<td class="tdg" style="vertical-align:top">FS&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0922;LV=1;S=26W;LANG=DE"><b>DIEFENHARDT F. &#183; EGGENHOFER-REHART P. &#183; SCHIFFINGER M. &#183; STEINER SA.:</b>
+#VOMperspectives<br />
+SBWL Kurs V - Verhaltenswissenschaftlich orientiertes Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0955</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0955;LV=1;S=26W;LANG=DE"><b>FLAISMANOVA A. &#183; ROMO PEREZ A.:</b>
+Selected Diversity Dimensions and Intersectionality<br />
+SBWL Kurs IV - Diversitätsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0956</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0956;LV=1;S=26W;LANG=DE"><b>HERMANN A.:</b>
+Praxisprojekt<br />
+SBWL Kurs V - Diversitätsmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0970</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0970;LV=1;S=26W;LANG=DE"><b>BERGER U. &#183; FUHRMANN B. &#183; OBERHOFER H. &#183; CRESPO CUARESMA J.:</b>
+Wahlfach - Ausgewählte Themen der Volkswirtschaftslehre<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0971</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0971;LV=1;S=26W;LANG=DE"><b>MORITZ JO. &#183; SACHERER R.:</b>
+Wahlfach - Grundzüge des Arbeitsrechts<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0972</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0972;LV=1;S=26W;LANG=DE"><b>ESTL M. &#183; WAGNER ST.:</b>
+Kurs I - Finanzbildung unter didaktischem Aspekt<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0973</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0973;LV=1;S=26W;LANG=DE"><b>ESTL M. &#183; WAGNER ST.:</b>
+Kurs II - Finanzbildung unter didaktischem Aspekt<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>0990</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=0990;LV=1;S=26W;LANG=DE"><b>BAIER R. &#183; EISENHUT G.:</b>
+Decision Making and Behavior in Business<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>0991</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=0991;LV=1;S=26W;LANG=DE"><b>BAIER R. &#183; EISENHUT G.:</b>
+Decision Making and Behavior in Business<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1026</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1026;LV=1;S=26W;LANG=DE"><b>SIMSA R. &#183; GRÜNHAUS C.:</b>
+Zivilgesellschaft und Non Profit Organisationen: Konflikte und Potenziale (Kurs 1)<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1028</b></td>
+<td class="tdg" style="vertical-align:top">VUE&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1028;LV=1;S=26W;LANG=DE"><b>DUNKEL-GRIMUS A. &#183; ERTEN C.:</b>
+Mensch und Organisation<br />
+SBWL Kurs II - Verhaltenswissenschaftlich orientiertes Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1061</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1061;LV=1;S=26W;LANG=DE"><b>MEYER M.:</b>
+Research Seminar - Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1071</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1071;LV=1;S=26W;LANG=DE"><b>DIMITROVA M.:</b>
+International Human Resource Management<br />
+SBWL Kurs III - International Business<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1089</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1089;LV=1;S=26W;LANG=DE"><b>LANGER H.:</b>
+Coaching und Beratung<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1090</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1090;LV=1;S=26W;LANG=DE"><b>LANGER H.:</b>
+Coaching und Beratung<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1091</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1091;LV=1;S=26W;LANG=DE"><b>BUBER R.:</b>
+Organizational Behavior<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1092</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1092;LV=1;S=26W;LANG=DE"><b>RASO AN.:</b>
+Kurs I - Computerunterstütztes Rechnungswesen für Schule und Praxis<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1093</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1093;LV=1;S=26W;LANG=DE"><b>RASO AN.:</b>
+Kurs II - Computerunterstütztes Rechnungswesen für Schule und Praxis<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1096</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1096;LV=1;S=26W;LANG=DE"><b>BOT A.:</b>
+Social Skills for Preventing Discrimination and Fostering Diversity<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1111</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1111;LV=1;S=26W;LANG=DE"><b>AFF J. &#183; KÖGLER G. &#183; WIKLICKY-LEITNER S.:</b>
+Wahlfach - Nachhaltiges Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1112</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1112;LV=1;S=26W;LANG=DE"><b>HEMMELMAYR V.:</b>
+Lectures for Future<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1131</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1131;LV=1;S=26W;LANG=DE"><b>KNASSMÜLLER M.:</b>
+Standards wissenschaftlichen Arbeitens und Zitierens<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1205</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1205;LV=1;S=26W;LANG=DE"><b>BAIER R.:</b>
+Data Storytelling with Excel, Power Query and Power BI<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1206</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1206;LV=1;S=26W;LANG=DE"><b>BAIER R.:</b>
+Business Automation with Power Automate & AI Builder<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1218</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1218;LV=1;S=26W;LANG=DE"><b>PALLESCHITZ R.:</b>
+Besprechungen moderieren<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1220</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1220;LV=1;S=26W;LANG=DE"><b>LANGER MAR.:</b>
+Working in Teams<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1221</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1221;LV=1;S=26W;LANG=DE"><b>BRANDSTÄTTER G.:</b>
+Kommunikation und Konfliktmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1241</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1241;LV=1;S=26W;LANG=DE"><b>ROMO PEREZ A.:</b>
+Strategic Diversity Management<br />
+SBWL Kurs II - Diversitätsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1253</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1253;LV=1;S=26W;LANG=DE"><b>SCHUH AR.:</b>
+Strategic Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1276</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1276;LV=1;S=26W;LANG=DE"><b>DUNKL B. &#183; SKALA FR.:</b>
+SBWL Kurs IV - Business Training<br />
+SBWL Kurs IV - Wirtschaftstraining & Bildungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1277</b></td>
+<td class="tdg" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1277;LV=1;S=26W;LANG=DE"><b>SEELIGER J. &#183; KUMMER H. &#183; SCHÖRKHUBER-DRYSDALE C.:</b>
+SBWL Kurs V - Praxiserkundungen zur betrieblichen Weiterbildung<br />
+SBWL Kurs V - Wirtschaftstraining & Bildungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1293</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1293;LV=1;S=26W;LANG=DE"><b>GLATTER E.:</b>
+Stressmanagement durch Achtsamkeit und Meditation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1296</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1296;LV=1;S=26W;LANG=DE"><b>KNAPPERT L. &#183; OZKES A.:</b>
+Research Seminar<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1338</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1338;LV=1;S=26W;LANG=DE"><b>POLZER T. &#183; KRAGULJ F. &#183; DJURICA D. &#183; SURANA K.:</b>
+Industry Lab B<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1344</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1344;LV=1;S=26W;LANG=DE"><b>WURM LA.:</b>
+Economic History<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1345</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1345;LV=1;S=26W;LANG=DE"><b>SCHARWÄCHTER B.:</b>
+Ethisches Performance Management<br />
+SBWL Kurs II - Personalmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1346</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1346;LV=1;S=26W;LANG=DE"><b>NEUBAUER S.:</b>
+Personalführung<br />
+SBWL Kurs III - Personalmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1356</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1356;LV=1;S=26W;LANG=DE"><b>REISS E. &#183; SCHIFFINGER M. &#183; STEINER SA.:</b>
+Masterarbeit Coaching<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1358</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1358;LV=1;S=26W;LANG=DE"><b>EGGENHOFER-REHART P.:</b>
+Organizational Behavior<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1359</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1359;LV=1;S=26W;LANG=DE"><b>KESSLER A.:</b>
+Strategisches Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1377</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1377;LV=1;S=26W;LANG=DE"><b>KIMSEY M.:</b>
+Master's Thesis Coaching<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1379</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1379;LV=1;S=26W;LANG=DE"><b>RIESS J. &#183; FRÜHWIRTH M.:</b>
+Wahlfach - Finanzmanagement und Finanzbildung<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1398</b></td>
+<td class="tdg" style="vertical-align:top"></td>
+<td class="tdg" style="vertical-align:top">ET&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1398;LV=1;S=26W;LANG=DE"><b>KORNBERGER M.:</b>
+Access to Specialization: Ethics for Management, Organizations, and Society<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1399</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1399;LV=1;S=26W;LANG=DE"><b>KORNBERGER M. &#183; RATH A.:</b>
+Specialization in Business Administration Course I - Philosophical Theories on Ethics and Morality<br />
+SBWL Kurs I - Ethics for Management, Organizations, and Society<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1401</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1401;LV=1;S=26W;LANG=DE"><b>FORTMÜLLER R. &#183; ZIHR G.:</b>
+Wahlfach - Internes Rechnungswesen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1418</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1418;LV=1;S=26W;LANG=DE"><b>GLATTER E.:</b>
+Stressmanagement durch Achtsamkeit und Meditation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1438</b></td>
+<td class="tdg" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1438;LV=1;S=26W;LANG=DE"><b>KORNBERGER M. &#183; KERRES C.:</b>
+Specialization in Business Administration Course II - Moral Management: Ethics in and of Business<br />
+SBWL Kurs II - Ethics for Management, Organizations, and Society<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1469</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1469;LV=1;S=26W;LANG=DE"><b>MÜLLER AL.:</b>
+Coaching und Beratung<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1485</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1485;LV=1;S=26W;LANG=DE"><b>VIRKAR S. &#183; DORNER V. &#183; SCHILLER AL.:</b>
+Research Lab B<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1489</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1489;LV=1;S=26W;LANG=DE"><b>KORNBERGER M.:</b>
+Ethics and Diversity<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1490</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1490;LV=1;S=26W;LANG=DE"><b>DOBUSCH LA.:</b>
+Ethik und Diversität<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1491</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1491;LV=1;S=26W;LANG=DE"><b>EGGENHOFER-REHART P.:</b>
+Ethik und Diversität<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1492</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1492;LV=1;S=26W;LANG=DE"><b>HERMANN A.:</b>
+Ethik und Diversität<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1493</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1493;LV=1;S=26W;LANG=DE"><b>MÜHLBACHER J.:</b>
+Strategisches Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1499</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1499;LV=1;S=26W;LANG=DE"><b>JAUFENTHALER P. &#183; KESSLER A. &#183; PRÜGL R.:</b>
+Masterarbeit Coaching<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1605</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1605;LV=1;S=26W;LANG=DE"><b>LANGER H. &#183; HOLZER E.:</b>
+Soziale Kompetenz im Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1637</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1637;LV=1;S=26W;LANG=DE"><b>LANGER H. &#183; VIDMAR L.:</b>
+Soziale Kompetenz im Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1638</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1638;LV=1;S=26W;LANG=DE"><b>LANGER H. &#183; SEELIGER J.:</b>
+Soziale Kompetenz im Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1639</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1639;LV=1;S=26W;LANG=DE"><b>LANGER H. &#183; ANDRE G.:</b>
+Soziale Kompetenz im Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1640</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1640;LV=1;S=26W;LANG=DE"><b>LANGER H. &#183; SCHWARZL C.:</b>
+Soziale Kompetenz im Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1641</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1641;LV=1;S=26W;LANG=DE"><b>LANGER H. &#183; ÖSTERREICHER C.:</b>
+Soziale Kompetenz im Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1650</b></td>
+<td class="tdw" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1650;LV=1;S=26W;LANG=DE"><b>SCHOTT C.:</b>
+Specialization in Business Administration Course III - Values, Valuing and Valuation in Organizations<br />
+SBWL Kurs III - Ethics for Management, Organizations, and Society<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1651</b></td>
+<td class="tdg" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1651;LV=1;S=26W;LANG=DE"><b>KIMSEY M.:</b>
+Specialization in Business Administration Course IV - Moral Leadership<br />
+SBWL Kurs IV - Ethics for Management, Organizations, and Society<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1676</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1676;LV=1;S=26W;LANG=DE"><b>BAIER R.:</b>
+Office 365 Apps insbesonders Excel und Power BI für Wirtschaftswissenschaftler/innen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1704</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1704;LV=1;S=26W;LANG=DE"><b>HOLZER E.:</b>
+Kooperativ Verhandeln<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1705</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1705;LV=1;S=26W;LANG=DE"><b>MAUTNER GE.:</b>
+Kleine Gespräche - Große Wirkung! - Small Talk für Kontakte und Karriere<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1742</b></td>
+<td class="tdg" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1742;LV=1;S=26W;LANG=DE"><b>KARPIENKO R.:</b>
+Revolutionize Digital Marketing Techniques with AI & Smart Tools: Convert Customers to Raving Fans (A)<br />
+SBWL Kurs IV - Marketing<br />
+SBWL Kurs IV - International Marketing Management<br />
+SBWL Kurs IV - Digital Marketing<br />
+SBWL Kurs V - Handel und Marketing<br />
+SBWL Kurs V - Marketing and Consumer Research<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1763</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1763;LV=1;S=26W;LANG=DE"><b>PALLESCHITZ R.:</b>
+Kooperativ Verhandeln<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1790</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1790;LV=1;S=26W;LANG=DE"><b>WILLEMS J.:</b>
+Management und digitale Transformation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1791</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1791;LV=1;S=26W;LANG=DE"><b>SCHMIDT AN. &#183; HERZOG MI.:</b>
+SBWL Kurs I - Teamworkmanagement "Organizational Behavior und Teamworkmanagement"<br />
+SBWL Kurs I (Grundkurs) - Change Management und Management Development<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1794</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1794;LV=1;S=26W;LANG=DE"><b>WILLEMS J.:</b>
+Management and Digital Transformation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1795</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1795;LV=1;S=26W;LANG=DE"><b>MÜHLBACHER J.:</b>
+Masterarbeit Coaching<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1817</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1817;LV=1;S=26W;LANG=DE"><b>DEGASPERI T.:</b>
+Standards wissenschaftlichen Arbeitens und Zitierens<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1855</b></td>
+<td class="tdw" style="vertical-align:top"></td>
+<td class="tdw" style="vertical-align:top">ET&nbsp;&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1855;LV=1;S=26W;LANG=DE"><b>PRÜGL R.:</b>
+Einstieg für Spezialisierung: Management von Familienunternehmen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1877</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1877;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; BACHNER C.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1878</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1878;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; ZELLHOFER D.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1879</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1879;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; EGGENHOFER-REHART P.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1880</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1880;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; STOCKLASSER A.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1881</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1881;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; KODYDEK G.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1882</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1882;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; DUNKEL-GRIMUS A.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1883</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1883;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; SCHMIDT-BOGNER H.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1884</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1884;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; PRANKL M.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1885</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1885;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; ERTEN C.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1886</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1886;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; GRILL AN.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1887</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1887;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; LANGER R.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1888</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1888;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; PICHLER-THEURL A.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1889</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1889;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; CZISCHEK E.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1890</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1890;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; HENEIS C.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1891</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1891;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; POCOGNONI L.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1892</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1892;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; LESK S.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1893</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1893;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MÜLLER-CAMEN M. &#183; FÖLHS-KÖNIGSLEHNER N.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1894</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1894;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MEHRWALD M.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1895</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1895;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; AMANDYKOVA A.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1896</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1896;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; BACHNER C.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1897</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1897;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; KOHLROSS-GITTENBERGER C.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1898</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1898;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; FURTMÜLLER G.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1899</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1899;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; PANY-BRAIT A.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1900</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1900;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; PESSL-TRINKO J.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1901</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1901;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; TERZIEVA B.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1902</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1902;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; REIF Y.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1903</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1903;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; SCHAUPP L.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1904</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1904;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; FURTMÜLLER G.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1905</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1905;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; LESK S.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1906</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1906;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; MILLNER R.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1907</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1907;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; KÖCHL A.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1908</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1908;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; RUDENKO R.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1919</b></td>
+<td class="tdg" style="vertical-align:top"></td>
+<td class="tdg" style="vertical-align:top">ET&nbsp;&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1919;LV=1;S=26W;LANG=DE"><b>POSCH M.:</b>
+Einstieg für Spezialisierung: Business Training<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1924</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1924;LV=1;S=26W;LANG=DE"><b>POLT R. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1925</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1925;LV=1;S=26W;LANG=DE"><b>GRÜNHAUS C. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1928</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1928;LV=1;S=26W;LANG=DE"><b>HELD L. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1929</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1929;LV=1;S=26W;LANG=DE"><b>KNOPS N. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1930</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1930;LV=1;S=26W;LANG=DE"><b>POLT R. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1931</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1931;LV=1;S=26W;LANG=DE"><b>JAUFENTHALER P. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1932</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1932;LV=1;S=26W;LANG=DE"><b>POLT R. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1933</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1933;LV=1;S=26W;LANG=DE"><b>NEUMAYR M. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1934</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1934;LV=1;S=26W;LANG=DE"><b>TUSCHER M. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1935</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1935;LV=1;S=26W;LANG=DE"><b>POLT R. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1936</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1936;LV=1;S=26W;LANG=DE"><b>SCHUHMAYER C. &#183; EGGENHOFER-REHART P. &#183; GÜNTÜRKÜN B. &#183; KUMMER S.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1937</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1937;LV=1;S=26W;LANG=DE"><b>MAIER F. &#183; EGGENHOFER-REHART P. &#183; GÜNTÜRKÜN B. &#183; KUMMER S.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1938</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1938;LV=1;S=26W;LANG=DE"><b>ZUBA R. &#183; EGGENHOFER-REHART P. &#183; GÜNTÜRKÜN B. &#183; KUMMER S.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1939</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1939;LV=1;S=26W;LANG=DE"><b>FURTMÜLLER G. &#183; EGGENHOFER-REHART P. &#183; GÜNTÜRKÜN B. &#183; KUMMER S.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1940</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1940;LV=1;S=26W;LANG=DE"><b>GÜNTÜRKÜN B. &#183; EGGENHOFER-REHART P. &#183; KUMMER S.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1942</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1942;LV=1;S=26W;LANG=DE"><b>EGGENHOFER-REHART P. &#183; GÜNTÜRKÜN B. &#183; KUMMER S.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1943</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1943;LV=1;S=26W;LANG=DE"><b>ZUBA R. &#183; EGGENHOFER-REHART P. &#183; GÜNTÜRKÜN B. &#183; KUMMER S.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1945</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1945;LV=1;S=26W;LANG=DE"><b>LÖFFLER B.:</b>
+Didaktik der Volkswirtschaftslehre<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1946</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1946;LV=1;S=26W;LANG=DE"><b>HACKL H. &#183; WURZER H.:</b>
+Kurs I - Wirtschaftsinformatik unter didaktischem Aspekt<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1947</b></td>
+<td class="tdg" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1947;LV=1;S=26W;LANG=DE"><b>MAIER F.:</b>
+Konzepte und Instrumente des Public und Nonprofit Managements<br />
+SBWL Kurs II - Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1948</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1948;LV=1;S=26W;LANG=DE"><b>HACKL H. &#183; WURZER H.:</b>
+Kurs II - Wirtschaftsinformatik unter didaktischem Aspekt<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1949</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1949;LV=1;S=26W;LANG=DE"><b>GEHART C.:</b>
+Research Proposal<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1952</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1952;LV=1;S=26W;LANG=DE"><b>OZKES A.:</b>
+Behavioral Public Administration<br />
+SBWL Kurs IV - Public und Nonprofit Management<br />
+SBWL Kurs V - Public und Nonprofit Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>1969</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=1969;LV=1;S=26W;LANG=DE"><b>KESSLER A. &#183; PRÜGL R.:</b>
+Grundlagen und Zukunftsfähigkeit von Familienunternehmen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>1994</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=1994;LV=1;S=26W;LANG=DE"><b>POSCH M. &#183; WURTH-KONCZER K.:</b>
+Methoden der Wirtschaftsdidaktik I<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2012</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2012;LV=1;S=26W;LANG=DE"><b>ZUBA R. &#183; EGGENHOFER-REHART P. &#183; GÜNTÜRKÜN B. &#183; KUMMER S.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2014</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2014;LV=1;S=26W;LANG=DE"><b>FEURSTEIN MI. &#183; EGGENHOFER-REHART P. &#183; GÜNTÜRKÜN B. &#183; KUMMER S.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2015</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2015;LV=1;S=26W;LANG=DE"><b>ZUBA R. &#183; EGGENHOFER-REHART P. &#183; GÜNTÜRKÜN B. &#183; KUMMER S.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2016</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2016;LV=1;S=26W;LANG=DE"><b>TREITL S. &#183; EGGENHOFER-REHART P. &#183; GÜNTÜRKÜN B. &#183; KUMMER S.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2017</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2017;LV=1;S=26W;LANG=DE"><b>FALLY S. &#183; EGGENHOFER-REHART P. &#183; GÜNTÜRKÜN B. &#183; KUMMER S.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2053</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2053;LV=1;S=26W;LANG=DE"><b>BACHNER C. &#183; KALSS S.:</b>
+Governance in Familienunternehmen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2057</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2057;LV=1;S=26W;LANG=DE"><b>BAIER R.:</b>
+Kooperativ Verhandeln<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2062</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2062;LV=1;S=26W;LANG=DE"><b>SEELIGER J.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2063</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2063;LV=1;S=26W;LANG=DE"><b>RUMLER-PRELOZNIK R.:</b>
+Interview Training - Do's, Don'ts und Must's<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2069</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2069;LV=1;S=26W;LANG=DE"><b>BOT A.:</b>
+The Power of Storytelling for Team Building and Cultural Understanding<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2074</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2074;LV=1;S=26W;LANG=DE"><b>EGGENHOFER-REHART P.:</b>
+Standards wissenschaftlichen Arbeitens und Zitierens<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2081</b></td>
+<td class="tdw" style="vertical-align:top">FS</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2081;LV=1;S=26W;LANG=DE"><b>NAIRZ E.:</b>
+Research Seminar - Bildungswissenschaft<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2096</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2096;LV=1;S=26W;LANG=DE"><b>EGGENHOFER-REHART P.:</b>
+Business in Global Markets II - International Human Resource Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2098</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2098;LV=1;S=26W;LANG=DE"><b>STEININGER RO.:</b>
+Didaktik der Volkswirtschaftslehre<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2104</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2104;LV=1;S=26W;LANG=DE"><b>LANGER H. &#183; VIDMAR L.:</b>
+Soziale Kompetenz im Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2105</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2105;LV=1;S=26W;LANG=DE"><b>LANGER H. &#183; ZEJNOSKI-UTKU M.:</b>
+Soziale Kompetenz im Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2107</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2107;LV=1;S=26W;LANG=DE"><b>BRANDSTÄTTER G.:</b>
+Kommunikation und Konfliktmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2139</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2139;LV=1;S=26W;LANG=DE"><b>DEGASPERI T.:</b>
+Standards wissenschaftlichen Arbeitens und Zitierens<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2140</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2140;LV=1;S=26W;LANG=DE"><b>LUDWIG P.:</b>
+Abwechslungsreich Präsentieren und Moderieren mit Hilfe von Visualisierungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2142</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2142;LV=1;S=26W;LANG=DE"><b>HACHICHO A.:</b>
+Besprechungen moderieren<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2143</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2143;LV=1;S=26W;LANG=DE"><b>HACHICHO A.:</b>
+Negotiation Skills<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2149</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2149;LV=1;S=26W;LANG=DE"><b>OZKES A.:</b>
+Digital Ecosystems I<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2192</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2192;LV=1;S=26W;LANG=DE"><b>MEYER M. &#183; PRÜGL R.:</b>
+Consulting und Organisationsanalyse<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2198</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2198;LV=1;S=26W;LANG=DE"><b>TSCHMUCK P.:</b>
+Wirtschaftspolitik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2201</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2201;LV=1;S=26W;LANG=DE"><b>LEIXNERING S.:</b>
+Standards wissenschaftlichen Arbeitens und Zitierens<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2208</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2208;LV=1;S=26W;LANG=DE"><b>MAUTNER GE.:</b>
+The Power of Words! - Technik, Tricks und Training des Rhetorischen Auftritts<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2249</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2249;LV=1;S=26W;LANG=DE"><b>WILLEMS J. &#183; KANITZ R.:</b>
+Research Seminar - Interdisciplinary perspectives on Organizational Change, Public Management and Governance<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2284</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2284;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; LESK S. &#183; DUNKEL-GRIMUS A.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2285</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2285;LV=1;S=26W;LANG=DE"><b>MAYRHOFER W. &#183; VÖGL-DUSCHEK K.:</b>
+Personal, Führung, Organisation<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2310</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2310;LV=1;S=26W;LANG=DE"><b>WÖCKL J. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2311</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2311;LV=1;S=26W;LANG=DE"><b>TREITL S. &#183; MAIER F. &#183; GÜNTÜRKÜN B. &#183; REINER G.:</b>
+Funktionsübergreifende Betriebswirtschaftslehre - Prozesse und Entscheidungen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2328</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2328;LV=1;S=26W;LANG=DE"><b>GLATTER E.:</b>
+Stressmanagement by Mindfulness and Meditation<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2337</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2337;LV=1;S=26W;LANG=DE"><b>RESCH A.:</b>
+Wirtschaftsgeschichte<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2343</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2343;LV=1;S=26W;LANG=DE"><b>DOBROVITS I.:</b>
+Rechnungswesen für Lehre und betriebliche Praxis<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2344</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2344;LV=1;S=26W;LANG=DE"><b>DOBROVITS I.:</b>
+Rechnungswesen für Lehre und betriebliche Praxis<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2345</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2345;LV=1;S=26W;LANG=DE"><b>POSCH M.:</b>
+Rechnungswesen für Lehre und betriebliche Praxis<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2346</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2346;LV=1;S=26W;LANG=DE"><b>GEISSLER G. &#183; SKALA FR.:</b>
+Betriebswirtschaftslehre aus wirtschaftspädagogischer Perspektive<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2347</b></td>
+<td class="tdw" style="vertical-align:top"></td>
+<td class="tdw" style="vertical-align:top">LVP&nbsp;&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2347;LV=1;S=26W;LANG=DE"><b>FUHRMANN B.:</b>
+Grundlagen der Wirtschaftsdidaktik<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2349</b></td>
+<td class="tdg" style="vertical-align:top">PI&nbsp;</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2349;LV=1;S=26W;LANG=DE"><b>AMBROSCH C. &#183; BESAU D. &#183; LASSNIG P. &#183; SCHÖRKHUBER-DRYSDALE C.:</b>
+SBWL Kurs II - Business Training<br />
+SBWL Kurs II - Wirtschaftstraining & Bildungsmanagement<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2411</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2411;LV=1;S=26W;LANG=DE"><b>PRÜGL R. &#183; KALSS S.:</b>
+Nachfolge von Familienunternehmen<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2412</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2412;LV=1;S=26W;LANG=DE"><b>PRÜGL R. &#183; KESSLER A.:</b>
+Arbeiten in und mit Familienunternehmen<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2413</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2413;LV=1;S=26W;LANG=DE"><b>AMANDYKOVA A.:</b>
+Standards wissenschaftlichen Arbeitens und Zitierens<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2417</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2417;LV=1;S=26W;LANG=DE"><b>MÜLLER AL.:</b>
+Coaching und Beratung<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2418</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2418;LV=1;S=26W;LANG=DE"><b>SCHWARZL C.:</b>
+Coaching und Beratung<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2419</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2419;LV=1;S=26W;LANG=DE"><b>MÜLLAUER-HAGER B.:</b>
+Kooperativ Verhandeln<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2420</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2420;LV=1;S=26W;LANG=DE"><b>PACHLINGER I. &#183; BRAND M.:</b>
+Besprechungen moderieren<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2421</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2421;LV=1;S=26W;LANG=DE"><b>DOBROVITS I.:</b>
+Überzeugend argumentieren und effektiv präsentieren<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2422</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2422;LV=1;S=26W;LANG=DE"><b>LUDWIG P.:</b>
+Arbeiten in Teams<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2429</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2429;LV=1;S=26W;LANG=DE"><b>GEHART C.:</b>
+Kompetenzen für den Wandel: Selbstwirksamkeit und Resilienz im Fokus<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2435</b></td>
+<td class="tdw" style="vertical-align:top">VUE</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2435;LV=1;S=26W;LANG=DE"><b>LANGER H. &#183; PAYR-PRASCHAK S.:</b>
+Soziale Kompetenz im Management<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2436</b></td>
+<td class="tdg" style="vertical-align:top">VUE</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2436;LV=1;S=26W;LANG=DE"><b>LANGER H. &#183; PAYR-PRASCHAK S.:</b>
+Soziale Kompetenz im Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2454</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2454;LV=1;S=26W;LANG=DE"><b>KARPIENKO R.:</b>
+Revolutionize Digital Marketing Techniques with AI & Smart Tools: Convert Customers to Raving Fans (B)<br />
+SBWL Kurs IV - Marketing<br />
+SBWL Kurs IV - International Marketing Management<br />
+SBWL Kurs IV - Digital Marketing<br />
+SBWL Kurs V - Handel und Marketing<br />
+SBWL Kurs V - Marketing and Consumer Research<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2455</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2455;LV=1;S=26W;LANG=DE"><b>MÜHLBACHER J.:</b>
+Einführung in das Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2459</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2459;LV=1;S=26W;LANG=DE"><b>COPNALL A.:</b>
+Presenting in English: Getting your Point across with Confidence<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2460</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2460;LV=1;S=26W;LANG=DE"><b>REYNARD N.:</b>
+Presenting in English: Getting your Point across with Confidence<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2461</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2461;LV=1;S=26W;LANG=DE"><b>REYNARD N.:</b>
+Presenting in English: Getting your Point across with Confidence<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2462</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2462;LV=1;S=26W;LANG=DE"><b>UBELHOER K.:</b>
+Presenting in English: Getting your Point across with Confidence<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2468</b></td>
+<td class="tdw" style="vertical-align:top">PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2468;LV=1;S=26W;LANG=DE"><b>VAN AAKEN D.:</b>
+Corporate Social Responsibility und Business Ethics<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2471</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2471;LV=1;S=26W;LANG=DE"><b>MÜLLER-CAMEN M.:</b>
+Personal Management / Doctoral Thesis<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2504</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2504;LV=1;S=26W;LANG=DE"><b>MÜLLER-CAMEN M. &#183; MICHELITSCH-RIEDL G. &#183; CZERNY S.:</b>
+Personalführung und Meditation<br />
+SBWL Kurs III - Personalmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2527</b></td>
+<td class="tdg" style="vertical-align:top">FS</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2527;LV=1;S=26W;LANG=DE"><b>KNAPPERT L.:</b>
+Research Seminar - Gender and Diversity Management<br />
+</a></td></tr>
+<tr><td class="tdw" style="vertical-align:top"><b>2528</b></td>
+<td class="tdw" style="vertical-align:top">&nbsp;PI</td>
+<td class="tdw" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdw"><a href="/cgi-bin/vvz.pl?C=L;I=2528;LV=1;S=26W;LANG=DE"><b>KNAPPERT L.:</b>
+Einführung in das Diversitätsmanagement<br />
+SBWL Kurs I (Grundkurs) - Diversitätsmanagement<br />
+</a></td></tr>
+<tr><td class="tdg" style="vertical-align:top"><b>2563</b></td>
+<td class="tdg" style="vertical-align:top">PI</td>
+<td class="tdg" style="vertical-align:top">&nbsp;&nbsp;</td>
+<td class="tdg"><a href="/cgi-bin/vvz.pl?C=L;I=2563;LV=1;S=26W;LANG=DE"><b>DOBROVITS I.:</b>
+Vom Beleg bis zur UVA: Accounting Skills für den Berufseinstieg<br />
+</a></td></tr>
+</table>
+
+<!--
+  <h1>Suche im VVZ</h1>
+  <ul class="pfeilblaulink">
+    <li class="pfeilblaulink"><a href="#">1. Liste</a></li>
+  </ul>
+  <p class="fuenfpixel">
+  <ul class="pfeilblaulink">
+    <li class="pfeilblaulink"><a href="#">2. Liste (immer nur ein Element pro Liste!)</a></li>
+  </ul>
+  <p class="fuenfpixel">
+
+  <h2>&Uuml;berschrift 2</h2>
+  <font class="text">
+  text kommt immer in class="text"
+  </font>
+  <font class="text_hervorhebung">
+  Das ist eine Hervorhebung im Text.
+  </font>
+  <font class="text">
+  text, text, text
+  </font>
+
+  <p class="zwanzigpixel"></p>
+
+  <img src="http://html.wu.ac.at/bilder/Strangepork_s.jpg" border="0" alt="foto">
+-->
+  <hr class="impressum" /><font class="pfad">&#169; Wirtschaftsuniversit&#228;t Wien &#124; <a href="mailto:vvz@wu.ac.at">Kontakt</a></font>
+
+  </div>
+
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,1519 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "">
+
+<html lang="de">
+<head>
+<title>Elektronisches Vorlesungsverzeichnis</title>
+
+<META name="author" content="bykroencke" />
+<META name="publisher" content="bykroencke" />
+<META name="copyright" content="bykroencky" />
+<META name="description" content="wuwien" />
+<META name="keywords" content="wuwien" />
+<META http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<link rel="stylesheet" href="/css/layout.css" type="text/css" />
+
+<script LANGUAGE="JavaScript" src="/js/rollover.js" type="text/javascript">
+</script>
+
+<script language="javascript" type ="text/javascript">
+  function setnewtext(o,t) {
+    var obj=document.getElementById(o);
+    if (obj) {
+      obj.innerHTML=t;
+    }
+  }
+</script>
+
+<style type="text/css">
+<!--
+.tab  { border:1px solid black;margin:0px }
+.thd  { font-weight:bold;background-color:#283579;color:white;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.thdb { font-weight:bold;background-color:#283579;color:white;border-bottom:1px solid black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.tdg  { background-color:#E0E0E0;color:black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.tdw  { background-color:#FFFFFF;color:black;font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+.grey { color:#E0E0E0;background-color:transparent }
+.text { font-family:Arial,Helvetica,sans-serif;font-size:10pt }
+a     { background-color:transparent;text-decoration:none }
+
+-->
+</style>
+
+</head>
+<body background="" style="background-repeat:no-repeat" >
+
+  <div id="header"><a href="http://www.wu.ac.at/"><img src="/img/header2022-05.png" width="730" height="140" alt="wu-wien" border="0" />
+  <!-- a href="http://www.wu.ac.at/"><img align="right" src="/img/Akkreditierungslogos-2021-02.png" width="401" height="65" alt="wu-wien" border="0" / --></a></div>
+  <div id="hauptnavcontainer">
+                <div id="hauptnavigation" style="width:470px">
+                <!-- <a
+href="http://www.wu.ac.at/" onMouseOver="hauptnav1.src='/img/nav_home2.gif';"
+onMouseOut="hauptnav1.src='/img/nav_home1.gif';"><img
+name="hauptnav1" src="/img/nav_home1.gif" border="0" width="69" height="20" alt="Home WU" /></a><a
+href="http://www.wu.ac.at/portal/" onMouseOver="hauptnav2.src='/img/nav_wu2.gif';"
+onMouseOut="hauptnav2.src='/img/nav_wu1w.gif';"><img
+name="hauptnav2" src="/img/nav_wu1w.gif" border="0" width="50" height="20" alt="WU" /></a><a
+href="http://www.wu.ac.at/lehre/" onMouseOver="hauptnav3.src='/img/nav_lehre2.gif';"
+onMouseOut="hauptnav3.src='/img/nav_lehre1.gif';"><img
+name="hauptnav3" src="/img/nav_lehre1.gif" border="0" width="68" height="19" alt="Lehre" /></a><a
+href="http://www.wu.ac.at/forschung/" onMouseOver="hauptnav4.src='/img/nav_forschung2.gif';"
+onMouseOut="hauptnav4.src='/img/nav_forschung1.gif';"><img
+name="hauptnav4" src="/img/nav_forschung1.gif" border="0" width="98" height="19" alt="Forschung" /></a><a
+href="http://www.wu.ac.at/service/" onMouseOver="hauptnav5.src='/img/nav_informationfuer2.gif';"
+onMouseOut="hauptnav5.src='/img/nav_informationfuer1.gif';"><img
+name="hauptnav5" src="/img/nav_informationfuer1.gif" border="0" width="140" height="20" alt="Information für..." /></a>
+                --> </div>
+               
+
+
+  		<div id="icons"><span class="loginzeile"></span><a href="/cgi-bin/vvz.pl?W=2461368;LV=1;C=R;S=26W;N=5364;LANG=EN"><img src="/img/lang_en.gif" title="English" alt="English" border="0" /></a><a
+href="/cgi-bin/vvz.pl?C=R&N=5364&S=26W&LANG=DE;PR=1" onMouseOver="icon4.src='/img/icon4_blau.gif';setnewtext('cdiv','Seite drucken');"
+onMouseOut="icon4.src='/img/icon4.gif';setnewtext('cdiv','');" target="_new"><img
+name="icon4" src="/img/icon4.gif" border="0" width="23" height="13" alt="Seite drucken" /></a></div>
+  		</div>
+  		<br clear="all" />
+
+  
+        <div id="contentcontainer">
+
+
+<div id="menu">
+
+<form class="form" action="/cgi-bin/vvz.pl" method="get">
+<select name="S" size="0" class="quicklink" onchange="form.submit()">
+<option value="">Semester wechseln&nbsp;&nbsp;</option>
+<option value="26W" selected="selected">WiSe 2026/27</option>
+<option value="26S">SoSe 2026</option>
+<option value="25W">WiSe 2025/26</option>
+<option value="25S">SoSe 2025</option>
+<option value="24W">WiSe 2024/25</option>
+<option value="24S">SoSe 2024</option>
+<option value="23W">WiSe 2023/24</option>
+<option value="23S">SoSe 2023</option>
+<option value="22W">WiSe 2022/23</option>
+<option value="22S">SoSe 2022</option>
+<option value="21W">WiSe 2021/22</option>
+<option value="21S">SoSe 2021</option>
+<option value="20W">WiSe 2020/21</option>
+<option value="20S">SoSe 2020</option>
+<option value="19W">WiSe 2019/20</option>
+<option value="19S">SoSe 2019</option>
+<option value="18W">WiSe 2018/19</option>
+<option value="18S">SoSe 2018</option>
+<option value="17W">WiSe 2017/18</option>
+<option value="17S">SoSe 2017</option>
+<option value="16W">WiSe 2016/17</option>
+<option value="16S">SoSe 2016</option>
+<option value="15W">WiSe 2015/16</option>
+<option value="15S">SoSe 2015</option>
+<option value="14W">WiSe 2014/15</option>
+<option value="14S">SoSe 2014</option>
+<option value="13W">WiSe 2013/14</option>
+<option value="13S">SoSe 2013</option>
+<option value="12W">WiSe 2012/13</option>
+<option value="12S">SoSe 2012</option>
+<option value="11W">WiSe 2011/12</option>
+<option value="11S">SoSe 2011</option>
+<option value="10W">WiSe 2010/11</option>
+<option value="10S">SoSe 2010</option>
+<option value="09W">WiSe 2009/10</option>
+<option value="09S">SoSe 2009</option>
+<option value="08W">WiSe 2008/09</option>
+<option value="08S">SoSe 2008</option>
+<option value="07W">WiSe 2007/08</option>
+<option value="07S">SoSe 2007</option>
+<option value="06W">WiSe 2006/07</option>
+<option value="06S">SoSe 2006</option>
+<option value="05W">WiSe 2005/06</option>
+<option value="05S">SoSe 2005</option>
+<option value="04W">WiSe 2004/05</option>
+<option value="04S">SoSe 2004</option>
+
+</select>
+<input type="hidden" name="LANG" value="DE" />
+<input type="hidden" name="U" value="H" />
+</form>
+  <ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94016;S=26W;LANG=DE;U=H">Studienvorbereitende Lehrveranstaltungen</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94074;S=26W;LANG=DE;U=H">Bachelorstudien</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94042;S=26W;LANG=DE;U=H">Masterstudien</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94013;S=26W;LANG=DE;U=H">Doktoratsstudium/PhD</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94054;S=26W;LANG=DE;U=H">Intern. Programme / Courses in English</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;LV=2;L2=94057;S=26W;LANG=DE;U=H">Studienbeschleunigungs-<br />programm</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=M;LV=3;L2=S;L3=S;S=26W;LANG=DE;U=H">Service</a></li>
+</ul><p class="nav"></p>
+<ul class="haupt">
+<li class="haupt"><a href="/cgi-bin/vvz.pl?C=O;S=26W;LANG=DE;U=H">eVVZ Start</a></li>
+</ul><p class="nav"></p>
+</div>
+
+
+
+
+
+
+
+
+
+<div id="content">
+
+  <div id="content_durchgehend">
+
+<span class="pfad">Pfad: <a href="/cgi-bin/vvz.pl?S=26W;LANG=DE;U=H">VVZ WiSe 2026/27</a>
+<p class="pfad"><a href="http://bach.wu.ac.at/d/mvvz/semester/26W/">Mobilversion</a></p>
+</span>
+<p class="fuenfpixel">&nbsp;</p>
+<span style="font-family:Arial,Helvetica,sans-serif;font-size:10pt"><b>TC.0.03 WIENER STÄDTISCHE</b> (Hörsaal, 180 Plätze)<br />
+TC, EG01<br />
+(<a href="http://campus.wu.ac.at/?q=TC.0.03" target="_new">Lageplan</a>)
+</span><hr size="1" noshade="noshade" />
+<form method="get" action="/cgi-bin/vvz.pl" style="margin-top:0px">
+<input type="hidden" name="C" value="R" />
+<select name="N">
+<option value="12328">AD.0.006 CM Deskshare</option>
+<option value="6306">AD.0.024</option>
+<option value="6521">AD.0.025</option>
+<option value="6370">AD.0.089 Sitzungssaal 3</option>
+<option value="6508">AD.0.090 Sitzungssaal 6</option>
+<option value="6548">AD.0.091 Sitzungssaal 4</option>
+<option value="6282">AD.0.095 Sitzungssaal 5</option>
+<option value="6570">AD.0.110 Catering</option>
+<option value="5377">AD.0.114 Sitzungssaal 1</option>
+<option value="5386">AD.0.122 Sitzungssaal 2</option>
+<option value="10394">AD.1.004</option>
+<option value="10350">AD.1.005</option>
+<option value="10384">AD.1.150</option>
+<option value="6365">AD.1.154</option>
+<option value="6493">AD.2.004</option>
+<option value="6417">AD.2.092</option>
+<option value="6399">AD.2.096</option>
+<option value="6347">AD.2.162</option>
+<option value="6437">AD.2.166</option>
+<option value="12096">AR.0.15</option>
+<option value="12097">AR.0.16</option>
+<option value="12100">AR.0.19</option>
+<option value="12101">AR.0.20</option>
+<option value="12124">AR.1.21</option>
+<option value="12158">AR.2.21</option>
+<option value="12196">AR.3.28</option>
+<option value="12226">AR.4.29</option>
+<option value="12237">AR.5.10</option>
+<option value="12264">AR.6.09</option>
+<option value="6440">D1.1.002</option>
+<option value="6425">D1.1.006</option>
+<option value="6265">D1.1.010</option>
+<option value="6333">D1.1.014</option>
+<option value="6494">D1.1.018</option>
+<option value="6315">D1.1.028</option>
+<option value="6388">D1.1.032</option>
+<option value="6366">D1.1.036</option>
+<option value="6446">D1.1.050 Faculty Lounge</option>
+<option value="6299">D1.1.074</option>
+<option value="6324">D1.1.078</option>
+<option value="11546">D1.2.006</option>
+<option value="6519">D1.2.088</option>
+<option value="6426">D1.3.088</option>
+<option value="6472">D1.3.092</option>
+<option value="6433">D1.3.096</option>
+<option value="6538">D1.4.088</option>
+<option value="6290">D1.4.092</option>
+<option value="6510">D1.4.100</option>
+<option value="6387">D1.5.088</option>
+<option value="6361">D1.5.098</option>
+<option value="10777">D2.-1.015</option>
+<option value="6285">D2.-1.017</option>
+<option value="5371">D2.-1.019 Workstation-Raum</option>
+<option value="10799">D2.0.005</option>
+<option value="6528">D2.0.017</option>
+<option value="6415">D2.0.019</option>
+<option value="6372">D2.0.020</option>
+<option value="6363">D2.0.022</option>
+<option value="5388">D2.0.025 Workstation-Raum</option>
+<option value="5337">D2.0.030</option>
+<option value="5385">D2.0.031 Workstation-Raum</option>
+<option value="5361">D2.0.038</option>
+<option value="5381">D2.0.039 Workstation-Raum</option>
+<option value="5392">D2.0.041</option>
+<option value="6524">D2.0.043</option>
+<option value="6464">D2.0.163 Int'l Student Lounge</option>
+<option value="10823">D2.0.164 FLEX Audio</option>
+<option value="10822">D2.0.172 FLEX Lab</option>
+<option value="12292">D2.0.173 FLEX Video</option>
+<option value="6336">D2.0.190</option>
+<option value="6407">D2.0.191</option>
+<option value="6490">D2.0.316</option>
+<option value="6302">D2.0.318</option>
+<option value="5358">D2.0.326</option>
+<option value="6409">D2.0.330</option>
+<option value="5373">D2.0.334 Teacher Training Lab</option>
+<option value="6556">D2.0.342 Teacher Training</option>
+<option value="5367">D2.0.342 Teacher Training Raum</option>
+<option value="10838">D2.0.356</option>
+<option value="5338">D2.0.374</option>
+<option value="5380">D2.0.382</option>
+<option value="6544">D2.0.384</option>
+<option value="5382">D2.0.392</option>
+<option value="6465">D2.0.404</option>
+<option value="6304">D2.0.475</option>
+<option value="6323">D2.1.052</option>
+<option value="6534">D2.1.062</option>
+<option value="6491">D2.1.103</option>
+<option value="6401">D2.1.245</option>
+<option value="6543">D2.1.338</option>
+<option value="6337">D2.1.356</option>
+<option value="11008">D2.1.398</option>
+<option value="6303">D2.1.399</option>
+<option value="6326">D2.1.475</option>
+<option value="6283">D2.1.491</option>
+<option value="6297">D2.1.643</option>
+<option value="6284">D2.2.094</option>
+<option value="6308">D2.2.103</option>
+<option value="6352">D2.2.202</option>
+<option value="6552">D2.2.228</option>
+<option value="6362">D2.2.245</option>
+<option value="6526">D2.2.399</option>
+<option value="6422">D2.2.487</option>
+<option value="6353">D2.2.491</option>
+<option value="6345">D2.2.536</option>
+<option value="6535">D2.2.643</option>
+<option value="6486">D2.3.103</option>
+<option value="6342">D2.3.245</option>
+<option value="6318">D2.3.399</option>
+<option value="11331">D2.3.404</option>
+<option value="5399">D3.0.166</option>
+<option value="5395">D3.0.168</option>
+<option value="5407">D3.0.170</option>
+<option value="5398">D3.0.172</option>
+<option value="5393">D3.0.174</option>
+<option value="6382">D3.0.202</option>
+<option value="6511">D3.0.213</option>
+<option value="6468">D3.0.214</option>
+<option value="5375">D3.0.218</option>
+<option value="6320">D3.0.221 (30)</option>
+<option value="5379">D3.0.222</option>
+<option value="6557">D3.0.225</option>
+<option value="6287">D3.0.225</option>
+<option value="5356">D3.0.229</option>
+<option value="5352">D3.0.233</option>
+<option value="6558">D3.0.233</option>
+<option value="6355">D3.0.235</option>
+<option value="6312">D3.0.237</option>
+<option value="6536">D3.0.239</option>
+<option value="6386">D3.0.241</option>
+<option value="6450">D3.0.243</option>
+<option value="6513">D3.0.245</option>
+<option value="6377">D3.0.246</option>
+<option value="6523">D3.0.247</option>
+<option value="6358">D3.0.259</option>
+<option value="6410">D3.1.202</option>
+<option value="6350">D3.1.203</option>
+<option value="6293">D3.1.204</option>
+<option value="6346">D3.1.205</option>
+<option value="6394">D3.1.206</option>
+<option value="6498">D3.1.208</option>
+<option value="6357">D3.1.209</option>
+<option value="6360">D3.1.235</option>
+<option value="10433">D3.1.258 Streaming</option>
+<option value="6432">D3.1.274</option>
+<option value="6470">D3.1.281</option>
+<option value="6343">D3.2.243</option>
+<option value="6454">D3.2.283</option>
+<option value="6458">D3.2.293</option>
+<option value="6474">D3.2.336</option>
+<option value="6295">D3.2.361</option>
+<option value="6398">D3.3.235</option>
+<option value="6325">D3.3.274</option>
+<option value="6467">D3.3.281</option>
+<option value="10680">D3.3.283 Streaming Studio</option>
+<option value="6529">D3.3.341</option>
+<option value="6500">D3.3.433</option>
+<option value="6503">D3.4.238</option>
+<option value="6348">D3.4.428</option>
+<option value="5362">D4.0.019</option>
+<option value="6286">D4.0.022</option>
+<option value="6559">D4.0.022 (Gruppen-Setting)</option>
+<option value="6501">D4.0.030</option>
+<option value="5401">D4.0.032</option>
+<option value="5396">D4.0.034</option>
+<option value="5394">D4.0.036</option>
+<option value="5406">D4.0.038</option>
+<option value="5340">D4.0.039</option>
+<option value="5408">D4.0.047</option>
+<option value="6322">D4.0.049</option>
+<option value="11761">D4.0.1001 Freifläche Expo</option>
+<option value="6300">D4.0.110</option>
+<option value="5389">D4.0.114</option>
+<option value="6420">D4.0.118</option>
+<option value="5402">D4.0.119</option>
+<option value="5391">D4.0.120</option>
+<option value="5397">D4.0.124</option>
+<option value="5372">D4.0.127</option>
+<option value="5341">D4.0.133</option>
+<option value="5360">D4.0.136</option>
+<option value="5403">D4.0.139</option>
+<option value="5387">D4.0.144</option>
+<option value="12050">D4.0.149</option>
+<option value="5404">D4.0.228</option>
+<option value="5400">D4.0.230</option>
+<option value="5405">D4.0.232</option>
+<option value="11769">D4.0.250 OeNB Auditorium</option>
+<option value="6461">D4.1.001</option>
+<option value="12372">D4.1.078-A</option>
+<option value="12373">D4.1.078-B</option>
+<option value="12374">D4.1.078-C</option>
+<option value="12375">D4.1.078-D</option>
+<option value="9864">D4.1.106 Eltern-Kind-Büro</option>
+<option value="6292">D4.1.141</option>
+<option value="9839">D4.1.200 (Analog-Raum)</option>
+<option value="6391">D4.2.008</option>
+<option value="6376">D4.2.013</option>
+<option value="12380">D4.2.072-A</option>
+<option value="12381">D4.2.072-B</option>
+<option value="12382">D4.2.072-C</option>
+<option value="12383">D4.2.072-D</option>
+<option value="12376">D4.2.132-A</option>
+<option value="12377">D4.2.132-B</option>
+<option value="12378">D4.2.132-C</option>
+<option value="12379">D4.2.132-D</option>
+<option value="6480">D4.2.141</option>
+<option value="6435">D4.2.210</option>
+<option value="6545">D4.2.213</option>
+<option value="6268">D4.3.013</option>
+<option value="6436">D4.3.106</option>
+<option value="6296">D4.3.141</option>
+<option value="6278">D4.3.210</option>
+<option value="6452">D4.3.213</option>
+<option value="6340">D4.4.008</option>
+<option value="6547">D4.4.013</option>
+<option value="6397">D4.4.141</option>
+<option value="6351">D4.4.210</option>
+<option value="6477">D4.4.213</option>
+<option value="11772">D5.0.001</option>
+<option value="11773">D5.0.002</option>
+<option value="11993">D5.0.1001 Freifläche Gang</option>
+<option value="11774">D5.1.001</option>
+<option value="11775">D5.1.002</option>
+<option value="11776">D5.1.003</option>
+<option value="11777">D5.1.004</option>
+<option value="11990">D5.1.011</option>
+<option value="11778">D5.1.015</option>
+<option value="11950">D5.2.019</option>
+<option value="11801">D5.3.019</option>
+<option value="11800">D5.3.033</option>
+<option value="11843">D5.4.019</option>
+<option value="11842">D5.4.033</option>
+<option value="11862">D5.4.079</option>
+<option value="11883">D5.5.019</option>
+<option value="11865">D5.5.029</option>
+<option value="11916">D5.6.019</option>
+<option value="6281">EA.0.024 Foyer</option>
+<option value="6389">EA.1.028</option>
+<option value="9720">EA.2.032</option>
+<option value="6416">EA.2.034</option>
+<option value="6453">EA.3.060</option>
+<option value="6540">EA.3.062</option>
+<option value="6531">EA.4.016</option>
+<option value="6475">EA.4.018</option>
+<option value="6517">EA.4.020</option>
+<option value="6541">EA.4.022</option>
+<option value="6369">EA.4.062</option>
+<option value="5354">EA.5.030</option>
+<option value="6560">EA.5.032</option>
+<option value="5347">EA.5.034</option>
+<option value="5359">EA.5.040</option>
+<option value="5342">EA.5.044</option>
+<option value="12043">EA.6.020 WU Sky Lounge</option>
+<option value="5336">EA.6.026</option>
+<option value="9774">EA.6.028 Spiegelsaal</option>
+<option value="5357">EA.6.032</option>
+<option value="5344">LC.-1.021 Übungsraum (P&S)</option>
+<option value="5374">LC.-1.022 (P&S)</option>
+<option value="5370">LC.-1.038 (P&S)</option>
+<option value="6479">LC.-1.076</option>
+<option value="6542">LC.-1.082</option>
+<option value="6482">LC.-1.086</option>
+<option value="6429">LC.-1.088</option>
+<option value="6367">LC.-1.090</option>
+<option value="6396">LC.0.000 Forum</option>
+<option value="12331">LC.0.000A Breakfast Club</option>
+<option value="9285">LC.0.004 Galerie</option>
+<option value="11763">LC.0.056 Infodesk</option>
+<option value="5348">LC.0.100 Festsaal 1</option>
+<option value="11752">LC.0.1003 Freifläche P3</option>
+<option value="11762">LC.0.1004 Freifläche Bühne</option>
+<option value="5409">LC.0.200 Festsaal 2</option>
+<option value="6356">LC.2.004</option>
+<option value="6462">LC.2.016</option>
+<option value="6499">LC.2.020</option>
+<option value="6441">LC.2.024</option>
+<option value="6419">LC.2.026</option>
+<option value="6406">LC.2.054 Kurslabor</option>
+<option value="6423">LC.2.064 (P&S)</option>
+<option value="6317">LC.2.076 Kurslabor</option>
+<option value="6506">LC.2.159 Tandemraum</option>
+<option value="6373">LC.2.165 Tandemraum</option>
+<option value="6411">LC.2.167 Tandemraum</option>
+<option value="6439">LC.2.169 Tandemraum</option>
+<option value="6469">LC.2.170 Tandemraum</option>
+<option value="6488">LC.2.222</option>
+<option value="6271">LC.2.224</option>
+<option value="6427">LC.2.226</option>
+<option value="6269">LC.2.228</option>
+<option value="6442">LC.2.232</option>
+<option value="6569">LC.2.265 Catering</option>
+<option value="6505">LC.2.400 Clubraum</option>
+<option value="12326">LC.2.402 Stand SSC</option>
+<option value="6385">LC.3.002</option>
+<option value="6497">LC.3.004</option>
+<option value="6445">LC.3.016</option>
+<option value="6525">LC.3.020</option>
+<option value="6451">LC.3.021</option>
+<option value="6277">LC.3.022</option>
+<option value="6514">LC.3.024</option>
+<option value="6412">LC.3.025</option>
+<option value="6381">LC.3.026</option>
+<option value="6288">LC.3.086</option>
+<option value="9446">LC.3.094 Ideenschmiede</option>
+<option value="9447">LC.3.096</option>
+<option value="6484">LC.3.098</option>
+<option value="12336">LC.3.212 Arbeitskabine</option>
+<option value="6335">LC.3.224</option>
+<option value="6270">LC.3.232</option>
+<option value="6485">LC.3.348</option>
+<option value="6424">LC.3.352</option>
+<option value="6339">LC.4.002</option>
+<option value="6509">LC.4.004</option>
+<option value="6512">LC.4.014</option>
+<option value="6466">LC.4.016</option>
+<option value="6402">LC.4.018</option>
+<option value="6471">LC.4.020</option>
+<option value="6532">LC.4.022</option>
+<option value="6431">LC.4.024</option>
+<option value="6404">LC.4.026 VIP</option>
+<option value="6311">LC.4.099</option>
+<option value="6516">LC.4.224</option>
+<option value="6455">LC.4.226</option>
+<option value="6379">LC.4.233</option>
+<option value="6502">LC.4.235</option>
+<option value="6546">LC.4.237</option>
+<option value="6530">LC.4.358</option>
+<option value="6298">LC.5.004</option>
+<option value="6368">LC.5.008</option>
+<option value="6332">LC.5.016</option>
+<option value="6403">LC.5.018</option>
+<option value="6489">LC.5.020</option>
+<option value="6279">LC.5.024</option>
+<option value="6272">LC.5.026</option>
+<option value="6400">LC.5.028</option>
+<option value="6329">LC.5.030</option>
+<option value="6275">LC.5.094</option>
+<option value="6438">LC.5.100</option>
+<option value="6390">LC.5.160</option>
+<option value="6495">LC.5.162</option>
+<option value="6418">LC.5.164</option>
+<option value="6537">LC.5.166</option>
+<option value="6321">LC.5.168</option>
+<option value="6515">LC.5.170</option>
+<option value="6496">LC.5.173</option>
+<option value="9618">LC.5.293</option>
+<option value="6463">LC.5.310</option>
+<option value="6289">LC.5.354</option>
+<option value="6374">LC.5.358</option>
+<option value="6447">LC.6.002</option>
+<option value="6383">LC.6.004</option>
+<option value="6313">LC.6.006</option>
+<option value="6319">LC.6.008</option>
+<option value="6273">LC.6.010</option>
+<option value="6520">LC.6.162 RBI Projektraum</option>
+<option value="6280">LC.6.164</option>
+<option value="6375">LC.6.166</option>
+<option value="6307">LC.6.168</option>
+<option value="6507">LC.6.170</option>
+<option value="6414">LC.6.173</option>
+<option value="6331">LC.6.203</option>
+<option value="6504">SC.1.703</option>
+<option value="12386">SC.1.715-A</option>
+<option value="12387">SC.1.715-B</option>
+<option value="12388">SC.1.715-C</option>
+<option value="12389">SC.1.715-D</option>
+<option value="6603">SC.2.733 Sporthalle</option>
+<option value="5384">TC.-1.61 (P&S)</option>
+<option value="6539">TC.0.001 Stand A</option>
+<option value="6563">TC.0.002 Stand B</option>
+<option value="6564">TC.0.003 Stand C</option>
+<option value="6565">TC.0.004 Stand D</option>
+<option value="6566">TC.0.005 Stand E</option>
+<option value="6567">TC.0.006 Stand F</option>
+<option value="6568">TC.0.007 Stand G</option>
+<option value="5349">TC.0.01</option>
+<option value="5335">TC.0.02</option>
+<option value="5364" selected="selected">TC.0.03 WIENER STÄDTISCHE</option>
+<option value="5365">TC.0.04</option>
+<option value="5351">TC.0.10 Audimax</option>
+<option value="11992">TC.0.58 TC Hall</option>
+<option value="5378">TC.1.01</option>
+<option value="5376">TC.1.02</option>
+<option value="11513">TC.1.04</option>
+<option value="11764">TC.1.1001 Mensa Dach</option>
+<option value="5350">TC.2.01</option>
+<option value="5355">TC.2.02</option>
+<option value="5346">TC.2.03</option>
+<option value="5345">TC.3.01</option>
+<option value="5369">TC.3.02 (P&S)</option>
+<option value="5343">TC.3.03</option>
+<option value="5366">TC.3.05</option>
+<option value="5339">TC.3.06</option>
+<option value="6481">TC.3.07</option>
+<option value="5383">TC.3.08</option>
+<option value="6330">TC.3.09</option>
+<option value="6276">TC.3.10</option>
+<option value="6473">TC.3.11</option>
+<option value="6492">TC.3.12</option>
+<option value="6291">TC.3.14</option>
+<option value="6421">TC.3.16</option>
+<option value="6359">TC.3.18</option>
+<option value="11598">TC.3.20</option>
+<option value="5368">TC.3.21</option>
+<option value="6449">TC.3.22 ÖH Bücherbörse</option>
+<option value="6267">TC.4.01</option>
+<option value="6533">TC.4.02</option>
+<option value="6371">TC.4.03</option>
+<option value="6549">TC.4.04</option>
+<option value="12281">TC.4.05</option>
+<option value="6327">TC.4.05 entfernt</option>
+<option value="6294">TC.4.07 entfernt</option>
+<option value="6483">TC.4.09 entfernt</option>
+<option value="6392">TC.4.11 entfernt</option>
+<option value="6349">TC.4.12</option>
+<option value="6448">TC.4.13</option>
+<option value="6522">TC.4.14</option>
+<option value="6334">TC.4.15</option>
+<option value="6459">TC.4.16</option>
+<option value="6274">TC.4.17</option>
+<option value="6428">TC.4.18</option>
+<option value="6487">TC.4.20</option>
+<option value="6354">TC.4.22</option>
+<option value="6395">TC.4.24</option>
+<option value="6478">TC.4.26</option>
+<option value="6408">TC.4.27</option>
+<option value="6380">TC.4.28</option>
+<option value="6364">TC.5.01</option>
+<option value="6457">TC.5.02</option>
+<option value="6309">TC.5.03</option>
+<option value="6405">TC.5.04</option>
+<option value="12282">TC.5.05</option>
+<option value="6527">TC.5.05 entfernt</option>
+<option value="6460">TC.5.07 entfernt</option>
+<option value="6430">TC.5.09 entfernt</option>
+<option value="6310">TC.5.11 entfernt</option>
+<option value="6518">TC.5.12</option>
+<option value="6444">TC.5.13</option>
+<option value="6456">TC.5.14</option>
+<option value="6384">TC.5.15</option>
+<option value="6393">TC.5.16</option>
+<option value="6434">TC.5.18</option>
+<option value="6314">TC.5.20</option>
+<option value="6378">TC.5.22</option>
+<option value="6413">TC.5.24</option>
+<option value="6266">TC.5.26</option>
+<option value="6328">TC.5.27</option>
+<option value="6344">TC.5.28</option>
+<option value="12347">TR.1.400</option>
+<option value="12348">TR.1.401</option>
+<option value="12354">TR.1.407</option>
+<option value="12361">TR.1.414</option>
+</select>
+<select name="W">
+<option value="2461291">07.09.2026 - 13.09.2026</option>
+
+<option value="2461298">14.09.2026 - 20.09.2026</option>
+
+<option value="2461305">21.09.2026 - 27.09.2026</option>
+
+<option value="2461312">28.09.2026 - 04.10.2026</option>
+
+<option value="2461319">05.10.2026 - 11.10.2026</option>
+
+<option value="2461326">12.10.2026 - 18.10.2026</option>
+
+<option value="2461333">19.10.2026 - 25.10.2026</option>
+
+<option value="2461340">26.10.2026 - 01.11.2026</option>
+
+<option value="2461347">02.11.2026 - 08.11.2026</option>
+
+<option value="2461354">09.11.2026 - 15.11.2026</option>
+
+<option value="2461361">16.11.2026 - 22.11.2026</option>
+
+<option value="2461368" selected="selected">23.11.2026 - 29.11.2026</option>
+
+<option value="2461375">30.11.2026 - 06.12.2026</option>
+
+<option value="2461382">07.12.2026 - 13.12.2026</option>
+
+<option value="2461389">14.12.2026 - 20.12.2026</option>
+
+<option value="2461396">21.12.2026 - 27.12.2026</option>
+
+<option value="2461403">28.12.2026 - 03.01.2027</option>
+
+<option value="2461410">04.01.2027 - 10.01.2027</option>
+
+<option value="2461417">11.01.2027 - 17.01.2027</option>
+
+<option value="2461424">18.01.2027 - 24.01.2027</option>
+
+<option value="2461431">25.01.2027 - 31.01.2027</option>
+
+<option value="2461438">01.02.2027 - 07.02.2027</option>
+
+<option value="2461445">08.02.2027 - 14.02.2027</option>
+
+<option value="2461452">15.02.2027 - 21.02.2027</option>
+
+<option value="2461459">22.02.2027 - 28.02.2027</option>
+</select>
+<input type="hidden" name="LV" value="1" />
+<input type="hidden" name="S" value="26W" />
+<input type="hidden" name="LANG" value="DE" />
+<input type="hidden" name="U" value="H" />
+<input type="submit" name="OK" value="OK" />
+</form>
+<table class="tab" cellspacing="0" cellpadding="0">
+<tr>
+<td class="thd" rowspan="2" style="width:40px;text-align:center;vertical-align:middle"><a class="thd" href="/cgi-bin/vvz.pl?C=R;N=5364;I=;W=2461361;LV=1;S=26W;LANG=DE">&lt;&lt;</a></td>
+<td class="thd" style="width:4px"> </td>
+<td class="thd" style="width:75px;text-align:center">Montag</td>
+<td class="thd" style="width:4px"> </td>
+<td class="thd" style="width:75px;text-align:center">Dienstag</td>
+<td class="thd" style="width:4px"> </td>
+<td class="thd" style="width:75px;text-align:center">Mittwoch</td>
+<td class="thd" style="width:4px"> </td>
+<td class="thd" style="width:75px;text-align:center">Donnerstag</td>
+<td class="thd" style="width:4px"> </td>
+<td class="thd" style="width:75px;text-align:center">Freitag</td>
+<td class="thd" style="width:4px"> </td>
+<td class="thd" style="width:75px;text-align:center">Samstag</td>
+<td class="thd" style="width:4px"> </td>
+<td class="thd" style="width:75px;text-align:center">Sonntag</td>
+<td class="thd" style="width:4px"> </td>
+<td class="thd" rowspan="2" style="width:40px;text-align:center;vertical-align:middle"><a class="thd" href="/cgi-bin/vvz.pl?C=R;N=5364;I=;W=2461375;LV=1;S=26W;LANG=DE">&gt;&gt;</a></td>
+</tr>
+<tr>
+<td class="thd">&nbsp;</td>
+<td class="thdb" style="text-align:center;font-weight:normal">23.11.2026</td>
+<td class="thd">&nbsp;</td>
+<td class="thdb" style="text-align:center;font-weight:normal">24.11.2026</td>
+<td class="thd">&nbsp;</td>
+<td class="thdb" style="text-align:center;font-weight:normal">25.11.2026</td>
+<td class="thd">&nbsp;</td>
+<td class="thdb" style="text-align:center;font-weight:normal">26.11.2026</td>
+<td class="thd">&nbsp;</td>
+<td class="thdb" style="text-align:center;font-weight:normal">27.11.2026</td>
+<td class="thd">&nbsp;</td>
+<td class="thdb" style="text-align:center;font-weight:normal">28.11.2026</td>
+<td class="thd">&nbsp;</td>
+<td class="thdb" style="text-align:center;font-weight:normal">29.11.2026</td>
+<td class="thd">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;padding-right:2px" rowspan="2" x="7">08:00</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;padding-left:2px">08:00</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" Zusatztermin 25.11.2026" style="vertical-align:middle;text-align:center;border:solid black 1px;padding:3px" rowspan="8"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;font-weight:normal;padding-right:2px" rowspan="2">08:30</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;font-weight:normal;padding-left:2px">08:30</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdg" title=" Einführung in die Rechtswissenschaften (WIRE 23)" style="vertical-align:middle;text-align:center;border:solid black 1px;padding:3px" rowspan="10"></td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdg" title=" Zusatztermin 24.11.2026" style="vertical-align:middle;text-align:center;border:solid black 1px;padding:3px" rowspan="6"></td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdg" title=" Zusatztermin 26.11.2026" style="vertical-align:middle;text-align:center;border:solid black 1px;padding:3px" rowspan="6"></td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;padding-right:2px" rowspan="2" x="11">09:00</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;padding-left:2px">09:00</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" ÖH WU Stefan Rheindt Mikroökonmik" style="vertical-align:middle;text-align:center;border:solid black 1px;padding:3px" rowspan="16"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;font-weight:normal;padding-right:2px" rowspan="2">09:30</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;font-weight:normal;padding-left:2px">09:30</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;padding-right:2px" rowspan="2" x="15">10:00</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;padding-left:2px">10:00</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" Europäisches und öffentliches Wirtschaftsrecht" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="6"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" Volkswirtschaftslehre und Zukunftsfähiges Wirtschaften" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="8"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" Betriebswirtschaft und digitale Ökonomie" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="6"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;font-weight:normal;padding-right:2px" rowspan="2">10:30</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;font-weight:normal;padding-left:2px">10:30</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;padding-right:2px" rowspan="2" x="19">11:00</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;padding-left:2px">11:00</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" Personal, Führung, Organisation (November 26)" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="6"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;font-weight:normal;padding-right:2px" rowspan="2">11:30</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;font-weight:normal;padding-left:2px">11:30</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdg" title=" SBWL Kurs I - Finance: Markets, Institutions & Instruments" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="6"></td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdg" title=" Funktionsübergreifende Betriebswirtschaftslehre" style="vertical-align:middle;text-align:center;border:solid black 1px;padding:3px" rowspan="6"></td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;padding-right:2px" rowspan="2" x="23">12:00</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;padding-left:2px">12:00</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" Beschaffung, Logistik, Produktion" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="6"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;font-weight:normal;padding-right:2px" rowspan="2">12:30</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;font-weight:normal;padding-left:2px">12:30</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdg" title=" SBWL Kurs III - Finance: Markets, Institutions & Instruments" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="6"></td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdg" title=" Unternehmensrechnung und Unternehmensplanung" style="vertical-align:middle;text-align:center;border:solid black 1px;padding:3px" rowspan="6"></td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;padding-right:2px" rowspan="2" x="27">13:00</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;padding-left:2px">13:00</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" Grundzüge des Sozialrechts (2 ECTS)" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="8"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" Grundlagen des Zivilrechts" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="8"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;font-weight:normal;padding-right:2px" rowspan="2">13:30</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;font-weight:normal;padding-left:2px">13:30</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdg" title=" Marketing" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="6"></td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;padding-right:2px" rowspan="2" x="31">14:00</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;padding-left:2px">14:00</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" (Angewandte) Mikroökonomik" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="10"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;font-weight:normal;padding-right:2px" rowspan="2">14:30</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;font-weight:normal;padding-left:2px">14:30</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdg" title=" Jahresabschluss und Unternehmensberichte - Termin 1" style="vertical-align:middle;text-align:center;border:solid black 1px;padding:3px" rowspan="8"></td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;padding-right:2px" rowspan="2" x="35">15:00</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;padding-left:2px">15:00</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" Europäisches und öffentliches Wirtschaftsrecht II" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="6"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" (Internationale) Makroökonomik" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="8"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" Zusatztermin 27.11.2026" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="8"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;font-weight:normal;padding-right:2px" rowspan="2">15:30</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;font-weight:normal;padding-left:2px">15:30</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;padding-right:2px" rowspan="2" x="39">16:00</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;padding-left:2px">16:00</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;font-weight:normal;padding-right:2px" rowspan="2">16:30</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;font-weight:normal;padding-left:2px">16:30</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdg" title=" Jahresabschluss und Unternehmensberichte - Termin 2" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="8"></td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdg" title=" Arbeitsrecht" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="8"></td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdg" title=" Grundlagen der Wirtschaftsinformatik" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="8"></td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;padding-right:2px" rowspan="2" x="43">17:00</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;padding-left:2px">17:00</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title=" Finanzierung/Finanzwirtschaft" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="4"></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdg" title="KUTLESHI N. &#183; LUX M. &#183; SCHIFFER-ZEHETBAUER A.: Strafrecht" onclick="document.location='/cgi-bin/vvz.pl?C=L;I=0906;LV=1;S=26W;LANG=DE'" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="8"><a title="KUTLESHI N. &#183; LUX M. &#183; SCHIFFER-ZEHETBAUER A.: Strafrecht" href="/cgi-bin/vvz.pl?C=L;I=0906;LV=1;S=26W;LANG=DE">0906</a></td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;font-weight:normal;padding-right:2px" rowspan="2">17:30</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;font-weight:normal;padding-left:2px">17:30</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;padding-right:2px" rowspan="2" x="47">18:00</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;padding-left:2px">18:00</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;font-weight:normal;padding-right:2px" rowspan="2">18:30</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;font-weight:normal;padding-left:2px">18:30</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdg" title="FREY R.: Mathematics" onclick="document.location='/cgi-bin/vvz.pl?C=L;I=0217;LV=1;S=26W;LANG=DE'" style="vertical-align:middle;text-align:center;border-left:solid black 1px;border-right:solid black 1px;border-bottom:solid black 1px;padding:3px" rowspan="6"><a title="FREY R.: Mathematics" href="/cgi-bin/vvz.pl?C=L;I=0217;LV=1;S=26W;LANG=DE">0217</a></td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;padding-right:2px" rowspan="2" x="51">19:00</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;padding-left:2px">19:00</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;font-weight:normal;padding-right:2px" rowspan="2">19:30</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;font-weight:normal;padding-left:2px">19:30</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid #E0E0E0">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right;vertical-align:middle;padding-right:2px" rowspan="2" x="55">20:00</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd"  rowspan="2" style="text-align:left;vertical-align:middle;padding-left:2px">20:00</td>
+</tr>
+<tr>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+<td class="tdw" style="border-top:1px solid grey">&nbsp;</td>
+</tr>
+<tr>
+<td class="thd" style="text-align:right">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="tdw">&nbsp;</td>
+<td class="thd" style="text-align:right">&nbsp;</td>
+</tr>
+</table>
+
+
+<!--
+  <h1>Suche im VVZ</h1>
+  <ul class="pfeilblaulink">
+    <li class="pfeilblaulink"><a href="#">1. Liste</a></li>
+  </ul>
+  <p class="fuenfpixel">
+  <ul class="pfeilblaulink">
+    <li class="pfeilblaulink"><a href="#">2. Liste (immer nur ein Element pro Liste!)</a></li>
+  </ul>
+  <p class="fuenfpixel">
+
+  <h2>&Uuml;berschrift 2</h2>
+  <font class="text">
+  text kommt immer in class="text"
+  </font>
+  <font class="text_hervorhebung">
+  Das ist eine Hervorhebung im Text.
+  </font>
+  <font class="text">
+  text, text, text
+  </font>
+
+  <p class="zwanzigpixel"></p>
+
+  <img src="http://html.wu.ac.at/bilder/Strangepork_s.jpg" border="0" alt="foto">
+-->
+  <hr class="impressum" /><font class="pfad">&#169; Wirtschaftsuniversit&#228;t Wien &#124; <a href="mailto:vvz@wu.ac.at">Kontakt</a></font>
+
+  </div>
+
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
