@@ -23,24 +23,40 @@ Fehler (unbekannte LV, ungültige Eingabe, VVZ nicht erreichbar) kommen als `isE
 
 ## Installation
 
-```bash
-npm ci
-npm run build
-```
+Voraussetzung: Node.js ≥ 20. Am einfachsten startest du den Server per `npx` direkt aus diesem
+GitHub-Repository – kein Klonen, kein manueller Build (beim ersten Start wird einmalig gebaut).
 
 Einbindung in Claude Code:
 
 ```bash
-claude mcp add vvz -- node /pfad/zu/vvz-mcp/dist/index.js
+claude mcp add vvz -- npx -y github:blueqwertz/vvz-mcp
 ```
 
-Oder in `.mcp.json` / Claude Desktop:
+Oder in `.mcp.json` / Claude Desktop (`claude_desktop_config.json`):
 
 ```json
-{ "mcpServers": { "vvz": { "command": "node", "args": ["/pfad/zu/vvz-mcp/dist/index.js"] } } }
+{
+  "mcpServers": {
+    "vvz": {
+      "command": "npx",
+      "args": ["-y", "github:blueqwertz/vvz-mcp"]
+    }
+  }
+}
 ```
 
-Optionale Umgebungsvariablen: `VVZ_DEFAULT_SEMESTER` (z. B. `26S`), `VVZ_BASE_URL`.
+Optionale Umgebungsvariablen: `VVZ_DEFAULT_SEMESTER` (z. B. `26S`), `VVZ_BASE_URL`, z. B.
+`"env": { "VVZ_DEFAULT_SEMESTER": "26S" }` in der JSON-Konfiguration.
+
+### Alternativ: lokal aus dem Quellcode
+
+```bash
+git clone https://github.com/blueqwertz/vvz-mcp.git
+cd vvz-mcp
+npm ci
+npm run build
+claude mcp add vvz -- node /pfad/zu/vvz-mcp/dist/index.js
+```
 
 ## Entwicklung
 
