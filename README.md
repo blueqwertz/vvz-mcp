@@ -3,6 +3,9 @@
 MCP-Server (stdio) für das Vorlesungsverzeichnis der WU Wien, <https://vvz.wu.ac.at>.
 Das VVZ hat keine API; der Server ruft die öffentlichen HTML-Seiten **read-only** ab und liefert strukturierte JSON-Daten.
 
+> **Inoffizielles Projekt.** Keine Verbindung zur WU Wien. Nutzung auf eigene Verantwortung und nur im Rahmen
+> von „fair use“, siehe [Fair Use](#fair-use) und [Haftungsausschluss](#haftungsausschluss).
+
 ## Tools
 
 | Tool | Zweck |
@@ -60,3 +63,25 @@ Neue Fixtures: Seite mit `curl` nach `test/fixtures/` speichern und Parser-Test 
 - Die VVZ-Suche liefert maximal 250 Treffer (`truncated: true` im Ergebnis).
 - `vvz_get_room` zeigt nur die LV-Nummern der gewählten Woche; Details pro Termin stehen in `vvz_get_course`.
 - Nicht abgedeckt: Studienplan-Baum der Bachelor-/Masterstudien (nur über Planpunkt-Ids erreichbar).
+
+## Fair Use
+
+Der Server greift auf die öffentlich zugänglichen Seiten des VVZ zu, also auf Infrastruktur der WU Wien.
+Nutze ihn bitte nur im Rahmen von **„fair use“**: für gelegentliche, persönliche Abfragen in üblichem Umfang.
+Nicht erlaubt ist, die Server der WU mit vielen Requests zu belasten, etwa durch Massenabfragen,
+automatisiertes Abgrasen des ganzen Verzeichnisses, parallel laufende Instanzen oder Schleifen ohne Pause.
+Die eingebauten Schutzmechanismen (Rate-Limit, Cache, serielle Requests) dürfen nicht entfernt oder umgangen werden.
+Ändert die WU ihre Bedingungen für den Zugriff auf das VVZ, gelten diese vorrangig.
+
+## Haftungsausschluss
+
+- **Kein offizielles Angebot der WU Wien.** Dieses Projekt ist ein unabhängiges, privates Open-Source-Projekt.
+  Es steht in keiner Verbindung zur Wirtschaftsuniversität Wien und wird von ihr weder betrieben, unterstützt
+  noch geprüft. „WU“, „Wirtschaftsuniversität Wien“ und „VVZ“ werden nur genannt, um die abgefragte Datenquelle
+  zu bezeichnen.
+- **Nutzung auf eigene Verantwortung.** Die Software wird ohne jede Gewähr bereitgestellt. Für die Richtigkeit,
+  Vollständigkeit und Aktualität der gelieferten Daten wird keine Haftung übernommen. Maßgeblich sind allein die
+  Angaben im offiziellen VVZ der WU. Wer den Server nutzt, ist selbst dafür verantwortlich, dass die Nutzung
+  zulässig ist und den Fair-Use-Grundsatz einhält.
+- Bei Fragen zum VVZ selbst wende dich an die WU, nicht an dieses Projekt. Fehler im Tool gehören in die
+  GitHub-Issues dieses Repositories.
